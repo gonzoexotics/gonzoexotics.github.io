@@ -1,4 +1,6 @@
 // Rebuild the static PL and EN cards from the shared resource catalogue.
+// Every new JSON item gets data-resource-download in both languages and uses
+// the existing shared download dialog and Kit forms; do not create new Kit forms.
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..');
