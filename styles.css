@@ -71,6 +71,17 @@ img { max-width: 100%; display: block; }
 .main-nav a:hover, .main-nav a.active { color: var(--gold-bright); }
 .main-nav a:hover::after, .main-nav a.active::after { right: 0; }
 
+/* Keep the expanded catalogue labels within the desktop navigation row. */
+@media (min-width:1321px) and (max-width:1800px) {
+  .site-header { gap:14px; padding-left:22px; padding-right:22px; }
+  .brand { min-width:240px; gap:12px; }
+  .brand-mark { width:60px; height:60px; font-size:34px; }
+  .brand-copy strong { font-size:32px; }
+  .brand-copy small { display:none; }
+  .main-nav { gap:11px; }
+  .main-nav a { font-size:11px; }
+}
+
 .menu-toggle { display: none; background: none; border: 0; padding: 8px; }
 .menu-toggle span { width: 28px; height: 2px; display: block; margin: 6px 0; background: var(--gold-bright); }
 

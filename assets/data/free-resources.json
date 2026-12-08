@@ -1,0 +1,26 @@
+[
+  {
+    "id": "breeder-pack",
+    "category": "tools",
+    "title_pl": "Darmowy pakiet hodowcy: Corallus caninus i dziennik hodowcy węży",
+    "title_en": "Free breeder pack: Corallus caninus and snake breeding log",
+    "desc_pl": "Jedna paczka zawiera polski mini-poradnik Corallus caninus oraz dziennik hodowlany, wersję do druku i instrukcję.",
+    "desc_en": "One package containing the Polish Corallus caninus mini-guide, breeder log, printable sheets and instructions.",
+    "label_pl": "BEZPŁATNIE · POLSKI · ZIP",
+    "label_en": "FREE · POLISH · ZIP",
+    "image": "/assets/images/kit-free-breeder-pack-cover.webp",
+    "href": "/assets/downloads/gonzo-exotics-darmowy-pakiet-hodowcy-v1.0.zip"
+  },
+  {
+    "id": "green-tree-checklist",
+    "category": "checklists",
+    "title_pl": "Green Tree Python: The 10-Point Enclosure Checklist",
+    "title_en": "Green Tree Python: The 10-Point Enclosure Checklist",
+    "desc_pl": "Anglojęzyczna lista dziesięciu praktycznych punktów do sprawdzenia terrarium pytona zielonego.",
+    "desc_en": "A practical ten-point enclosure review for green tree python keepers.",
+    "label_pl": "BEZPŁATNIE · ANGIELSKI · PDF · 12 STRON",
+    "label_en": "FREE · ENGLISH · PDF · 12 PAGES",
+    "image": "/assets/images/english-ebooks/checklist-cover.webp",
+    "href": "/assets/downloads/green-tree-python-10-point-enclosure-checklist-en.pdf"
+  }
+]
