@@ -270,7 +270,7 @@
   </url>
   <url>
     <loc>https://gonzoexotics.pl/baza-wiedzy.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <image:image>
       <image:loc>https://gonzoexotics.pl/assets/images/blog/corallus-caninus-terrarium.jpg</image:loc>
     </image:image>
@@ -1188,4 +1188,15 @@
   <url><loc>https://gonzoexotics.pl/english/resources/</loc></url>
   <url><loc>https://gonzoexotics.pl/ksiazki/</loc></url>
   <url><loc>https://gonzoexotics.pl/english/books/</loc></url>
+  <url>
+    <loc>https://gonzoexotics.pl/baza-wiedzy/oswajanie-dzikiej-surykatki-arwen-tofik.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/arwen-tofik-odpoczynek-na-plecach-1440w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/arwen-tofik-blisko-siebie-1100w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/arwen-tofik-wspolny-odpoczynek-1152w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/arwen-tofik-na-kanapie-1152w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/surykatka-pozycja-obserwacyjna-1440w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/surykatka-zblizenie-na-dywanie-1152w.webp</image:loc></image:image>
+    <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/arwen-tofik-oswajanie/arwen-tofik-przy-zielonym-kocu-1152w.webp</image:loc></image:image>
+  </url>
 </urlset>

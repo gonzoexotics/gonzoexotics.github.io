@@ -1,0 +1,21 @@
+/* Scoped to Arwen and Tofik: preserve complete documentary photo frames. */
+.arwen-article .article-hero{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:0;align-items:center}
+.arwen-article .article-hero-photo{min-height:0;max-height:none}
+.arwen-article .article-hero-photo:after{display:none}
+.arwen-article .article-hero-photo img{display:block;width:100%;height:auto;object-fit:contain}
+.arwen-article .article-hero-copy{padding:clamp(28px,4vw,64px)}
+.arwen-article .article-hero h1{font-size:clamp(36px,4.2vw,64px);line-height:1.08;overflow-wrap:break-word}
+.arwen-article .arwen-photo{width:min(100%,620px);margin:38px auto 10px}
+.arwen-article .arwen-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.arwen-article .article-content h2{overflow-wrap:break-word}
+.arwen-article .article-content hr{border:0;border-top:1px solid rgba(215,167,45,.24);margin:38px 0}
+.arwen-article .article-toc{max-height:calc(100vh - 200px);overflow-y:auto;scrollbar-width:thin}
+@media(max-width:1120px){.arwen-article .article-hero{grid-template-columns:1fr}.arwen-article .article-hero-copy{order:-1}.arwen-article .article-toc{max-height:none;overflow:visible}}
+@media(max-width:650px){.arwen-article .article-hero-copy{padding:36px 22px}.arwen-article .article-hero h1{font-size:clamp(32px,8.5vw,44px)}.arwen-article .article-toc a{font-size:12px}.arwen-article .article-content h2{font-size:clamp(28px,8.5vw,38px)}}
+.arwen-feature{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:0}
+.arwen-feature .knowledge-card-photo{min-height:0;align-self:center;max-height:none}
+.arwen-feature .knowledge-card-photo:after{display:none}
+.arwen-feature .knowledge-card-photo img{display:block;width:100%;height:auto;object-fit:contain;transform:none}
+.arwen-feature .knowledge-card-copy{padding:clamp(24px,4vw,48px)}
+.arwen-feature .knowledge-card-copy h3{font-size:clamp(30px,3.2vw,48px);line-height:1.1;overflow-wrap:break-word}
+@media(max-width:860px){.arwen-feature{grid-template-columns:1fr}.arwen-feature .knowledge-card-photo{min-height:0}.arwen-feature .knowledge-card-copy{padding:28px 22px}}
