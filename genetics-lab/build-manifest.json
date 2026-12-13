@@ -1,0 +1,944 @@
+{
+  "generator": "gonzo-genetics-lab-static-build-v1",
+  "purpose": "Unpublished review build; no deployment performed",
+  "indexing": "noindex,nofollow,noarchive",
+  "runtimeDependencies": [],
+  "buildDependencies": [
+    {
+      "name": "terser",
+      "version": "5.51.4",
+      "license": "BSD-2-Clause",
+      "usage": "development only; not shipped as runtime"
+    },
+    {
+      "name": "clean-css",
+      "version": "5.3.3",
+      "license": "MIT",
+      "usage": "development only; not shipped as runtime"
+    },
+    {
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "usage": "development only; not shipped as runtime"
+    }
+  ],
+  "validation": {
+    "species": 61,
+    "speciesFiles": 61,
+    "loci": 173,
+    "alleles": 202,
+    "sources": 394
+  },
+  "sourceFiles": [
+    {
+      "path": "data/index.json",
+      "sha256": "1b3d4b2f96d57f715e998106aabe1a1122a0237ef593bedd94b4c403672ae29c",
+      "sourceBytes": 60268
+    },
+    {
+      "path": "data/migrations.json",
+      "sha256": "02c1ff89d2348377fb4548f58ba2efd3bd6e83f5759c8f2b0f843ebc4fcf5a89",
+      "sourceBytes": 61824
+    },
+    {
+      "path": "data/sources.json",
+      "sha256": "fb5b27e25bc7c5e3c937bc758551be77f8be73342ab374401683ebfba3f11df9",
+      "sourceBytes": 157805
+    },
+    {
+      "path": "data/species/antaresia-childreni.json",
+      "sha256": "53ddd7da59b53d6e2f05cdae3f7be2dc1c1bda5f2f01ec11e927ffcee381308d",
+      "sourceBytes": 8463
+    },
+    {
+      "path": "data/species/antaresia-maculosa.json",
+      "sha256": "bdac8ec49069690b06fb8bed268ffaa826f273fca262367b881b14304b33525b",
+      "sourceBytes": 3537
+    },
+    {
+      "path": "data/species/boa-constrictor.json",
+      "sha256": "4007e75ae6e3b0910b27adc940dfd115f0383f2347c0c6ce62301fced51916b8",
+      "sourceBytes": 5986
+    },
+    {
+      "path": "data/species/boa-imperator.json",
+      "sha256": "36639ece6da40f2eae1a3e7527fa5e196c5c3529a8fd17bbf5a4394c5c0bdd97",
+      "sourceBytes": 42205
+    },
+    {
+      "path": "data/species/boa-sigma.json",
+      "sha256": "9c9bcfafd5159f1f6be0ee21b7819f362a5df1bedac20fd6b6dc86281ff203cb",
+      "sourceBytes": 4991
+    },
+    {
+      "path": "data/species/boaedon-capensis.json",
+      "sha256": "b05a56a586393e2946a288e78ebac347a6ff3a923b76f1279e722339339f0f35",
+      "sourceBytes": 3661
+    },
+    {
+      "path": "data/species/chamaeleo-calyptratus.json",
+      "sha256": "53ff5e5ed3b9409e741f51dd0f10439f886acee2560d5c928f76a721d31bdc29",
+      "sourceBytes": 3319
+    },
+    {
+      "path": "data/species/chelydra-serpentina.json",
+      "sha256": "bfa8fa9a6dba64007c214837f5ca53104ce11120d3884c2b71d0f574b99a0c81",
+      "sourceBytes": 3297
+    },
+    {
+      "path": "data/species/corallus-batesii.json",
+      "sha256": "ef9eb6553c5dd8387b2de4ea6b2ad58a95e732b7e16cd2c281c2f92fa0bd3bdf",
+      "sourceBytes": 8131
+    },
+    {
+      "path": "data/species/corallus-caninus.json",
+      "sha256": "71ef68c421220539300721ec4744d18372692033b302222a16bde8025a5582f1",
+      "sourceBytes": 8127
+    },
+    {
+      "path": "data/species/corallus-hortulana.json",
+      "sha256": "c045498146274fd6adcd94f61190cc05fe1912352e61b5b94081e6aa83ecbc2d",
+      "sourceBytes": 10788
+    },
+    {
+      "path": "data/species/correlophus-ciliatus.json",
+      "sha256": "1e4f3bb17d92080a39c7932ebc11e1e06b017221a3421a65cba7aaaae12faad3",
+      "sourceBytes": 24861
+    },
+    {
+      "path": "data/species/epicrates-cenchria.json",
+      "sha256": "48bc53b981df3fcfe5c3357bc2d62096bc7b43aab9bb43d8ac8c692bcf131fe1",
+      "sourceBytes": 13412
+    },
+    {
+      "path": "data/species/epicrates-maurus.json",
+      "sha256": "164f4b912d481277ff67cd38432cd4ce4f61e15a31bee600874bab3ed3522751",
+      "sourceBytes": 3380
+    },
+    {
+      "path": "data/species/eryx-colubrinus.json",
+      "sha256": "fa0df171191a33f10867402c3d09955604683cb5c58cc27fe84971164c5d666f",
+      "sourceBytes": 10978
+    },
+    {
+      "path": "data/species/eublepharis-macularius.json",
+      "sha256": "5ea0b550b88496a854fbc38d4d0c2119e296b7dd5b51e17eb7c6fa3b34333e33",
+      "sourceBytes": 37119
+    },
+    {
+      "path": "data/species/furcifer-pardalis.json",
+      "sha256": "d491080372369ed451022ee8a05b8a1cfa880ef816f87c837188c494ed4aa1e8",
+      "sourceBytes": 3370
+    },
+    {
+      "path": "data/species/gekko-gecko.json",
+      "sha256": "8e01ff5e1d4221431cbc27f30814e6c4b7ad1e2011ecc28430ff51338afef4c6",
+      "sourceBytes": 3360
+    },
+    {
+      "path": "data/species/hemitheconyx-caudicinctus.json",
+      "sha256": "6b1d842599c8cde96bd141fc9e3d586844f9e928b095b4b1285799a675f85f5e",
+      "sourceBytes": 26547
+    },
+    {
+      "path": "data/species/heterodon-nasicus.json",
+      "sha256": "ea74deace2fb588ba1a7900a82a889e2d5eaf5b8150419b9563fac252e49afb4",
+      "sourceBytes": 37923
+    },
+    {
+      "path": "data/species/lampropeltis-abnorma.json",
+      "sha256": "df05680e7b0277915365f613632949902198516666e58494dc2d2a542d7e38fb",
+      "sourceBytes": 10425
+    },
+    {
+      "path": "data/species/lampropeltis-alterna.json",
+      "sha256": "0468094a9982a19971bf18654e783f0113a655a2cd1fc15dd9ac3044a71a778b",
+      "sourceBytes": 4946
+    },
+    {
+      "path": "data/species/lampropeltis-californiae.json",
+      "sha256": "12624fbef48bd45dcde3a7567c4be882b5d3ce101747a8778ab522d437716c5d",
+      "sourceBytes": 19872
+    },
+    {
+      "path": "data/species/lampropeltis-floridana.json",
+      "sha256": "3f713d94a6ef6de69b62af13240d139c2e746f1d9021ac07e6ba3f37417a4d24",
+      "sourceBytes": 17495
+    },
+    {
+      "path": "data/species/lampropeltis-getula.json",
+      "sha256": "04ae712af96d7b91e3e24c8c594543e3d60cb19c4d789df7e708301e5a8c04e6",
+      "sourceBytes": 5849
+    },
+    {
+      "path": "data/species/lampropeltis-leonis.json",
+      "sha256": "6d65de0d71ab4ab063414afa72c946d9e761fb28cd6e4342f9e001d799117c81",
+      "sourceBytes": 5253
+    },
+    {
+      "path": "data/species/lampropeltis-polyzona.json",
+      "sha256": "0f9448b469c5e3b48772ad553acdab3c910df7b50306cb62e3f56ee2706c0626",
+      "sourceBytes": 6891
+    },
+    {
+      "path": "data/species/lampropeltis-pyromelana.json",
+      "sha256": "271b289d8dd8b2bc04b6b791492c9868fa1a6f405b67e51096709ae60f21171a",
+      "sourceBytes": 4018
+    },
+    {
+      "path": "data/species/lampropeltis-ruthveni.json",
+      "sha256": "e7705b5c0f4e5d62ac851cfa73bb18f500c841745922ffd5122880d0c2f4d6b8",
+      "sourceBytes": 6682
+    },
+    {
+      "path": "data/species/lampropeltis-triangulum.json",
+      "sha256": "33f3be898f1127781ef5d30ab4d4cbbfbe10651a44c1a6f6c6fcba5730fb5192",
+      "sourceBytes": 4405
+    },
+    {
+      "path": "data/species/liasis-olivaceus.json",
+      "sha256": "37651916d6d3ea3fc959ba40eee65932def8f147836a01a471aa28052d76af8d",
+      "sourceBytes": 4753
+    },
+    {
+      "path": "data/species/malayopython-reticulatus.json",
+      "sha256": "a70e142fb4f824bf6cd68599a0baf544f0663290b22925034af5fa610b2c2537",
+      "sourceBytes": 26118
+    },
+    {
+      "path": "data/species/mauremys-reevesii.json",
+      "sha256": "df8722884bbbbae22bdd5910dae6da23009dc68b7b23518008f1f091d8c4a45d",
+      "sourceBytes": 3442
+    },
+    {
+      "path": "data/species/mniarogekko-chahoua.json",
+      "sha256": "993cca5e2167e57bf1181168309c39a44a109e4a841ab865dc2c9b80d621ec1f",
+      "sourceBytes": 3335
+    },
+    {
+      "path": "data/species/morelia-azurea.json",
+      "sha256": "a85671f9c2fe570b5a5f0c46e7f7dd5b508ca429c5e36720ae1edbea8a170b83",
+      "sourceBytes": 10702
+    },
+    {
+      "path": "data/species/morelia-bredli.json",
+      "sha256": "cd9b5e35964b914e128b7920b75bd2b20601499d81a3cd06c6f651ea6b4d00d2",
+      "sourceBytes": 7538
+    },
+    {
+      "path": "data/species/morelia-spilota.json",
+      "sha256": "8bae6e4235287bad9cee03c7f8284325ee59c90139f6ff86b977090fd30a4d41",
+      "sourceBytes": 22306
+    },
+    {
+      "path": "data/species/morelia-viridis.json",
+      "sha256": "5e62614f4924f3638849649426eb7db9eb2b79a4d1cbd0c939a17dda7cc9e4b2",
+      "sourceBytes": 10739
+    },
+    {
+      "path": "data/species/pantherophis-alleghaniensis.json",
+      "sha256": "bdd033cf8f8fb8e48d26f824daec4a403f8892ac610e33239c83d07dd580da6b",
+      "sourceBytes": 3503
+    },
+    {
+      "path": "data/species/pantherophis-emoryi.json",
+      "sha256": "34a8714781997305a3a4ad4bcae5e33d3223f678251e6875849a9d255991dd9e",
+      "sourceBytes": 3348
+    },
+    {
+      "path": "data/species/pantherophis-guttatus.json",
+      "sha256": "809cf0c30de388d6680d5629f21a9f26a81bb0041b7d50aaf0c5a1944d0c3599",
+      "sourceBytes": 58846
+    },
+    {
+      "path": "data/species/pantherophis-obsoletus.json",
+      "sha256": "a511a86c4e2ab710b51b00360e3b5acdfce04e0d5954ca0b3e5101e6d61e6409",
+      "sourceBytes": 5265
+    },
+    {
+      "path": "data/species/paroedura-picta.json",
+      "sha256": "30e94ed957456d978992d0ecdd977e0fb1518cb451d11de639530dc5a6ee6618",
+      "sourceBytes": 3379
+    },
+    {
+      "path": "data/species/pelodiscus-sinensis.json",
+      "sha256": "1a2a44ea2a870d1103b20e378c6abcdec63b85a2bf16894acd2ef937d2bd655e",
+      "sourceBytes": 3491
+    },
+    {
+      "path": "data/species/phelsuma-grandis.json",
+      "sha256": "c9fa786ef50f28dd3d36f3059dd4c7db2ba7d64d74c631e9d344fd61b885b1b7",
+      "sourceBytes": 3326
+    },
+    {
+      "path": "data/species/pituophis-catenifer.json",
+      "sha256": "6d6028afb0aebe6ae208d26bae99fc5803f9f15bf16a05b46c6ac7bc1b3d1f1f",
+      "sourceBytes": 3378
+    },
+    {
+      "path": "data/species/pogona-vitticeps.json",
+      "sha256": "e69c7969929c3cd87e74b228880bbc2371327763a096fa42fbb3b0ff81c726f7",
+      "sourceBytes": 28627
+    },
+    {
+      "path": "data/species/python-bivittatus.json",
+      "sha256": "ccf04c9c6959050379f8d1e145167bc71b4d8183219e3f21848bd2e48eb21e58",
+      "sourceBytes": 29808
+    },
+    {
+      "path": "data/species/python-breitensteini.json",
+      "sha256": "cf938ed82f47f729a47aa06dd554ef133751f9c0b8d82317cec54a33a76b66b6",
+      "sourceBytes": 7153
+    },
+    {
+      "path": "data/species/python-brongersmai.json",
+      "sha256": "20b35e62844fe3118af6fd942fe899a0103ced5f8495df95c95662914f1e5033",
+      "sourceBytes": 24909
+    },
+    {
+      "path": "data/species/python-curtus.json",
+      "sha256": "b34b5083703eeda10190c5be516918a96cfa401cf8a6d5dfb26b57df15c42d61",
+      "sourceBytes": 7051
+    },
+    {
+      "path": "data/species/python-regius.json",
+      "sha256": "b8d721a14fd1a49231e5a1ad87423a2607c1fcb38d78d470f65a5d5b5af88f88",
+      "sourceBytes": 109297
+    },
+    {
+      "path": "data/species/rhacodactylus-auriculatus.json",
+      "sha256": "e8dbfa50a244663524cd5f46e3e4edabf6927916999d4e80c12fcc72b9b998bb",
+      "sourceBytes": 3335
+    },
+    {
+      "path": "data/species/rhacodactylus-leachianus.json",
+      "sha256": "7e0f656536747f7b594902743bda4353a9b65ba4ecc1503d7660c4366560e508",
+      "sourceBytes": 9969
+    },
+    {
+      "path": "data/species/sternotherus-odoratus.json",
+      "sha256": "23dd560c209b554c2578688ee3eed707cd6510ae0b18fcc82e537bb8dba1d953",
+      "sourceBytes": 3315
+    },
+    {
+      "path": "data/species/thamnophis-marcianus.json",
+      "sha256": "aa96c43f0c3a88151cdcf28b3b11cf39adc208c755844334cb4bdec06a587dce",
+      "sourceBytes": 3426
+    },
+    {
+      "path": "data/species/thamnophis-radix.json",
+      "sha256": "6b7d79dc7de441ddbd26a82346345ce2c62bfc59ab70be4f7514e85de77208b6",
+      "sourceBytes": 3412
+    },
+    {
+      "path": "data/species/thamnophis-sirtalis.json",
+      "sha256": "96564d199d1d426938408d1da34d890153cf696fad254f2dc4493542a1edd70a",
+      "sourceBytes": 5148
+    },
+    {
+      "path": "data/species/tiliqua-scincoides.json",
+      "sha256": "39b91ce7dd6c48856ffaf61f8f0c4b267a9142205fe78c372abd50d85899c08f",
+      "sourceBytes": 3423
+    },
+    {
+      "path": "data/species/trachemys-scripta.json",
+      "sha256": "45e246a74c3ad35b46348c76a745a8d8ca85149ed52433aa49a6076e7cc653cb",
+      "sourceBytes": 3629
+    },
+    {
+      "path": "data/species/uromastyx-geyri.json",
+      "sha256": "9f4dc123002e44769a8d9a04672bf04765092bb0bf5227e12795a890c3d29401",
+      "sourceBytes": 3316
+    },
+    {
+      "path": "generated/project-validator.mjs",
+      "sha256": "00895e173509428ca2562ae2230b1db3a241fcac09721b7f634bd5d66a9c3278",
+      "sourceBytes": 114785
+    },
+    {
+      "path": "index.html",
+      "sha256": "a7a425dafefb35622b2f71ea82e1c316009c15f3a7d1d209202e243ef11fd159",
+      "sourceBytes": 1039
+    },
+    {
+      "path": "src/advanced-ui.mjs",
+      "sha256": "2d70a9a2793394aa4e7901d3ff859d5d92fe5476179a26a135f51578fbe8b5db",
+      "sourceBytes": 21567
+    },
+    {
+      "path": "src/app.mjs",
+      "sha256": "e461fb0445c236c005a663e7899ae529cd2f9ff0d5de87b8ab91ae1fcf3e51e3",
+      "sourceBytes": 57679
+    },
+    {
+      "path": "src/engine.mjs",
+      "sha256": "d9e97319dc3dff9de42880d4c03d69f1fe5baface5fe8f6f82d93a72064d3b0e",
+      "sourceBytes": 16857
+    },
+    {
+      "path": "src/i18n.mjs",
+      "sha256": "1c552d6b875317198b2d495e6dda6c0cb1201afc32d722edd4f960ec9ee43291",
+      "sourceBytes": 57658
+    },
+    {
+      "path": "src/migrations.mjs",
+      "sha256": "23e2c36ae5f99db41d11fdf77a695485d4325334e3d97a00fdb381bb38f145d8",
+      "sourceBytes": 6472
+    },
+    {
+      "path": "src/projects.mjs",
+      "sha256": "33807a1f21f18c7e1d2f321f5da68a263d0efc152fb3c7c30c44b21c35203953",
+      "sourceBytes": 22773
+    },
+    {
+      "path": "src/rational.mjs",
+      "sha256": "da99e9e132bd209e4e1147f4d050707823e9e099ae93a968051c9d89902f6abb",
+      "sourceBytes": 2069
+    },
+    {
+      "path": "src/reverse-ui.mjs",
+      "sha256": "5a98811e458e44d0252546a10364f5ee87456e2969b7fd65dfc1a5f8d6649ff5",
+      "sourceBytes": 10183
+    },
+    {
+      "path": "src/serialization.mjs",
+      "sha256": "a2367805e1e9a6b2c0abc1553a9a15350c4b5325f7dddfdd664d9a7b23156bd7",
+      "sourceBytes": 708
+    },
+    {
+      "path": "src/statistics.mjs",
+      "sha256": "1eec1742a727b46670df0a26d790607ddc6b0b58f63d88c9f76dfedeca8c6891",
+      "sourceBytes": 7155
+    },
+    {
+      "path": "src/trait-catalogue.mjs",
+      "sha256": "935bea2240f8defe578cd4c1f9ac53a0e2c2ea3c289b5d8fa5764e5f717c8beb",
+      "sourceBytes": 1972
+    },
+    {
+      "path": "src/worker.mjs",
+      "sha256": "fc7455e0ba8de82e732911f6a3eca6a8d5cb92a6ffd59d3f099192451d5cc05c",
+      "sourceBytes": 1026
+    },
+    {
+      "path": "styles.css",
+      "sha256": "5b3b6184bf89ac1e34f853bcd5be386d392e0823fc81ab5caa27aefc74b631e9",
+      "sourceBytes": 10015
+    }
+  ],
+  "files": [
+    {
+      "path": "data/index.json",
+      "bytes": 50407,
+      "gzipBytes": 8687,
+      "sha256": "3a9026357f06618aca59f39874f075b3937f966815bca13ca1d908ff54bfc75c"
+    },
+    {
+      "path": "data/migrations.json",
+      "bytes": 40791,
+      "gzipBytes": 11866,
+      "sha256": "ad9e9176db928bd9a779a7580ee681d67fa63729e0260899a9681aef63fdb928"
+    },
+    {
+      "path": "data/sources.json",
+      "bytes": 138762,
+      "gzipBytes": 26758,
+      "sha256": "b740cb5373fc2b2978d13180aaa8be7b174f9af4308c768402bfd0f31f32a91c"
+    },
+    {
+      "path": "data/species/antaresia-childreni.json",
+      "bytes": 6475,
+      "gzipBytes": 1915,
+      "sha256": "2c85943305a7cd7d90691e72178e225d34d3731a90d3256fa369c8eb036b57f6"
+    },
+    {
+      "path": "data/species/antaresia-maculosa.json",
+      "bytes": 3039,
+      "gzipBytes": 1328,
+      "sha256": "1032b8e851f8c4e7e869df89c4656e6477d2218572659c25fe0c3d8a51b2ff8b"
+    },
+    {
+      "path": "data/species/boa-constrictor.json",
+      "bytes": 4777,
+      "gzipBytes": 1492,
+      "sha256": "68ebaecb1c1e731f6ef6a9a4aff0ce82e99d8bcb1f6cab8bbc350a14253df560"
+    },
+    {
+      "path": "data/species/boa-imperator.json",
+      "bytes": 29988,
+      "gzipBytes": 5064,
+      "sha256": "53fdd9d5e6430cd2c10cac9f5bed01a066debbf154f10d970a0d142e5cb5030b"
+    },
+    {
+      "path": "data/species/boa-sigma.json",
+      "bytes": 3998,
+      "gzipBytes": 1484,
+      "sha256": "71a15fb51389e62465dee6fc33549e8eaf88368276b3fc44a983ffc154997684"
+    },
+    {
+      "path": "data/species/boaedon-capensis.json",
+      "bytes": 3088,
+      "gzipBytes": 1274,
+      "sha256": "f4b35d5275a677b24d0091c7b9da6a8c44d8bb3b3b49eeceb639952fef66581b"
+    },
+    {
+      "path": "data/species/chamaeleo-calyptratus.json",
+      "bytes": 2826,
+      "gzipBytes": 1195,
+      "sha256": "d18c4ddcfb2dbeac008339996df4de4b0cf5973d8141d7c59c26c90224130829"
+    },
+    {
+      "path": "data/species/chelydra-serpentina.json",
+      "bytes": 2824,
+      "gzipBytes": 1212,
+      "sha256": "ab2e0faf16f9516e55a2ccec76017bac9ee871f4a32f978532a719f4086a073f"
+    },
+    {
+      "path": "data/species/corallus-batesii.json",
+      "bytes": 6646,
+      "gzipBytes": 2082,
+      "sha256": "40649196d6bc4258b20993c9e2b8530b8fa5c8914d5942ae6a9bc5acd6798186"
+    },
+    {
+      "path": "data/species/corallus-caninus.json",
+      "bytes": 6642,
+      "gzipBytes": 2099,
+      "sha256": "edaace59ea0ec96f32832b44ec7cde0441e2d618f6723eac8a186344f84a9e0a"
+    },
+    {
+      "path": "data/species/corallus-hortulana.json",
+      "bytes": 8639,
+      "gzipBytes": 2595,
+      "sha256": "376cb291ad354abc2e80c701d818ce7e08d5b4bfc26b778268f523e4a3d13bb6"
+    },
+    {
+      "path": "data/species/correlophus-ciliatus.json",
+      "bytes": 18557,
+      "gzipBytes": 4805,
+      "sha256": "55730b36aeaa889eaa0f66099415b56d2a644e5895e01612d9b537e283c9f9b3"
+    },
+    {
+      "path": "data/species/epicrates-cenchria.json",
+      "bytes": 9746,
+      "gzipBytes": 2028,
+      "sha256": "bb349592b2d00aa15f9fbeec7cde509d8d10c38b983df2a9e2e50ad192442ff2"
+    },
+    {
+      "path": "data/species/epicrates-maurus.json",
+      "bytes": 2887,
+      "gzipBytes": 1236,
+      "sha256": "dc8027e27ab005d0d8a984b464d960746680c4e966ded67975e3d2f1aee51153"
+    },
+    {
+      "path": "data/species/eryx-colubrinus.json",
+      "bytes": 8150,
+      "gzipBytes": 2087,
+      "sha256": "edf46ba891cb44f66a3e615df0b9e9262c89c7ff0c8ccfae30d5b56233901361"
+    },
+    {
+      "path": "data/species/eublepharis-macularius.json",
+      "bytes": 26935,
+      "gzipBytes": 5606,
+      "sha256": "2001ee5a6d0e2a2f0c688f0bcc102b998d0d7f65b37b260eee663c697286824f"
+    },
+    {
+      "path": "data/species/furcifer-pardalis.json",
+      "bytes": 2897,
+      "gzipBytes": 1265,
+      "sha256": "559875240f33e10611b3db58b8153ea9807621e9d92345d3b1bf2fb60c9a508e"
+    },
+    {
+      "path": "data/species/gekko-gecko.json",
+      "bytes": 2867,
+      "gzipBytes": 1227,
+      "sha256": "6b802f084f1cab66a652487d5d141f49b9ed021b6d936b5e23a8f04e43240941"
+    },
+    {
+      "path": "data/species/hemitheconyx-caudicinctus.json",
+      "bytes": 19280,
+      "gzipBytes": 3781,
+      "sha256": "9e00395e67dc08ed248f17b0a54da5b8bb4ff41c43efe522cbdb4acca9453a9a"
+    },
+    {
+      "path": "data/species/heterodon-nasicus.json",
+      "bytes": 27044,
+      "gzipBytes": 5085,
+      "sha256": "6314376fc4d3dc2110b5d6147a8ce550791846f5810c8be28261cedbdbbec4ba"
+    },
+    {
+      "path": "data/species/lampropeltis-abnorma.json",
+      "bytes": 7839,
+      "gzipBytes": 1844,
+      "sha256": "e0a8fc9dc52c89bda676e893b0bccd9bcf718e7c4b82a225ad07d70b17858ff6"
+    },
+    {
+      "path": "data/species/lampropeltis-alterna.json",
+      "bytes": 3989,
+      "gzipBytes": 1468,
+      "sha256": "514ebff0211b107de553d55edfcf8f2493af1416e3eb16d708f19e2ea0a97964"
+    },
+    {
+      "path": "data/species/lampropeltis-californiae.json",
+      "bytes": 14252,
+      "gzipBytes": 2768,
+      "sha256": "d7fa97d26c12d542042e6117b3790b1fc346d4cd97f16857a82213b2db8f8582"
+    },
+    {
+      "path": "data/species/lampropeltis-floridana.json",
+      "bytes": 12377,
+      "gzipBytes": 2294,
+      "sha256": "ce25f818a4c0a4e771456813c3924a10956e30a8f0b587ccc9f03840531204ea"
+    },
+    {
+      "path": "data/species/lampropeltis-getula.json",
+      "bytes": 4743,
+      "gzipBytes": 1709,
+      "sha256": "7d9d72e859340001b99e0c46ecd563cbef8b71879fe1a2a1cb5278ab1dcd285e"
+    },
+    {
+      "path": "data/species/lampropeltis-leonis.json",
+      "bytes": 4123,
+      "gzipBytes": 1506,
+      "sha256": "a6bab4f193c697d79a2fe4a45bc73a6cb63c5402c531dfba7349950f91263561"
+    },
+    {
+      "path": "data/species/lampropeltis-polyzona.json",
+      "bytes": 5473,
+      "gzipBytes": 1952,
+      "sha256": "8d829de152fe5d4ef416fdd4e9ed24f84899ac4c0706bdab43802487978d0270"
+    },
+    {
+      "path": "data/species/lampropeltis-pyromelana.json",
+      "bytes": 3409,
+      "gzipBytes": 1387,
+      "sha256": "38bb8bbed937d6b4c1dcc98acf46aef8588c43c1030ecb2b48e4bafc04ff41b3"
+    },
+    {
+      "path": "data/species/lampropeltis-ruthveni.json",
+      "bytes": 5273,
+      "gzipBytes": 1818,
+      "sha256": "06aece6c660cde6051bc555e843daa7e04e6e47f5e62545cea4e7d9ee55815ed"
+    },
+    {
+      "path": "data/species/lampropeltis-triangulum.json",
+      "bytes": 3802,
+      "gzipBytes": 1468,
+      "sha256": "7080a0db6d0509c8ccf0a2b98ac8cc4f7f35da82a221a163bf7bb8ebfc45a3e7"
+    },
+    {
+      "path": "data/species/liasis-olivaceus.json",
+      "bytes": 3760,
+      "gzipBytes": 1417,
+      "sha256": "8073fa7c2d99aa08c7745385583b90edf0e6f25c5d47d81107cbd19f60e7ad0a"
+    },
+    {
+      "path": "data/species/malayopython-reticulatus.json",
+      "bytes": 18633,
+      "gzipBytes": 3785,
+      "sha256": "7bf23cb09b6eafe384ae0fcf327b8dd516de90d0492efdc7959a6aba1dbde8ed"
+    },
+    {
+      "path": "data/species/mauremys-reevesii.json",
+      "bytes": 2913,
+      "gzipBytes": 1236,
+      "sha256": "3abcc9d3dfb6d65dc5b2e1476c8f639419b7861074cd359de888f3bcc382c936"
+    },
+    {
+      "path": "data/species/mniarogekko-chahoua.json",
+      "bytes": 2842,
+      "gzipBytes": 1188,
+      "sha256": "79051569c51c9194c04f44ffe3b44ff1f4af3c455024555d2c834b4df6667f56"
+    },
+    {
+      "path": "data/species/morelia-azurea.json",
+      "bytes": 8573,
+      "gzipBytes": 2483,
+      "sha256": "cfd4c82246b4c726f16afef590ba0b5c87030cb6ce6219b8140245cb5a9582a4"
+    },
+    {
+      "path": "data/species/morelia-bredli.json",
+      "bytes": 5954,
+      "gzipBytes": 1890,
+      "sha256": "dcce8a1224bfe20d6a694047cd7c90c88d02ae80e1fc566b60739e9c854baaf8"
+    },
+    {
+      "path": "data/species/morelia-spilota.json",
+      "bytes": 16044,
+      "gzipBytes": 3858,
+      "sha256": "188c5c5a483ea60176d139ff2aec98db2942829c08a1b322b04b78fea8401202"
+    },
+    {
+      "path": "data/species/morelia-viridis.json",
+      "bytes": 8610,
+      "gzipBytes": 2519,
+      "sha256": "c3d9ca0027878f6c43a7799d8d207aa43e3f48502f279c6968014f26cb41f3a1"
+    },
+    {
+      "path": "data/species/pantherophis-alleghaniensis.json",
+      "bytes": 3002,
+      "gzipBytes": 1234,
+      "sha256": "278247f8c009419376f317dc9da9a673ef7a3e39bad92b380095a22e620d33b5"
+    },
+    {
+      "path": "data/species/pantherophis-emoryi.json",
+      "bytes": 2855,
+      "gzipBytes": 1199,
+      "sha256": "5ad412c4c7e19974c0acd770be9cb7a17a7d1f3814cfb5b0a1fb0c2a50aebc9e"
+    },
+    {
+      "path": "data/species/pantherophis-guttatus.json",
+      "bytes": 41329,
+      "gzipBytes": 7793,
+      "sha256": "b66d63eec7b86a6b6f1c0019b62436b85b194f88c2b517d317a86970e03cf264"
+    },
+    {
+      "path": "data/species/pantherophis-obsoletus.json",
+      "bytes": 4252,
+      "gzipBytes": 1611,
+      "sha256": "d4f3d180784996f17ab221f427d72d0f70d3651120b3d788147c6a323f14cfcc"
+    },
+    {
+      "path": "data/species/paroedura-picta.json",
+      "bytes": 2906,
+      "gzipBytes": 1238,
+      "sha256": "80ee82e515aeb06627a4a28bafc0961f3514dae23de2d51363938453cf1b24cb"
+    },
+    {
+      "path": "data/species/pelodiscus-sinensis.json",
+      "bytes": 2993,
+      "gzipBytes": 1277,
+      "sha256": "c34e0dba2f6ced954e1ab189e33a17504ec5e0ccf8548582fadf7cffb6084b3d"
+    },
+    {
+      "path": "data/species/phelsuma-grandis.json",
+      "bytes": 2833,
+      "gzipBytes": 1212,
+      "sha256": "276691e4e226bc4b92cb60a075a9bffe3a8b79758a48ac2202c76bee4ba33a1c"
+    },
+    {
+      "path": "data/species/pituophis-catenifer.json",
+      "bytes": 2885,
+      "gzipBytes": 1234,
+      "sha256": "924870904aedcf37b68316585e67b95a596d98a01c81ccc08384e0d92b9cabf6"
+    },
+    {
+      "path": "data/species/pogona-vitticeps.json",
+      "bytes": 21246,
+      "gzipBytes": 4674,
+      "sha256": "3fd72a2907480a2a0edc28c9423a468aa644783a1d42dc140b400060c0424b77"
+    },
+    {
+      "path": "data/species/python-bivittatus.json",
+      "bytes": 21150,
+      "gzipBytes": 4101,
+      "sha256": "fe8d3e9d85cfb7f95b207f0aa98614f1d94e54d5494c25530bce8b90a3edc316"
+    },
+    {
+      "path": "data/species/python-breitensteini.json",
+      "bytes": 5580,
+      "gzipBytes": 1689,
+      "sha256": "785e70e7a1469d795003071372e4c11e37893c17ca81d65979c457dc2bc17d7a"
+    },
+    {
+      "path": "data/species/python-brongersmai.json",
+      "bytes": 17666,
+      "gzipBytes": 3734,
+      "sha256": "7cc253aefc1e77659dabc9bc3af06b38245ec37ac1bcf34b0be9055bf1d163c7"
+    },
+    {
+      "path": "data/species/python-curtus.json",
+      "bytes": 5496,
+      "gzipBytes": 1701,
+      "sha256": "cfc826d4a963ebe19fb3e6c8c5a6d7143f602cae0846f55faeaf6dd6563bf286"
+    },
+    {
+      "path": "data/species/python-regius.json",
+      "bytes": 75100,
+      "gzipBytes": 12780,
+      "sha256": "47a21ad5af96c0284d0a5abf6b3113e03e91f6e5f945e4b7abd7194738a27d83"
+    },
+    {
+      "path": "data/species/rhacodactylus-auriculatus.json",
+      "bytes": 2842,
+      "gzipBytes": 1215,
+      "sha256": "734672e53e7e33843885d2ff109135c079ede7d65385ade6dc57f320a24b786e"
+    },
+    {
+      "path": "data/species/rhacodactylus-leachianus.json",
+      "bytes": 8052,
+      "gzipBytes": 2420,
+      "sha256": "a0dbb58751cdfccf840ecbc9fc7ed214197afc9481b491002740fbf7626e11e7"
+    },
+    {
+      "path": "data/species/sternotherus-odoratus.json",
+      "bytes": 2822,
+      "gzipBytes": 1202,
+      "sha256": "64f7c139eda59fcc0423dd08935711cf756338b4bc287a8e86523433be2c7553"
+    },
+    {
+      "path": "data/species/thamnophis-marcianus.json",
+      "bytes": 2897,
+      "gzipBytes": 1205,
+      "sha256": "426af1af0bab477753e934e072948c5daf9fec6bd489835b7cf68bf25299baf0"
+    },
+    {
+      "path": "data/species/thamnophis-radix.json",
+      "bytes": 2883,
+      "gzipBytes": 1223,
+      "sha256": "97d05c383198620c92ee62daf122ec3360e7591a3dcbe7c90c9375fec48ee23e"
+    },
+    {
+      "path": "data/species/thamnophis-sirtalis.json",
+      "bytes": 4150,
+      "gzipBytes": 1608,
+      "sha256": "e0710d9d31a40e97a66919eeba250aec837f58786c28113a30a9a8543158542d"
+    },
+    {
+      "path": "data/species/tiliqua-scincoides.json",
+      "bytes": 2930,
+      "gzipBytes": 1259,
+      "sha256": "dc2a0f4f638b23904cc3662f54ad30e845ee4949bbc1adc3a3f2b8993c6cb193"
+    },
+    {
+      "path": "data/species/trachemys-scripta.json",
+      "bytes": 3100,
+      "gzipBytes": 1271,
+      "sha256": "28962a29380e75575df66b878cc37bfb6b83e28941e10d67f1524d826d20c530"
+    },
+    {
+      "path": "data/species/uromastyx-geyri.json",
+      "bytes": 2823,
+      "gzipBytes": 1210,
+      "sha256": "edcacc54a82cbd69761108454935abc12741772016294ccd5b3a3eb88e61c069"
+    },
+    {
+      "path": "docs/USER-GUIDE.md",
+      "bytes": 6734,
+      "gzipBytes": 3403,
+      "sha256": "e6ff80f4ab47825f6f39ad5cfec59916bc6bab016afe84c0f138182c184c1714"
+    },
+    {
+      "path": "en/index.html",
+      "bytes": 1154,
+      "gzipBytes": 632,
+      "sha256": "f3d2698a439452b86e44cb3efaad86d51c4f3aeb01b5ebe581ec73bfdbf101cc"
+    },
+    {
+      "path": "generated/project-validator.mjs",
+      "bytes": 78215,
+      "gzipBytes": 7882,
+      "sha256": "d3499d56caf5c0f9b6dc994a2d8a30af942ff086e9dd88942818279466208e48"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1133,
+      "gzipBytes": 634,
+      "sha256": "141b46145dd7f5ecfbcb00b47ee34693fc8c4c78bc426f4960685466e33a7ae6"
+    },
+    {
+      "path": "licenses/ajv-LICENSE.txt",
+      "bytes": 1090,
+      "gzipBytes": 675,
+      "sha256": "a05350a88e318e4f5f2c2a1ff1e2e88daa4dd38e6e78b71cccae422bdc762cc3"
+    },
+    {
+      "path": "licenses/clean-css-LICENSE.txt",
+      "bytes": 1062,
+      "gzipBytes": 656,
+      "sha256": "7b43b9a9057033055cf8a6b4e032f932727e0576db2426303c800d73c2ac733f"
+    },
+    {
+      "path": "licenses/terser-LICENSE.txt",
+      "bytes": 1303,
+      "gzipBytes": 719,
+      "sha256": "901d0a7fcaccaae9917d165039c0473c354e5da2e0e94140dde67aad9ffb19da"
+    },
+    {
+      "path": "src/advanced-ui.mjs",
+      "bytes": 17442,
+      "gzipBytes": 6140,
+      "sha256": "adae592021a4da33482d62d6a4dde734b0c23ae3754c8186ebfbd3f55df86cb0"
+    },
+    {
+      "path": "src/app.mjs",
+      "bytes": 46500,
+      "gzipBytes": 15597,
+      "sha256": "886b7a3126c1e7add9d99b6fff4a506b53e59cc14502d3266e7ea9b3f7c76e6b"
+    },
+    {
+      "path": "src/engine.mjs",
+      "bytes": 13004,
+      "gzipBytes": 4636,
+      "sha256": "28730e0cac4e0f3b5bf311e13bf221cf87e362831434983757498b73b5771e03"
+    },
+    {
+      "path": "src/i18n.mjs",
+      "bytes": 57348,
+      "gzipBytes": 19646,
+      "sha256": "fe801b3cd777532703ebb826d18d5de78544278e346811b1a57605f6258452ca"
+    },
+    {
+      "path": "src/migrations.mjs",
+      "bytes": 5208,
+      "gzipBytes": 1986,
+      "sha256": "d9b77810cceb969efa8176fd5ef714b9de56bd1a04e4f5c86dea730a086d949a"
+    },
+    {
+      "path": "src/projects.mjs",
+      "bytes": 15249,
+      "gzipBytes": 5772,
+      "sha256": "31d99629925a8a0c78c926b2d322f3ffce2cda5ed8ad34a5b7dfd87d3561496c"
+    },
+    {
+      "path": "src/rational.mjs",
+      "bytes": 1862,
+      "gzipBytes": 829,
+      "sha256": "3a2df3f26cb9cd3ac34e77a879cd07e0c542711f93d554c698bed74e93954424"
+    },
+    {
+      "path": "src/reverse-ui.mjs",
+      "bytes": 7665,
+      "gzipBytes": 3083,
+      "sha256": "8bb8e879ac23414303248b70d6c292c60706c970c7f14a95ba2592cc66374eea"
+    },
+    {
+      "path": "src/serialization.mjs",
+      "bytes": 453,
+      "gzipBytes": 302,
+      "sha256": "1d92b56d4cc672d58dee7a546dc0cbc73d8f850cfacd5e9b2f9f908ac788cc08"
+    },
+    {
+      "path": "src/statistics.mjs",
+      "bytes": 5042,
+      "gzipBytes": 2120,
+      "sha256": "14ab52c2d855ef45bd2f1d7252b8b0243c64d3ff37dd1d1b109d2262d68f82da"
+    },
+    {
+      "path": "src/trait-catalogue.mjs",
+      "bytes": 1517,
+      "gzipBytes": 767,
+      "sha256": "9db288aafd185f0f1be02a9b0570e0b9bce99ed1f87395896ce6dd447ba3529b"
+    },
+    {
+      "path": "src/worker.mjs",
+      "bytes": 807,
+      "gzipBytes": 447,
+      "sha256": "f75a805ea7e0ad66a3e6736104ee79051225ca9b7b9e941ce6fdd6b1680f686f"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 9982,
+      "gzipBytes": 2986,
+      "sha256": "7f7ce2565cfe0435f8a3f55c3e84c8ec789a27b6c1294e866d72c2054b4d5b82"
+    }
+  ],
+  "totalBytes": 1074436,
+  "totalGzipBytes": 269763,
+  "notes": [
+    "gzip values are local compression estimates, not measured host transfer",
+    "Unminified source files, tests, research, node_modules and account data are excluded",
+    "Source maps are deliberately omitted; readable source is delivered separately",
+    "No global service worker, billing, CI, hosting or production files are changed"
+  ]
+}
