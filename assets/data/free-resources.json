@@ -9,7 +9,8 @@
     "label_pl": "BEZPŁATNIE · POLSKI · ZIP",
     "label_en": "FREE · POLISH · ZIP",
     "image": "/assets/images/kit-free-breeder-pack-cover.webp",
-    "href": "/assets/downloads/gonzo-exotics-darmowy-pakiet-hodowcy-v1.0.zip"
+    "href": "/assets/downloads/gonzo-exotics-darmowy-pakiet-hodowcy-v1.0.zip",
+    "language": "pl"
   },
   {
     "id": "green-tree-checklist",
@@ -21,6 +22,39 @@
     "label_pl": "BEZPŁATNIE · ANGIELSKI · PDF · 12 STRON",
     "label_en": "FREE · ENGLISH · PDF · 12 PAGES",
     "image": "/assets/images/english-ebooks/checklist-cover.webp",
-    "href": "/assets/downloads/green-tree-python-10-point-enclosure-checklist-en.pdf"
+    "href": "/assets/downloads/green-tree-python-10-point-enclosure-checklist-en.pdf",
+    "language": "en",
+    "offer_en": {
+      "href": "/english/paid/",
+      "label": "Explore the Green Tree Pythons E-book"
+    }
+  },
+  {
+    "id": "corallus-caninus-terrarium",
+    "category": "guides",
+    "language": {
+      "pl": "pl",
+      "en": "en"
+    },
+    "title_pl": "Terrarium dla Corallus caninus — krok po kroku",
+    "title_en": "Terrarium for Corallus caninus — Step by Step",
+    "desc_pl": "Od pustego zbiornika do gotowego terrarium hodowlanego: wyposażenie, żerdzie, ogrzewanie, wentylacja i roślinność.",
+    "desc_en": "From an empty enclosure to a fully equipped breeding terrarium: equipment, perches, heating, ventilation and plants.",
+    "label_pl": "BEZPŁATNIE · POLSKI · PDF · 17 STRON",
+    "label_en": "FREE · ENGLISH · PDF · 17 PAGES",
+    "alt_pl": "Okładka poradnika: Terrarium dla Corallus caninus — krok po kroku",
+    "alt_en": "Guide cover: Terrarium for Corallus caninus — Step by Step",
+    "image": {
+      "pl": "/assets/images/corallus-caninus-terrarium-guide-pl-cover.webp",
+      "en": "/assets/images/corallus-caninus-terrarium-guide-en-cover.webp"
+    },
+    "href": {
+      "pl": "/assets/downloads/corallus-caninus-terrarium-guide-pl-2026.pdf",
+      "en": "/assets/downloads/corallus-caninus-terrarium-guide-en-2026.pdf"
+    },
+    "offer_en": {
+      "href": "/english/paid/corallus-caninus/",
+      "label": "Explore the Complete Corallus caninus Guide"
+    }
   }
 ]

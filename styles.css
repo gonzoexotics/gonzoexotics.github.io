@@ -115,6 +115,20 @@ img { max-width: 100%; display: block; }
   width: fit-content; padding: 19px 30px; border: 1px solid var(--gold);
   color: var(--gold-bright); letter-spacing: .08em; font-weight: 600; transition: .2s ease;
 }
+.cta.ebook-offer-link {
+  display: inline-block;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 15px;
+  font-size: .9rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+.cta.ebook-offer-link:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+.ebook-offer-block { margin-block: 1rem; }
+
 .cta span { margin-left: 24px; font-size: 24px; }
 .cta:hover { background: var(--gold); color: #080907; transform: translateY(-2px); }
 

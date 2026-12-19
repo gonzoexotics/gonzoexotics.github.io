@@ -29,20 +29,49 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
 (() => {
   const GA_MEASUREMENT_ID = 'G-2ZTT829812';
   const CONSENT_KEY = 'gonzo_exotics_analytics_consent';
+  const PENDING_OFFER_KEY = 'gonzo_exotics_pending_ebook_offer';
   const CONSENT_GRANTED = 'granted';
   const CONSENT_DENIED = 'denied';
+  const books = [
+    {
+      id: 'corallus-caninus-pl',
+      name: 'Corallus caninus — kompletny przewodnik hodowli i rozmnażania',
+      language: 'pl',
+      offerPath: '/platne-ebooki/',
+      store: '1koszyk',
+      storeUrl: 'https://1ct.eu/VOmPD',
+      currency: 'PLN',
+      price: 49.99
+    },
+    {
+      id: 'corallus-caninus-en',
+      name: 'Corallus caninus — The Complete Guide to Husbandry and Breeding',
+      language: 'en',
+      offerPath: '/english/paid/corallus-caninus/',
+      store: 'payhip',
+      storeUrl: 'https://payhip.com/b/LJRxU'
+    },
+    {
+      id: 'green-tree-pythons-en',
+      name: 'Green Tree Pythons',
+      language: 'en',
+      offerPath: '/english/paid/',
+      store: 'payhip',
+      storeUrl: 'https://payhip.com/b/OwZSL'
+    }
+  ];
   let analyticsStarted = false;
   const isEnglishPage = document.documentElement.lang.toLowerCase().startsWith('en');
   const consentCopy = isEnglishPage ? {
     title: 'Privacy and analytics',
-    description: 'We would like to use optional Google Analytics 4 to understand visits and free guide downloads. Analytics starts only if you agree. The site works normally if you decline.',
+    description: 'We would like to use optional Google Analytics 4 to understand visits, free guide downloads and interest in our e-books. Analytics starts only if you agree. The site works normally if you decline.',
     policy: 'Privacy policy (in Polish)',
     reject: 'Decline',
     accept: 'Accept analytics',
     settings: 'Privacy settings'
   } : {
     title: 'Prywatność i statystyki',
-    description: 'Chcemy używać opcjonalnego Google Analytics 4, aby mierzyć ruch na stronie i pobrania darmowych materiałów. Analityka uruchomi się dopiero po Twojej zgodzie. Strona działa tak samo po odmowie.',
+    description: 'Chcemy używać opcjonalnego Google Analytics 4, aby mierzyć ruch na stronie, pobrania darmowych materiałów i zainteresowanie e-bookami. Analityka uruchomi się dopiero po Twojej zgodzie. Strona działa tak samo po odmowie.',
     policy: 'Polityka prywatności',
     reject: 'Nie zgadzam się',
     accept: 'Akceptuję analitykę',
@@ -81,6 +110,31 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     });
   };
 
+  const normalizeOfferPath = (path) => path.replace(/index\.html$/, '').replace(/\/?$/, '/');
+
+  const bookEventFields = (book) => ({
+    book_id: book.id,
+    book_language: book.language,
+    items: [{
+      item_id: book.id,
+      item_name: book.name,
+      item_variant: book.language,
+      quantity: 1,
+      ...(book.price !== undefined ? { price: book.price } : {})
+    }],
+    ...(book.price !== undefined ? { currency: book.currency, value: book.price } : {})
+  });
+
+  const takePendingOffer = () => {
+    try {
+      const offer = window.sessionStorage.getItem(PENDING_OFFER_KEY);
+      window.sessionStorage.removeItem(PENDING_OFFER_KEY);
+      return JSON.parse(offer);
+    } catch (_) {
+      return null;
+    }
+  };
+
   const startAnalytics = () => {
     if (analyticsStarted) return;
     analyticsStarted = true;
@@ -105,6 +159,17 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`;
     gaScript.dataset.gonzoAnalytics = 'true';
     document.head.appendChild(gaScript);
+
+    const book = books.find(({ offerPath }) => offerPath === normalizeOfferPath(window.location.pathname));
+    const pendingOffer = takePendingOffer();
+    if (!book) return;
+    if (pendingOffer?.bookId === book.id && document.referrer) {
+      const referrer = new URL(document.referrer);
+      if (referrer.origin === window.location.origin && referrer.pathname === pendingOffer.fields.source_path) {
+        window.gtag('event', 'select_item', { ...bookEventFields(book), ...pendingOffer.fields });
+      }
+    }
+    window.gtag('event', 'view_item', bookEventFields(book));
   };
 
   const removeConsentBanner = () => {
@@ -140,6 +205,7 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     banner.querySelector('[data-analytics-reject]')?.addEventListener('click', () => {
       const wasGranted = readConsent() === CONSENT_GRANTED || analyticsStarted;
       writeConsent(CONSENT_DENIED);
+      takePendingOffer();
       window.gtag('consent', 'update', {
         analytics_storage: 'denied',
         ad_storage: 'denied',
@@ -170,41 +236,91 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     footerLinks.append(separator, button);
   };
 
-  document.addEventListener('click', (event) => {
-    if (readConsent() !== CONSENT_GRANTED || !analyticsStarted) return;
+  const opensInCurrentTab = (event, link) =>
+    event.type === 'click' && (!link.target || link.target === '_self') &&
+    !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
 
-    const downloadLink = event.target.closest('a[data-ebook-download]');
-    if (downloadLink) {
-      const fileUrl = new URL(downloadLink.getAttribute('href'), document.baseURI).href;
-      let fileName = fileUrl.split('/').pop()?.split('?')[0] || '';
+  const trackStoreClick = (event, link, fields) => {
+    if (!opensInCurrentTab(event, link)) {
+      window.gtag('event', 'store_click', fields);
+      return;
+    }
+
+    // Give the tag time to send before same-tab navigation. The link still works
+    // if the tag is blocked or unavailable.
+    event.preventDefault();
+    let followed = false;
+    const followLink = () => {
+      if (followed) return;
+      followed = true;
+      window.clearTimeout(timeout);
+      link.cloneNode().click();
+    };
+    const timeout = window.setTimeout(followLink, 200);
+    window.gtag('event', 'store_click', { ...fields, event_callback: followLink, event_timeout: 200 });
+  };
+
+  const trackLink = (event) => {
+    if (event.defaultPrevented || !analyticsStarted || readConsent() !== CONSENT_GRANTED) return;
+
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const url = new URL(link.href);
+    const linkUrl = url.origin + url.pathname;
+    const sourcePath = window.location.pathname;
+
+    if (link.matches('[data-ebook-download], [data-resource-download]')) {
+      let fileName = url.pathname.split('/').pop() || '';
       try { fileName = decodeURIComponent(fileName); } catch (_) {}
 
       window.gtag('event', 'ebook_download', {
-        ebook_name: downloadLink.dataset.ebookName || 'Corallus caninus — 4 filary dobrego środowiska',
-        ebook_language: downloadLink.dataset.ebookLanguage || (isEnglishPage ? 'en' : 'pl'),
+        ebook_name: link.dataset.ebookName,
+        ebook_language: link.dataset.ebookLanguage || (isEnglishPage ? 'en' : 'pl'),
+        resource_id: link.dataset.ebookResourceId,
+        resource_language: link.dataset.resourceLanguage,
         file_extension: fileName.split('.').pop()?.toLowerCase() || '',
         file_name: fileName,
-        file_url: fileUrl,
-        page_location: window.location.href,
-        link_text: downloadLink.textContent.replace(/\s+/g, ' ').trim()
+        file_url: linkUrl,
+        link_text: link.textContent.replace(/\s+/g, ' ').trim(),
+        source_path: sourcePath
       });
       return;
     }
 
-    const purchaseLink = event.target.closest('a[data-purchase-cta]');
-    if (!purchaseLink) return;
-    const value = Number.parseFloat(purchaseLink.dataset.productPrice || '49.99');
-    window.gtag('event', 'begin_checkout', {
-      currency: 'PLN',
-      value: Number.isFinite(value) ? value : undefined,
-      items: [{
-        item_name: purchaseLink.dataset.productName || 'Corallus caninus — kompletny przewodnik hodowli i rozmnażania',
-        price: Number.isFinite(value) ? value : undefined,
-        quantity: 1
-      }],
-      page_location: window.location.href,
-      link_url: purchaseLink.href
-    });
+    if (link.dataset.ebookOffer && url.origin === window.location.origin) {
+      const book = books.find(({ offerPath }) => offerPath === normalizeOfferPath(url.pathname));
+      if (!book) return;
+      const fields = {
+        item_list_id: link.dataset.ebookOffer,
+        resource_id: link.closest('[data-resource-id]')?.dataset.resourceId,
+        source_path: sourcePath
+      };
+      if (opensInCurrentTab(event, link)) {
+        // Send from the offer page so leaving this page cannot interrupt delivery.
+        try {
+          window.sessionStorage.setItem(PENDING_OFFER_KEY, JSON.stringify({ bookId: book.id, fields }));
+          return;
+        } catch (_) {}
+      }
+      window.gtag('event', 'select_item', { ...bookEventFields(book), ...fields });
+      return;
+    }
+
+    const book = books.find(({ storeUrl }) => storeUrl === linkUrl);
+    if (book) {
+      trackStoreClick(event, link, {
+        ...bookEventFields(book),
+        store: book.store,
+        link_url: book.storeUrl,
+        link_domain: url.hostname,
+        source_path: sourcePath
+      });
+    }
+  };
+
+  document.addEventListener('click', trackLink);
+  document.addEventListener('auxclick', (event) => {
+    if (event.button === 1) trackLink(event);
   });
 
   addPrivacySettingsLink();
