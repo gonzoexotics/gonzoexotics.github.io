@@ -9,12 +9,22 @@ const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&
 for (const lang of ['pl', 'en']) {
   const file = path.join(root, lang === 'pl' ? 'darmowa-biblioteka/index.html' : 'english/resources/index.html');
   const cards = items.map(item => {
-    for (const key of ['id', 'category', 'image', 'href', `title_${lang}`, `desc_${lang}`, `label_${lang}`]) {
+    const image = typeof item.image === 'string' ? item.image : item.image[lang];
+    const href = typeof item.href === 'string' ? item.href : item.href[lang];
+    const language = typeof item.language === 'string' ? item.language : item.language[lang];
+    const id = typeof item.href === 'string' ? item.id : `${item.id}-${lang}`;
+    const alt = esc(item[`alt_${lang}`] || item[`title_${lang}`]);
+    const title = esc(item[`title_${lang}`]);
+    const offer = item[`offer_${lang}`];
+
+    for (const key of ['id', 'category', `title_${lang}`, `desc_${lang}`, `label_${lang}`]) {
       if (!item[key]) throw Error(`Missing ${key} in resource ${item.id || '(unknown)'}`);
     }
-    if (!item.image.startsWith('/') || !item.href.startsWith('/')) throw Error('Resource paths must be local absolute paths');
-    const title = esc(item[`title_${lang}`]);
-    return `<article class="shelf-card" data-category="${esc(item.category)}" data-resource-id="${esc(item.id)}"><img src="${esc(item.image)}" alt="${title}" loading="lazy"><p class="shelf-label">${esc(item[`label_${lang}`])}</p><h2>${title}</h2><p>${esc(item[`desc_${lang}`])}</p><a class="cta" href="${esc(item.href)}" download data-resource-download data-ebook-language="${lang}" data-ebook-name="${title}">${lang === 'pl' ? 'Pobierz bezpłatnie' : 'Download for free'} →</a></article>`;
+    if (!image?.startsWith('/') || !href?.startsWith('/') || !['pl', 'en'].includes(language)) {
+      throw Error(`Invalid paths or language in resource ${id}`);
+    }
+    const offerLink = offer ? `<a class="cta ebook-offer-link" href="${esc(offer.href)}" data-ebook-offer="free_resource">${esc(offer.label)}</a>` : '';
+    return `<article class="shelf-card" data-category="${esc(item.category)}" data-resource-id="${esc(id)}"><img src="${esc(image)}" alt="${alt}" loading="lazy"><p class="shelf-label">${esc(item[`label_${lang}`])}</p><h2>${title}</h2><p>${esc(item[`desc_${lang}`])}</p><a class="cta" href="${esc(href)}" download data-resource-download data-ebook-resource-id="${esc(id)}" data-resource-language="${language}" data-ebook-language="${lang}" data-ebook-name="${title}">${lang === 'pl' ? 'Pobierz bezpłatnie' : 'Download for free'} →</a>${offerLink}</article>`;
   }).join('');
   const source = fs.readFileSync(file, 'utf8');
   const pattern = /(<section class="shelf-grid"[^>]*>)[\s\S]*?(<\/section>)/;

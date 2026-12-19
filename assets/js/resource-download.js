@@ -13,6 +13,8 @@
       direct.dataset.ebookDownload = '';
       direct.dataset.ebookLanguage = link.dataset.ebookLanguage;
       direct.dataset.ebookName = link.dataset.ebookName;
+      direct.dataset.ebookResourceId = link.dataset.ebookResourceId;
+      direct.dataset.resourceLanguage = link.dataset.resourceLanguage;
       form.reset();
       dialog.showModal();
     });
