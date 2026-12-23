@@ -22,3 +22,11 @@
  #start .hero-copy>.cta{order:5;width:auto;margin:0 20px;padding:12px 16px;text-align:center}
  #start .hero-copy>.socials{order:6;margin:22px 20px 28px}
 }
+/* Only the new resource cards. */
+.home-audit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.home-audit-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid var(--line);background:#101410}
+.home-audit-card h3{margin:0;font:500 24px/1.2 Georgia,serif;color:#f5f0e4}
+.home-audit-card p{color:#d7d2c8;line-height:1.6;margin:12px 0 20px;flex:1}
+.home-audit-card .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;padding:10px 12px;line-height:1.25;font-size:14px;letter-spacing:normal;text-align:center}
+@media(max-width:1050px){.home-audit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.home-audit-grid{grid-template-columns:minmax(0,1fr)}}
