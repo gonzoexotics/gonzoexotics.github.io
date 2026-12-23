@@ -56,3 +56,11 @@
  #start .hero-photo img{position:absolute;inset:0;height:100%;min-height:0}
 }
 .knowledge-hero h1.audit-knowledge-title{font-size:clamp(42px,6vw,84px);overflow-wrap:normal;line-height:1.04}
+
+/* Instagram below the three homepage actions; use the existing brand gold. */
+#start .home-hero-instagram{display:inline-flex;align-items:center;align-self:flex-start;justify-self:start;gap:7px;min-height:28px;margin:0 0 14px;color:var(--gold-bright);font-size:13px;line-height:1.35;text-decoration:none}
+#start .home-hero-instagram svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
+#start .home-hero-instagram svg .fill{fill:currentColor;stroke:none}
+#start .home-hero-instagram:hover,#start .home-hero-instagram:focus-visible{text-decoration:underline;text-underline-offset:3px}
+#start .home-hero-instagram:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+@media(max-width:960px){#start .home-hero-instagram{order:2;margin:0 20px 14px}}

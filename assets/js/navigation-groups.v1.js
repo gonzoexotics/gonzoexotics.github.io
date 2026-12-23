@@ -2,12 +2,24 @@
 (() => {
  const nav=document.querySelector('.main-nav');if(!nav)return;
  const toggle=document.querySelector('.menu-toggle');nav.id=nav.id||'site-primary-navigation';if(toggle)toggle.setAttribute('aria-controls',nav.id);
- // Insert the feeding calculator first, preserving the existing menu entries.
+ const en=document.documentElement.lang.toLowerCase().startsWith('en');
+ // Gallery follows Species throughout both language menus. The English gallery is not yet available.
+ const species=[...nav.children].find(a=>a.matches('a')&&new URL(a.href,location.href).hash==='#gatunki');
+ if(species&&!nav.querySelector(':scope > a[href="/galeria.html"]')){
+  const gallery=document.createElement('a');gallery.href='/galeria.html';gallery.textContent=en?'Gallery':'Galeria';species.after(gallery);
+  if(location.pathname==='/galeria.html')gallery.setAttribute('aria-current','page');
+ }
+ // All tools first, then the feeding calculator, preserving the remaining labels and links.
  const tools=nav.querySelector('#nav-tools-submenu');
- if(tools){const en=document.documentElement.lang.toLowerCase().startsWith('en');
+ if(tools){
   const href=en?'/english/feeding-calculator/':'/narzedzia/kalkulator-karmienia/';
-  const existing=[...tools.querySelectorAll('a')].find(a=>a.getAttribute('href')===href);
-  const link=existing||document.createElement('a');link.href=href;link.textContent=en?'Snake Feeding Calculator':'Kalkulator karmienia węża';tools.prepend(link);
+  const allHref=en?'/english/tools/':'/narzedzia/';
+  const links=[...tools.querySelectorAll('a')];
+  const all=links.find(a=>a.getAttribute('href')===allHref);
+  const existing=links.find(a=>a.getAttribute('href')===href);
+  const link=existing||document.createElement('a');
+  if(!existing){link.href=href;link.textContent=en?'Snake Feeding Calculator':'Kalkulator karmienia węża'}
+  if(all){tools.prepend(all);all.after(link)}else tools.prepend(link);
  }
  const groups=[...nav.querySelectorAll('.nav-group')];
  const control=g=>g.querySelector('.nav-disclosure'),panel=g=>g.querySelector('.nav-submenu');
