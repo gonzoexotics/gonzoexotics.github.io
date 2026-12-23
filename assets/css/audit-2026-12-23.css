@@ -1,0 +1,24 @@
+/* Scoped adjustments requested in the 23 Dec 2026 audit. */
+/* Homepages: retain the desktop brand heading and make the useful mobile content first. */
+#start .home-brand-title{margin:0;max-width:600px;font:500 clamp(58px,7vw,116px)/.82 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:var(--gold-bright)}
+#start .home-brand-title span{display:block;color:#fff}
+#start .home-hero-heading{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#start .home-hero-slogan{display:none}
+#start .home-hero-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+#start .home-hero-actions .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;font-size:14px;letter-spacing:normal;line-height:1.2;text-align:center;width:auto}
+@media(min-width:961px){#start .hero-copy{padding-bottom:24px}#start .hero-copy .lead{margin:24px 0 18px}#start .hero-copy .socials{margin-top:22px}}
+@media(max-width:960px){
+ #start.hero{display:grid;grid-template-columns:minmax(0,1fr);height:auto;min-height:0;overflow:visible;gap:0}
+ #start .hero-copy{display:contents}
+ #start .hero-copy>.eyebrow,#start .hero-copy>.ornament,#start .home-brand-title{display:none}
+ #start .home-hero-heading{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;order:0;margin:20px 20px 9px;max-width:700px;color:#f5f0e4;font:500 clamp(27px,6.9vw,42px)/1.13 Georgia,serif;letter-spacing:-.02em}
+ #start .home-hero-slogan{display:block;order:1;margin:0 20px 14px;color:var(--gold-bright);font-size:14px;line-height:1.5}
+ #start .home-hero-actions{order:2;margin:0 20px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+ #start .home-hero-actions .cta{width:100%;margin:0;padding:9px 10px}
+ #start .hero-photo{order:3;min-height:0;height:clamp(215px,62vw,390px);width:100%}
+ #start .hero-photo img{height:100%;min-height:0;width:100%;object-fit:cover;object-position:50% 53%}
+ #start .hero-photo::before{background:linear-gradient(0deg,#050706 0%,transparent 14%)}
+ #start .hero-copy>.lead{order:4;margin:16px 20px;max-width:none;line-height:1.6}
+ #start .hero-copy>.cta{order:5;width:auto;margin:0 20px;padding:12px 16px;text-align:center}
+ #start .hero-copy>.socials{order:6;margin:22px 20px 28px}
+}
