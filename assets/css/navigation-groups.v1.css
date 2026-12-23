@@ -10,3 +10,8 @@
 .main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-family:inherit;font-weight:inherit;font-size:14px;letter-spacing:.035em;text-transform:uppercase;line-height:normal}
 @media (min-width:1321px) and (max-width:1800px){.main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-size:11px}}
 html[lang="en"] .main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-size:12px}
+
+/* Keep the longer Polish navigation on one row after adding the Atlas item. */
+@media (min-width:1801px) and (max-width:2100px){
+  html[lang="pl"] .main-nav:has(>a[href="/atlas-lokalnosci/"]){gap:clamp(22px,1.4vw,30px)}
+}

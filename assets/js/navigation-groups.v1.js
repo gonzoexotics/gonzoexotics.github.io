@@ -9,6 +9,12 @@
   const gallery=document.createElement('a');gallery.href='/galeria.html';gallery.textContent=en?'Gallery':'Galeria';species.after(gallery);
   if(location.pathname==='/galeria.html')gallery.setAttribute('aria-current','page');
  }
+ // Atlas follows Knowledge base in both languages, without changing other navigation items.
+ const atlasHref=en?'/english/locality-atlas/':'/atlas-lokalnosci/';
+ const knowledge=[...nav.children].find(a=>a.matches('a')&&['/baza-wiedzy.html','/english/knowledge/'].includes(new URL(a.href,location.href).pathname));
+ if(knowledge&&!nav.querySelector(':scope > a[href="'+atlasHref+'"]')){
+  const atlas=document.createElement('a');atlas.href=atlasHref;atlas.textContent=en?'Locality Atlas':'Atlas lokalności';knowledge.after(atlas);
+ }
  // All tools first, then the feeding calculator, preserving the remaining labels and links.
  const tools=nav.querySelector('#nav-tools-submenu');
  if(tools){
