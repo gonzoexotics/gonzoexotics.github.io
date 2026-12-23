@@ -30,3 +30,11 @@
 .home-audit-card .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;padding:10px 12px;line-height:1.25;font-size:14px;letter-spacing:normal;text-align:center}
 @media(max-width:1050px){.home-audit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.home-audit-grid{grid-template-columns:minmax(0,1fr)}}
+/* Related resources: final block on articles and species guides only. */
+.audit-next-links{width:min(1120px,calc(100% - 44px));margin:28px auto 42px;padding:20px 24px;border:1px solid var(--line,#62512f);background:#101410;color:#f3f0e8;line-height:1.65}
+.audit-next-links strong{color:var(--gold-bright,#f1c44a)}
+.audit-next-links ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:8px 0 0;gap:6px 16px}
+.audit-next-links li+li::before{content:"•";margin-right:16px;color:var(--gold,#d7a72d)}
+.audit-next-links a{color:#f3e5b4;text-decoration:underline;text-underline-offset:3px}
+.audit-next-links p{margin:8px 0 0}
+@media(max-width:600px){.audit-next-links{padding:18px}.audit-next-links ul{display:grid;gap:8px}.audit-next-links li+li::before{content:none}}
