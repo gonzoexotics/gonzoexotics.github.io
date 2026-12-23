@@ -1,0 +1,58 @@
+/* Scoped adjustments requested in the 23 Dec 2026 audit. */
+/* Homepages: retain the desktop brand heading and make the useful mobile content first. */
+#start .home-brand-title{margin:0;max-width:600px;font:500 clamp(58px,7vw,116px)/.82 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:var(--gold-bright)}
+#start .home-brand-title span{display:block;color:#fff}
+#start .home-hero-heading{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#start .home-hero-slogan{display:none}
+#start .home-hero-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+#start .home-hero-actions .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;font-size:14px;letter-spacing:normal;line-height:1.2;text-align:center;width:auto}
+@media(min-width:961px){#start .hero-copy{padding-bottom:24px}#start .hero-copy .lead{margin:24px 0 18px}#start .hero-copy .socials{margin-top:22px}}
+@media(max-width:960px){
+ #start.hero{display:grid;grid-template-columns:minmax(0,1fr);height:auto;min-height:0;overflow:visible;gap:0}
+ #start .hero-copy{display:contents}
+ #start .hero-copy>.eyebrow,#start .hero-copy>.ornament,#start .home-brand-title{display:none}
+ #start .home-hero-heading{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;order:0;margin:20px 20px 9px;max-width:700px;color:#f5f0e4;font:500 clamp(27px,6.9vw,42px)/1.13 Georgia,serif;letter-spacing:-.02em}
+ #start .home-hero-slogan{display:block;order:1;margin:0 20px 14px;color:var(--gold-bright);font-size:14px;line-height:1.5}
+ #start .home-hero-actions{order:2;margin:0 20px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+ #start .home-hero-actions .cta{width:100%;margin:0;padding:9px 10px}
+ #start .hero-photo{order:3;min-height:0;height:clamp(215px,62vw,390px);width:100%}
+ #start .hero-photo img{height:100%;min-height:0;width:100%;object-fit:cover;object-position:50% 49%}
+ #start .hero-photo::before{background:linear-gradient(0deg,#050706 0%,transparent 14%)}
+ #start .hero-copy>.lead{order:4;margin:16px 20px;max-width:none;line-height:1.6}
+ #start .hero-copy>.cta{order:5;width:auto;margin:0 20px;padding:12px 16px;text-align:center}
+ #start .hero-copy>.socials{order:6;margin:22px 20px 28px}
+}
+/* Only the new resource cards. */
+.home-audit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.home-audit-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid var(--line);background:#101410}
+.home-audit-card h3{margin:0;font:500 24px/1.2 Georgia,serif;color:#f5f0e4}
+.home-audit-card p{color:#d7d2c8;line-height:1.6;margin:12px 0 20px;flex:1}
+.home-audit-card .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;padding:10px 12px;line-height:1.25;font-size:14px;letter-spacing:normal;text-align:center}
+@media(max-width:1050px){.home-audit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.home-audit-grid{grid-template-columns:minmax(0,1fr)}}
+/* Related resources: final block on articles and species guides only. */
+.audit-next-links{width:min(1120px,calc(100% - 44px));margin:28px auto 42px;padding:20px 24px;border:1px solid var(--line,#62512f);background:#101410;color:#f3f0e8;line-height:1.65}
+.audit-next-links strong{color:var(--gold-bright,#f1c44a)}
+.audit-next-links ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:8px 0 0;gap:6px 16px}
+.audit-next-links li+li::before{content:"•";margin-right:16px;color:var(--gold,#d7a72d)}
+.audit-next-links a{color:#f3e5b4;text-decoration:underline;text-underline-offset:3px}
+.audit-next-links p{margin:8px 0 0}
+@media(max-width:600px){.audit-next-links{padding:18px}.audit-next-links ul{display:grid;gap:8px}.audit-next-links li+li::before{content:none}}
+.audit-updated{display:block;color:#ded9ce!important;font-size:14px!important;font-weight:400;line-height:1.5!important;margin:12px 0 16px!important}
+.genetics-main>.audit-updated{padding:0 20px;margin-top:20px!important}
+/* Contrast improvements limited to the requested byline and author lead. */
+.chondro-hero .article-byline time,.chondro-hero .article-byline span{color:#e8e4d8}
+.chondro-hero .article-byline span:first-child{color:#f1d58a}
+.author-page .author-hero .lead{color:#f3f0e8}
+.audit-availability{grid-column:1/-1;color:#f3f0e8}
+.audit-availability p{margin:0 0 16px;line-height:1.6}
+.audit-availability-actions{display:flex;flex-wrap:wrap;gap:12px}
+.audit-availability-actions .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;line-height:1.3;text-align:center;letter-spacing:normal}
+@media(max-width:620px){.audit-availability-actions .cta{width:100%}}
+/* Keep the same desktop image framing; grow the hero only if the extra actions need space. */
+@media(min-width:961px){
+ #start.hero{height:auto;min-height:min(760px,calc(100svh - 142px))}
+ #start .hero-photo{height:auto;min-height:min(760px,calc(100svh - 142px));align-self:stretch}
+ #start .hero-photo img{position:absolute;inset:0;height:100%;min-height:0}
+}
+.knowledge-hero h1.audit-knowledge-title{font-size:clamp(42px,6vw,84px);overflow-wrap:normal;line-height:1.04}

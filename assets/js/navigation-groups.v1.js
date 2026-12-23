@@ -2,6 +2,13 @@
 (() => {
  const nav=document.querySelector('.main-nav');if(!nav)return;
  const toggle=document.querySelector('.menu-toggle');nav.id=nav.id||'site-primary-navigation';if(toggle)toggle.setAttribute('aria-controls',nav.id);
+ // Insert the feeding calculator first, preserving the existing menu entries.
+ const tools=nav.querySelector('#nav-tools-submenu');
+ if(tools){const en=document.documentElement.lang.toLowerCase().startsWith('en');
+  const href=en?'/english/feeding-calculator/':'/narzedzia/kalkulator-karmienia/';
+  const existing=[...tools.querySelectorAll('a')].find(a=>a.getAttribute('href')===href);
+  const link=existing||document.createElement('a');link.href=href;link.textContent=en?'Snake Feeding Calculator':'Kalkulator karmienia węża';tools.prepend(link);
+ }
  const groups=[...nav.querySelectorAll('.nav-group')];
  const control=g=>g.querySelector('.nav-disclosure'),panel=g=>g.querySelector('.nav-submenu');
  const set=(g,open)=>{delete g.dataset.hoverOpen;control(g).setAttribute('aria-expanded',String(open));panel(g).hidden=!open;};
