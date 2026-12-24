@@ -29,7 +29,7 @@
 .reproduction-article .enclosure-body figure.reproduction-photo{display:block;width:min(100%,780px);margin:30px auto 42px;content-visibility:visible;contain-intrinsic-size:none}
 .reproduction-article .enclosure-body figure.reproduction-photo--portrait{width:min(100%,530px)}
 .reproduction-article .enclosure-body figure.reproduction-photo--small{width:min(100%,420px)}
-.reproduction-article .enclosure-body figure.reproduction-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto;filter:none;border-radius:8px}
+.reproduction-article .enclosure-body figure.reproduction-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none;border-radius:8px}
 .reproduction-article .enclosure-body .clinical{margin:30px 0;padding:18px 22px;background:#141a13;border-left:3px solid #e5c879;border-radius:0 8px 8px 0}
 .reproduction-article .enclosure-body .clinical strong{color:#e5c879}
 .reproduction-article .enclosure-body .clinical p{margin:8px 0 0}
