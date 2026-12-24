@@ -1,0 +1,39 @@
+/* Gonzo Exotics – article header standard (PL + EN). Loaded only on knowledge articles. */
+.article-social-links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;align-items:center;min-width:0}
+.article-social-links .article-social-link{display:inline-flex;align-items:center;gap:9px;min-height:44px;max-width:100%;padding:10px 15px;box-sizing:border-box;border:1px solid #6c5932;border-radius:8px;background:#121711;color:#f5e9cf;text-decoration:none;font:600 14px/1.35 system-ui,sans-serif;letter-spacing:normal;overflow-wrap:anywhere;transition:background .15s,border-color .15s}
+.article-social-links .article-social-link:hover{background:#242b1f;border-color:#e5c879;color:#fff}
+.article-social-links .article-social-link:focus-visible{outline:2px solid #e5c879;outline-offset:3px}
+.article-social-link svg{flex:none;width:22px;height:22px;display:block}
+.article-social-link--instagram svg{color:#f18cb8}
+.article-social-link--facebook svg{color:#83b4ff}
+/* The title and social links occupy the first row before any hero image.
+   The original deck/byline appear below, beside the photo on large screens. */
+.article-page article .article-social-standard{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(16px,3vw,34px);align-items:center;max-width:1120px;min-height:0;margin-inline:auto;padding:clamp(28px,5vw,58px) clamp(18px,3vw,32px);box-sizing:border-box;background:transparent}
+.article-page article .article-social-standard .article-heading{grid-column:1/-1;min-width:0;order:0}
+.article-page article .article-social-standard h1{max-width:100%;overflow-wrap:break-word;line-height:1.08;margin:12px 0 16px}
+.article-page article .article-social-standard .article-social-links{margin-bottom:0}
+.article-page article .article-social-standard .article-hero-photo,.article-page article .article-social-standard>img{grid-column:1;order:1;min-width:0;min-height:0;height:auto;max-height:none;overflow:visible}
+.article-page article .article-social-standard .article-hero-photo{background:transparent}
+.article-page article .article-social-standard .article-hero-photo:after{display:none}
+.article-page article .article-social-standard .article-hero-photo img,.article-page article .article-social-standard>img{display:block;width:auto;max-width:100%;height:auto;max-height:min(65vh,680px);margin-inline:auto;object-fit:contain;aspect-ratio:auto}
+.article-page article .article-social-standard .article-hero-copy,.article-page article .article-social-standard .article-summary{grid-column:2;order:2;display:block;min-width:0;padding:0;background:transparent;overflow-wrap:break-word}
+.article-page article .article-social-standard .article-hero-copy .article-byline{margin:0}
+.article-page article .article-social-standard.compare-hero .compare-hero-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;height:auto;min-height:0;max-height:none;align-items:center}
+.article-page article .article-social-standard.compare-hero .compare-hero-photos figure{height:auto;min-height:0;margin:0}
+.article-page article .article-social-standard.compare-hero .compare-hero-photos figure:after{display:none}
+.article-page article .article-social-standard .article-byline{overflow-wrap:anywhere}
+@media(max-width:860px){.article-page article .article-social-standard{grid-template-columns:minmax(0,1fr);gap:20px}.article-page article .article-social-standard .article-hero-copy,.article-page article .article-social-standard .article-summary{grid-column:1}.article-page article .article-social-standard .article-hero-photo img,.article-page article .article-social-standard>img{max-height:min(70vh,680px)}.article-page article .article-social-standard h1{font-size:clamp(32px,7vw,50px)}}
+@media(max-width:430px){.article-social-links{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.article-social-links .article-social-link{width:100%;justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.article-social-links .article-social-link{transition:none}}
+/* New reproductive article: original proportions, without labels or filters. */
+.reproduction-article .enclosure-body figure.reproduction-photo{display:block;width:min(100%,780px);margin:30px auto 42px;content-visibility:visible;contain-intrinsic-size:none}
+.reproduction-article .enclosure-body figure.reproduction-photo--portrait{width:min(100%,530px)}
+.reproduction-article .enclosure-body figure.reproduction-photo--small{width:min(100%,420px)}
+.reproduction-article .enclosure-body figure.reproduction-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto;filter:none;border-radius:8px}
+.reproduction-article .enclosure-body .clinical{margin:30px 0;padding:18px 22px;background:#141a13;border-left:3px solid #e5c879;border-radius:0 8px 8px 0}
+.reproduction-article .enclosure-body .clinical strong{color:#e5c879}
+.reproduction-article .enclosure-body .clinical p{margin:8px 0 0}
+.reproduction-article .enclosure-body .refs{border-top:1px solid #5b4b2f;padding-top:24px;margin-top:30px}
+.reproduction-article .enclosure-body .refs li{overflow-wrap:anywhere;line-height:1.6;margin:10px 0}
+.reproduction-article .enclosure-body .signature strong{color:#e5c879}
+.reproduction-article .enclosure-body .social{display:flex;flex-wrap:wrap;gap:10px 22px;margin-bottom:32px}
