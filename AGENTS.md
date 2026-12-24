@@ -21,3 +21,10 @@ Ta zasada uzupełnia pozostałe wymogi redakcyjne projektu: nie wymyślaj doświ
 - Adresy: https://www.instagram.com/gonzo.terrarystyka/ i https://www.facebook.com/groups/1570305001466011/. Oba z `target="_blank" rel="noopener noreferrer"`, bez zależności od JS. Nie usuwaj istniejących końcowych odnośników, jeśli są częścią zatwierdzonego tekstu.
 - Fotografie mają zachowywać proporcje, bez deformacji lub generatywnej zmiany wyglądu zwierząt. Stosuj poprawne alt i width/height, preferuj WebP w wysokiej jakości oraz loading="lazy" dla zdjęć w treści; główne zdjęcie ładowane eager. Nie dodawaj widocznych podpisów.
 - Uzupełniaj obie bazy wiedzy, sitemap.xml i feed.xml. Sprawdzaj canonical, wzajemne hreflang, linki, widok mobilny i rzeczywiście opublikowane strony.
+
+## Jeden najnowszy artykuł (PL i EN)
+
+- „Nowy wpis” / „New article” to zawsze dokładnie jeden, ostatnio opublikowany artykuł, w obu językach. Dotyczy strony głównej i bazy wiedzy. Przy każdej publikacji zastąp zawartość istniejącego pojedynczego odnośnika `data-latest-article="pl"` / `data-latest-article="en"`, nie dodawaj kolejnej sekcji ani kolejnego oznaczenia „Nowy wpis”.
+- Poprzedni artykuł pozostaje bez zmian pod dotychczasowym adresem i w swojej kategorii, RSS oraz mapie witryny. Nie usuwaj treści ani linków działowych. W archiwum może pozostać zwykła karta, bez oznaczenia o nowości.
+- Kanał `feed.xml` musi mieć prawidłowe `pubDate` dla obu wersji nowego artykułu. Wspólny skrypt `/assets/js/latest-article.v1.js` odświeża istniejący pojedynczy slot na podstawie najnowszego wpisu RSS dla danego języka. Aktualizuj także statyczny fallback w czterech stronach: `index.html`, `baza-wiedzy.html`, `english/home/index.html`, `english/knowledge/index.html` (ważne dla SEO i użytkowników bez JS).
+- Przy korekcie istniejącego artykułu nie zmieniaj jego pierwotnego czasu publikacji w RSS ani kolejności. Zweryfikuj, że każdy z czterech widoków zawiera dokładnie jeden slot i wszystkie poprzednie artykuły są dostępne w swoich działach.
