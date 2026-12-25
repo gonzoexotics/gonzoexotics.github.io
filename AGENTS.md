@@ -34,3 +34,9 @@ Ta zasada uzupełnia pozostałe wymogi redakcyjne projektu: nie wymyślaj doświ
 - Każda nowo dodawana karta materiału informacyjnego do pobrania w darmowej bibliotece Gonzo Exotics musi mieć bezpośrednio pod przyciskiem „Pobierz bezpłatnie” link „Dołącz do grupy na FB →” z adresem https://facebook.com/groups/1570305001466011/, otwierany w nowej karcie (`target="_blank" rel="noopener noreferrer"`). Zachowaj wielkość czcionki taką samą jak w przycisku pobierania i używaj klasy `shelf-facebook-link`. W wersji angielskiej stosuj odpowiednik językowy. Nie modyfikuj mechanizmu pobierania ani newslettera.
 - Nad kartami zachowaj jeden klikalny pasek `shelf-facebook-banner` z dotychczasową treścią, ciemnym tłem, złotym obramowaniem i kremowym tekstem o grubości 600. Nie dodawaj nowego paska dla każdej karty.
 - Przed publikacją nowego materiału sprawdź, czy pod jego przyciskiem pobierania znajduje się odnośnik FB i czy działa on w nowej karcie.
+
+## Stałe przypisanie do kategorii i karty gatunku
+
+- Każdy nowy artykuł musi od momentu publikacji występować równocześnie w pojedynczym wyróżnieniu „Nowy wpis” / „New article” oraz w stałym spisie właściwej kategorii w Bazie wiedzy (PL i EN). Jeżeli dotyczy gatunku, w obu wersjach jego podstrony w sekcji „Baza wiedzy o [gatunku]” / „Knowledge base on [species]” dodaj również stały odnośnik do artykułu.
+- Przy następnym wpisie zastępuj wyłącznie zawartość wyróżnienia. Nie usuwaj linków poprzedniego artykułu z żadnego spisu kategorii ani z karty gatunku. Jeśli brakuje któregoś linku, przywróć go bez zmieniania artykułu. Aktualizuj licznik materiałów w odpowiedniej kategorii, jeżeli występuje.
+- Po wdrożeniu sprawdź na publicznej stronie: otwartą kategorię w Bazie wiedzy, kartę gatunku, jedyny najnowszy wpis oraz bezpośrednią dostępność obu artykułów, w językach PL i EN. Nie wystarczy sprawdzić, czy plik artykułu istnieje w repozytorium.
