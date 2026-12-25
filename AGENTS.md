@@ -28,3 +28,9 @@ Ta zasada uzupełnia pozostałe wymogi redakcyjne projektu: nie wymyślaj doświ
 - Poprzedni artykuł pozostaje bez zmian pod dotychczasowym adresem i w swojej kategorii, RSS oraz mapie witryny. Nie usuwaj treści ani linków działowych. W archiwum może pozostać zwykła karta, bez oznaczenia o nowości.
 - Kanał `feed.xml` musi mieć prawidłowe `pubDate` dla obu wersji nowego artykułu. Wspólny skrypt `/assets/js/latest-article.v1.js` odświeża istniejący pojedynczy slot na podstawie najnowszego wpisu RSS dla danego języka. Aktualizuj także statyczny fallback w czterech stronach: `index.html`, `baza-wiedzy.html`, `english/home/index.html`, `english/knowledge/index.html` (ważne dla SEO i użytkowników bez JS).
 - Przy korekcie istniejącego artykułu nie zmieniaj jego pierwotnego czasu publikacji w RSS ani kolejności. Zweryfikuj, że każdy z czterech widoków zawiera dokładnie jeden slot i wszystkie poprzednie artykuły są dostępne w swoich działach.
+
+## Odnośniki do grupy FB przy darmowych materiałach
+
+- Każda nowo dodawana karta materiału informacyjnego do pobrania w darmowej bibliotece Gonzo Exotics musi mieć bezpośrednio pod przyciskiem „Pobierz bezpłatnie” link „Dołącz do grupy na FB →” z adresem https://facebook.com/groups/1570305001466011/, otwierany w nowej karcie (`target="_blank" rel="noopener noreferrer"`). Zachowaj wielkość czcionki taką samą jak w przycisku pobierania i używaj klasy `shelf-facebook-link`. W wersji angielskiej stosuj odpowiednik językowy. Nie modyfikuj mechanizmu pobierania ani newslettera.
+- Nad kartami zachowaj jeden klikalny pasek `shelf-facebook-banner` z dotychczasową treścią, ciemnym tłem, złotym obramowaniem i kremowym tekstem o grubości 600. Nie dodawaj nowego paska dla każdej karty.
+- Przed publikacją nowego materiału sprawdź, czy pod jego przyciskiem pobierania znajduje się odnośnik FB i czy działa on w nowej karcie.
