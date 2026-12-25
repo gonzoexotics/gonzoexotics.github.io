@@ -40,3 +40,9 @@ Ta zasada uzupełnia pozostałe wymogi redakcyjne projektu: nie wymyślaj doświ
 - Każdy nowy artykuł musi od momentu publikacji występować równocześnie w pojedynczym wyróżnieniu „Nowy wpis” / „New article” oraz w stałym spisie właściwej kategorii w Bazie wiedzy (PL i EN). Jeżeli dotyczy gatunku, w obu wersjach jego podstrony w sekcji „Baza wiedzy o [gatunku]” / „Knowledge base on [species]” dodaj również stały odnośnik do artykułu.
 - Przy następnym wpisie zastępuj wyłącznie zawartość wyróżnienia. Nie usuwaj linków poprzedniego artykułu z żadnego spisu kategorii ani z karty gatunku. Jeśli brakuje któregoś linku, przywróć go bez zmieniania artykułu. Aktualizuj licznik materiałów w odpowiedniej kategorii, jeżeli występuje.
 - Po wdrożeniu sprawdź na publicznej stronie: otwartą kategorię w Bazie wiedzy, kartę gatunku, jedyny najnowszy wpis oraz bezpośrednią dostępność obu artykułów, w językach PL i EN. Nie wystarczy sprawdzić, czy plik artykułu istnieje w repozytorium.
+
+## Spójność wyglądu i pełnego archiwum Bazy wiedzy (PL i EN)
+
+- W obu wersjach Bazy wiedzy po nagłówku umieszczaj pojedynczą sekcję „Nowy wpis” / „New article”, a następnie sześć rozwijanych działów ze zdjęciami w tej samej kolejności, z tym samym układem responsywnym i licznikami. Wersja PL jest wzorcem układu, nie usuwaj istniejących adresów i odnośników.
+- Każdy materiał musi mieć odpowiednik w spisie właściwego działu w obu językach. Jeżeli nie ma jeszcze opublikowanego tłumaczenia, zachowaj działający link do PL, oznacz go „(PL)” oraz hreflang="pl"; po publikacji tłumaczenia zastąp go właściwym angielskim URL. Nie twórz odnośników do nieistniejących stron.
+- Przy publikacji lub zmianie układu porównaj listę wszystkich plików artykułów z zawartością kategorii oraz kart gatunków. Sprawdź zgodność zdjęć, liczników, linków i położenia najnowszego wpisu na obu publicznych stronach.
