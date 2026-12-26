@@ -187,7 +187,7 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     banner.innerHTML = `
       <div class="analytics-consent__copy">
         <strong id="analytics-consent-title">${consentCopy.title}</strong>
-        <p>${consentCopy.description} <a href="/polityka-prywatnosci.html">${consentCopy.policy}</a>.</p>
+        <p>${consentCopy.description} <a href="${isEnglishPage ? '/english/privacy/' : '/polityka-prywatnosci.html'}">${consentCopy.policy}</a>.</p>
       </div>
       <div class="analytics-consent__actions">
         <button type="button" class="analytics-consent__button analytics-consent__button--secondary" data-analytics-reject>${consentCopy.reject}</button>
