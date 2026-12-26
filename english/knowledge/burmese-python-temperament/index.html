@@ -62,6 +62,12 @@
 .temperament-article article .discussion-link{display:inline-block;margin:12px 0 0;color:#dfc078;font-weight:650}
 .temperament-article article h2[id]{scroll-margin-top:135px}
 @media(max-width:680px){.temperament-article article .contents ul{columns:1}.temperament-article article .table-wrap table,.temperament-article article .table-wrap tbody,.temperament-article article .table-wrap tr,.temperament-article article .table-wrap th,.temperament-article article .table-wrap td{display:block;width:100%;box-sizing:border-box}.temperament-article article .table-wrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.temperament-article article .table-wrap tr{margin-bottom:12px;border:1px solid #4a4230}.temperament-article article .table-wrap td{border:0;border-top:1px solid #4a4230;padding:10px}.temperament-article article .table-wrap td:before{content:attr(data-label);display:block;color:#dfc078;font-weight:650;font-size:12px;margin-bottom:4px}.temperament-article article .article-photo img.portrait{max-height:none}.temperament-article article .study,.temperament-article article .concepts,.temperament-article article .myths{padding:15px}}
+
+/* Keep the article photos independent of homepage hero sizing. */
+.temperament-article article figure.article-photo{min-height:0;height:auto;max-height:none;content-visibility:visible;contain-intrinsic-size:none;border:0;background:transparent;overflow:visible}
+.temperament-article article figure.hero-photo{min-height:0;height:auto;max-height:none;position:static}
+.temperament-article article figure.hero-photo img{width:auto;height:auto;max-width:100%;object-fit:contain}
+@media(max-width:680px){.temperament-article article .table-wrap caption{display:block;width:100%;max-width:100%;box-sizing:border-box;white-space:normal}.temperament-article article figure.hero-photo img{max-height:none}}
 </style></head><body class="article-page enclosure-article temperament-article"><header class="site-header">
 
     <a class="brand" href="/english/home/" aria-label="Gonzo Exotics - home">
