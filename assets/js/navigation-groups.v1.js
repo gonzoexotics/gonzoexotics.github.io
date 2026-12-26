@@ -3,11 +3,12 @@
  const nav=document.querySelector('.main-nav');if(!nav)return;
  const toggle=document.querySelector('.menu-toggle');nav.id=nav.id||'site-primary-navigation';if(toggle)toggle.setAttribute('aria-controls',nav.id);
  const en=document.documentElement.lang.toLowerCase().startsWith('en');
- // Gallery follows Species throughout both language menus. The English gallery is not yet available.
+ // Gallery follows Species throughout both language menus.
  const species=[...nav.children].find(a=>a.matches('a')&&new URL(a.href,location.href).hash==='#gatunki');
- if(species&&!nav.querySelector(':scope > a[href="/galeria.html"]')){
-  const gallery=document.createElement('a');gallery.href='/galeria.html';gallery.textContent=en?'Gallery':'Galeria';species.after(gallery);
-  if(location.pathname==='/galeria.html')gallery.setAttribute('aria-current','page');
+ const galleryHref=en?'/english/gallery/':'/galeria.html';
+ if(species&&!nav.querySelector(':scope > a[href="'+galleryHref+'"]')){
+  const gallery=document.createElement('a');gallery.href=galleryHref;gallery.textContent=en?'Gallery':'Galeria';species.after(gallery);
+  if(location.pathname===galleryHref)gallery.setAttribute('aria-current','page');
  }
  // All tools first, then the feeding calculator, preserving the remaining labels and links.
  const tools=nav.querySelector('#nav-tools-submenu');
