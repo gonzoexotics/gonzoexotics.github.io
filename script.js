@@ -78,6 +78,10 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
     settings: 'Ustawienia prywatności'
   };
 
+  if (document.body?.dataset.academy) consentCopy.description += isEnglishPage
+    ? ' The Academy also measures course navigation, completion, exam outcomes and printing in aggregate; notes, answers and names are never sent as event parameters.'
+    : ' W Akademii mierzymy także nawigację, ukończenie kursu, wyniki zaliczenia i wydruki. Treści notatek, odpowiedzi ani imion i nazwisk nie przesyłamy w parametrach zdarzeń.';
+  
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function gtag(){ window.dataLayer.push(arguments); };
 
@@ -136,6 +140,8 @@ if(lightbox){const lbImg=lightbox.querySelector('img');document.querySelectorAll
   };
 
   const startAnalytics = () => {
+    // Academy previews are isolated: never load the production tag on draft/other origins.
+    if (document.body?.dataset.academy && (location.hostname !== 'gonzoexotics.pl' || location.protocol !== 'https:' || document.querySelector('meta[name=robots][content*="noindex"]'))) return;
     if (analyticsStarted) return;
     analyticsStarted = true;
 

@@ -2630,6 +2630,34 @@
     <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/hierarchia-dominacja-konflikty-surykatek/tofik1.webp</image:loc></image:image>
     <image:image><image:loc>https://gonzoexotics.pl/assets/images/blog/hierarchia-dominacja-konflikty-surykatek/tofik2.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://gonzoexotics.pl/akademia/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gonzoexotics.pl/akademia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gonzoexotics.pl/english/academy/"/>
+    <image:image><image:loc>https://gonzoexotics.pl/akademia/pierwszy-waz/assets/photos/hero.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gonzoexotics.pl/english/academy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gonzoexotics.pl/akademia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gonzoexotics.pl/english/academy/"/>
+    <image:image><image:loc>https://gonzoexotics.pl/akademia/pierwszy-waz/assets/photos/hero.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gonzoexotics.pl/akademia/pierwszy-waz/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gonzoexotics.pl/akademia/pierwszy-waz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gonzoexotics.pl/english/academy/first-snake/"/>
+    <image:image><image:loc>https://gonzoexotics.pl/akademia/pierwszy-waz/assets/photos/hero.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gonzoexotics.pl/english/academy/first-snake/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gonzoexotics.pl/akademia/pierwszy-waz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gonzoexotics.pl/english/academy/first-snake/"/>
+    <image:image><image:loc>https://gonzoexotics.pl/akademia/pierwszy-waz/assets/photos/hero.webp</image:loc></image:image>
+  </url>
 </urlset>
 
 

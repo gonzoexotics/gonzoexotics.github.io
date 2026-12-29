@@ -3,6 +3,14 @@
  const nav=document.querySelector('.main-nav');if(!nav)return;
  const toggle=document.querySelector('.menu-toggle');nav.id=nav.id||'site-primary-navigation';if(toggle)toggle.setAttribute('aria-controls',nav.id);
  const en=document.documentElement.lang.toLowerCase().startsWith('en');
+ // Academy follows Knowledge Base; preserve all other navigation links.
+ const academyHref=en?'/english/academy/':'/akademia/';
+ const knowledge=[...nav.children].find(a=>a.matches('a') && /^(?:baza wiedzy|knowledge base)$/i.test(a.textContent.trim()));
+ if(knowledge&&!nav.querySelector(':scope > a[data-academy-nav]')){
+  const academy=document.createElement('a');academy.href=academyHref;academy.textContent=en?'Academy':'Akademia';academy.dataset.academyNav='';knowledge.after(academy);
+ }
+ const academy=nav.querySelector(':scope > a[data-academy-nav]');
+ if(academy&&location.pathname.startsWith(academyHref)){academy.setAttribute('aria-current','page');academy.classList.add('active')}
  // Gallery follows Species throughout both language menus.
  const species=[...nav.children].find(a=>a.matches('a')&&new URL(a.href,location.href).hash==='#gatunki');
  const galleryHref=en?'/english/gallery/':'/galeria.html';
