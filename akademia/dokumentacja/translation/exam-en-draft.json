@@ -1,0 +1,482 @@
+[
+  {
+    "q": "A room is at 23°C (73°F). A corn snake's enclosure reads 29°C (84°F) near the heater and 28°C (82°F) in the cool corner. What will you do?",
+    "a": [
+      "Leave it because one reading is correct",
+      "Improve the gradient and independently verify both readings before purchase",
+      "Increase humidity to solve the problem",
+      "Set the thermostat to 30°C (86°F)"
+    ],
+    "correct": 1,
+    "why": "The snake needs a genuine choice of microclimates, not a uniform temperature.",
+    "critical": false
+  },
+  {
+    "q": "After the thermostat probe was moved, the python's hide is at 37°C (99°F) and the cool zone at 32°C (90°F). The snake is breathing with its mouth open. What should you do first?",
+    "a": [
+      "Spray ice-cold water on it",
+      "Lower the setting by 1°C (1.8°F) and wait until tomorrow",
+      "Open the enclosure and leave the snake unattended",
+      "Safely disconnect the heat, move the animal to a moderate-temperature area and urgently contact a vet"
+    ],
+    "correct": 3,
+    "why": "Overheating without access to a cool refuge, accompanied by breathing difficulties, is an urgent situation.",
+    "critical": true
+  },
+  {
+    "q": "An adult ball python has refused two meals. Its enclosure was relocated, and it has not lost weight. What is the best first step?",
+    "a": [
+      "Increase the size of the next meal",
+      "Check conditions, stress and weight; monitor and seek help if symptoms arise",
+      "Force-feed to prevent weight loss",
+      "Leave live prey in overnight"
+    ],
+    "correct": 1,
+    "why": "An objective assessment, not pressure to feed, should guide decisions after a refused meal.",
+    "critical": false
+  },
+  {
+    "q": "In Poland, a seller offers L. californiae with a receipt and claims a name change removed it from the invasive alien species (IAS) list. What do you do?",
+    "a": [
+      "Do not buy; the list covers the taxon, and check its status with Poland's General Directorate for Environmental Protection (GDOŚ)",
+      "Buy if you do not intend to breed it",
+      "Buy if you belong to a reptile-keeping group",
+      "Simply report the purchase later to the county authority"
+    ],
+    "correct": 0,
+    "why": "Ordinary purchase is prohibited: the EU IAS rules are separate from CITES registration requirements.",
+    "critical": true
+  },
+  {
+    "q": "A snake measuring 145 cm (4 ft 9 in) is to be kept in an enclosure measuring 100 × 50 × 50 cm (39 × 20 × 20 in). What matters most?",
+    "a": [
+      "Choose a larger enclosure allowing full extension and a temperature gradient",
+      "Add more furnishings; enclosure length is secondary",
+      "Coil the snake up when measuring its length",
+      "Change the lighting rather than the enclosure"
+    ],
+    "correct": 0,
+    "why": "Total body length and usable space matter for welfare.",
+    "critical": false
+  },
+  {
+    "q": "A python was fed 52 hours ago and appears calm. You want to do a photo shoot. What is appropriate?",
+    "a": [
+      "Handle it for a long time because 48 hours have passed",
+      "Weigh and photograph it after every meal",
+      "Follow the course's precautionary guidance and wait at least 72 hours, longer if necessary",
+      "Move it into a container of water"
+    ],
+    "correct": 2,
+    "why": "The course uses a more cautious 72-hour minimum; there is no justification for unnecessary handling during digestion.",
+    "critical": false
+  },
+  {
+    "q": "The thermostat has stopped working, night-time temperatures are falling and the heater cable is damaged. How do you respond?",
+    "a": [
+      "Place the snake directly on a hot-water bottle",
+      "Safely disconnect the faulty equipment, arrange a monitored warm location and get a qualified repair",
+      "Tape the damaged cable and reconnect it",
+      "Run the heater without a controller for an hour"
+    ],
+    "correct": 1,
+    "why": "Never use damaged electrical equipment or an unregulated heat source.",
+    "critical": true
+  },
+  {
+    "q": "A corn snake's body is 2 cm (0.8 in) wide. Thawed rodents measuring 1.9 cm (0.75 in) and 3.2 cm (1.26 in) across are available. If body condition is appropriate, what do you choose?",
+    "a": [
+      "Live prey, to assess its appetite better",
+      "The larger rodent, to avoid feeding frequently",
+      "Cautiously choose the 1.9 cm rodent, assess tolerance and monitor weight trends",
+      "Both at once"
+    ],
+    "correct": 2,
+    "why": "Choose prey size and feeding frequency according to body condition; bigger is not necessarily better.",
+    "critical": false
+  },
+  {
+    "q": "Several pieces of shed skin remain and an eye looks abnormal. What should you do?",
+    "a": [
+      "Pull off dry skin with tweezers",
+      "Keep humidity permanently at 100%",
+      "Bathe it in hot water and massage the eye",
+      "Check microclimate and hydration, do not peel the retained eye cap, and consult a vet"
+    ],
+    "correct": 3,
+    "why": "Do not manipulate the surface of the eye; shedding problems have several possible causes.",
+    "critical": true
+  },
+  {
+    "q": "In Poland, you are buying a python from a commercial seller who shows its provenance reference number in a photograph. What should you do before collection?",
+    "a": [
+      "A phone number is enough",
+      "Register it without proof of provenance",
+      "No documents are needed because the seller runs a business",
+      "Check the appropriate legal-provenance document and prepare to fulfil your own registration obligation"
+    ],
+    "correct": 3,
+    "why": "The commercial seller's status does not transfer an exemption to a private buyer.",
+    "critical": false
+  },
+  {
+    "q": "A ball python's warm hide is at 31°C (88°F), the cool side at 25°C (77°F) and humidity at 65%, but the entire substrate has been wet for days. What do you assess?",
+    "a": [
+      "Only the hygrometer reading",
+      "Increase misting until humidity is 80%",
+      "Ventilation, substrate condition, measurement method and access to a dry area",
+      "Reduce heating so the substrate does not dry out"
+    ],
+    "correct": 2,
+    "why": "Air humidity is not the same as constantly wet substrate.",
+    "critical": false
+  },
+  {
+    "q": "You find an empty enclosure. There is a cat in the home and doors are open. What is the order of action?",
+    "a": [
+      "Put adhesive traps near the doors",
+      "Secure exits and isolate the cat; then safely search likely refuges",
+      "Search near the heater and leave the cat free to roam",
+      "Search only inside the enclosure"
+    ],
+    "correct": 1,
+    "why": "Secure the area and do not use adhesive traps or other dangerous traps.",
+    "critical": true
+  },
+  {
+    "q": "An adult python has fat folds, continues to gain weight and still responds strongly to food. What is appropriate?",
+    "a": [
+      "Raise temperatures above the recommended range",
+      "Assess body condition, weight trend and husbandry; adjust the feeding plan with a vet",
+      "Introduce several months of fasting without assessment",
+      "Feed because a strong feeding response means hunger"
+    ],
+    "correct": 1,
+    "why": "A strong feeding response is not evidence of appropriate body condition.",
+    "critical": false
+  },
+  {
+    "q": "A power cut occurs and the room temperature is falling. You have a transport container and a chemical heat pack. How do you assess the plan?",
+    "a": [
+      "Close the ventilation and put the heat pack directly against the snake",
+      "Feed the snake to give it energy",
+      "Start a generator in the garage",
+      "Arrange a safe, monitored refuge, keep the heat source separated from the animal and maintain ventilation"
+    ],
+    "correct": 3,
+    "why": "Avoid burns, inadequate ventilation and exhaust fumes; feeding requires a stable gradient.",
+    "critical": true
+  },
+  {
+    "q": "A photo shows a snake in its enclosure but no thermometer is visible. Can the photo confirm appropriate temperatures?",
+    "a": [
+      "Yes, if it was taken at a zoo",
+      "Yes, if the snake is under a lamp",
+      "No; measurements and probe positions are needed",
+      "Yes, if plants are present"
+    ],
+    "correct": 2,
+    "why": "A photograph documents appearance, not environmental measurements.",
+    "critical": false
+  },
+  {
+    "q": "After purchase, a snake persistently breathes with its mouth open and has nasal discharge. What do you do first?",
+    "a": [
+      "Change only the substrate",
+      "Isolate it from other reptiles, maintain appropriate conditions and urgently seek a reptile vet",
+      "Give it an antibiotic dose at home",
+      "Feed it a small rodent"
+    ],
+    "correct": 1,
+    "why": "Respiratory difficulties may indicate an urgent health problem.",
+    "critical": true
+  },
+  {
+    "q": "A corn snake has been growing for months. Its enclosure is almost empty and it spends time beneath the lid. What is appropriate?",
+    "a": [
+      "Remove all hides",
+      "Keep it in a smaller box",
+      "Offer another prey item",
+      "Check security, space and enrichment; do not automatically assume hunger"
+    ],
+    "correct": 3,
+    "why": "Activity is not a simple measure of appetite.",
+    "critical": false
+  },
+  {
+    "q": "In Poland, a python was purchased on 1 December. The private keeper lives in a different county (powiat) from where the animal is kept. Where and when must registration be made?",
+    "a": [
+      "With the competent county authority (starosta) for the place where the animal is kept, within 14 days of acquisition",
+      "At any office within a year",
+      "With the regional environmental protection authority within a month",
+      "Only with the seller during the transaction"
+    ],
+    "correct": 0,
+    "why": "Article 64 of Poland's Nature Conservation Act specifies jurisdiction by place of keeping and a 14-day deadline. Other countries may have different rules.",
+    "critical": false
+  },
+  {
+    "q": "The RSPCA recommends a different humidity range from another guide. How should you use this information?",
+    "a": [
+      "Take the average and maintain it regardless of the animal's condition",
+      "Choose the highest value",
+      "Ignore all the values",
+      "Check measurement location and method, the microclimate, the individual animal and species-specific ranges"
+    ],
+    "correct": 3,
+    "why": "Differences in measurement methods and context explain some discrepancies.",
+    "critical": false
+  },
+  {
+    "q": "A small, positively identified corn snake has bitten and released you, breaking the skin. What do you do?",
+    "a": [
+      "Apply alcohol to the wound and wait a week",
+      "Wash with soap and water, dress the wound and contact a healthcare professional about the injury and tetanus",
+      "Apply a tourniquet",
+      "Leave the wound unwashed"
+    ],
+    "correct": 1,
+    "why": "Wound hygiene and medical assessment are important. Severe bleeding or breathing difficulty requires emergency help (112 in Poland and the EU; use the local emergency number elsewhere).",
+    "critical": true
+  },
+  {
+    "q": "You have just bought a juvenile snake and want to show it to friends immediately. What is more sensible?",
+    "a": [
+      "Feed immediately regardless of conditions",
+      "Display it without a hide",
+      "Allow quiet acclimatisation, provide hides and observe; handle later",
+      "Handle for long periods every day until it gets used to you"
+    ],
+    "correct": 2,
+    "why": "Minimise stress in the new environment.",
+    "critical": false
+  },
+  {
+    "q": "Regurgitated prey is in the enclosure. The snake has recently been kept too cool. What do you do?",
+    "a": [
+      "Reduce water availability to lower humidity",
+      "Remove the remains, assess temperatures and condition, consult a vet and do not immediately feed again",
+      "Move the snake onto a hot rock",
+      "Offer another prey item today"
+    ],
+    "correct": 1,
+    "why": "Regurgitation calls for assessment and caution; recurrence or accompanying symptoms requires urgent consultation.",
+    "critical": false
+  },
+  {
+    "q": "Two snakes share an enclosure, and the keeper says they are fed separately. What should you consider?",
+    "a": [
+      "Individual housing reduces competition, stress and risk, especially for kingsnakes",
+      "All snakes are social",
+      "Snakes can be housed together if similar in length",
+      "Only males can live together"
+    ],
+    "correct": 0,
+    "why": "Sharing an enclosure increases risks; kingsnakes can prey on other snakes.",
+    "critical": false
+  },
+  {
+    "q": "An unidentified snake is in a basement. Someone has been bitten and its species is uncertain. What do you do?",
+    "a": [
+      "Wait for swelling to appear",
+      "Capture the snake for identification",
+      "Call emergency services immediately (112 in Poland and the EU), minimise the casualty's movement and do not catch the snake",
+      "Cut the wound and apply a tourniquet"
+    ],
+    "correct": 2,
+    "why": "Uncertain identification requires an urgent response.",
+    "critical": true
+  },
+  {
+    "q": "The thermostat is set to 31°C (88°F), but the probe is unsecured outside the warm hide. What is wrong?",
+    "a": [
+      "Only the hygrometer should be replaced",
+      "The 31°C setting alone guarantees safety",
+      "The probe is not measuring the intended location; secure it correctly for the setup and verify independently",
+      "The probe should be outside the enclosure"
+    ],
+    "correct": 2,
+    "why": "The controller responds to the probe's reading; independent verification is essential.",
+    "critical": false
+  },
+  {
+    "q": "You plan to buy a python before the weekend, but night-time temperatures fluctuate in the empty enclosure and you have not found a vet. What should you do?",
+    "a": [
+      "Postpone the purchase until complete cycles are stable and care arrangements are prepared",
+      "Set the heater to maximum",
+      "Arrange collection and check afterwards",
+      "Block the ventilation"
+    ],
+    "correct": 0,
+    "why": "The animal must not be used to test whether an enclosure is ready.",
+    "critical": false
+  },
+  {
+    "q": "In Poland, the breeder says a confirmed P. guttatus does not require registration under Article 64. What is still worth doing?",
+    "a": [
+      "Discard the receipt",
+      "Register any species as a python",
+      "Apply for an IAS permit without checking status",
+      "Keep proof of acquisition and provenance and verify current identification and legal status"
+    ],
+    "correct": 3,
+    "why": "Absence of a particular obligation does not remove the need to verify provenance.",
+    "critical": false
+  },
+  {
+    "q": "During routine handling, the snake retreats and adopts a defensive posture. The task can wait until tomorrow. What do you do?",
+    "a": [
+      "Lift it by the tail",
+      "Spray it to stop its defensive behaviour",
+      "Restrain its head",
+      "Postpone the task and later handle calmly while supporting its body"
+    ],
+    "correct": 3,
+    "why": "Do not force unnecessary handling when the animal is stressed.",
+    "critical": false
+  },
+  {
+    "q": "A light-emitting heat source is on all night because the room gets cooler. What will you change?",
+    "a": [
+      "Leave the light on at reduced power",
+      "Switch everything off every night without measurements",
+      "Use a red bulb as if it provided complete darkness",
+      "If heating is necessary, use a compatible non-light-emitting source with a thermostat and preserve darkness"
+    ],
+    "correct": 3,
+    "why": "Dark nights and safely controlled heating are compatible.",
+    "critical": false
+  },
+  {
+    "q": "A snake has a prominent palpable spine and progressive weight loss despite eating. What do you do?",
+    "a": [
+      "Feed much more frequently without examination",
+      "Document the trend, check husbandry and consult a vet",
+      "Stop weighing it because it causes stress",
+      "Assume it is breeding season"
+    ],
+    "correct": 1,
+    "why": "Weight loss accompanied by signs of poor condition is not normal without assessment.",
+    "critical": false
+  },
+  {
+    "q": "You installed UVB according to the equipment instructions, then added a dense mesh and a raised platform. What now?",
+    "a": [
+      "Move the lamp closer arbitrarily",
+      "Check exposure at the snake's height, obstructions and access to shade",
+      "Do nothing; nominal lamp output guarantees the same exposure",
+      "Remove the shaded areas"
+    ],
+    "correct": 1,
+    "why": "Geometry and obstructions alter exposure.",
+    "critical": false
+  },
+  {
+    "q": "In Poland, an existing L. californiae keeper hears they may give the animal to a friend without documents. What is appropriate?",
+    "a": [
+      "Release it in a forest",
+      "Contact GDOŚ and comply with the applicable permit conditions and IAS rules",
+      "Transfer it without verification because it is not a sale",
+      "Breed it to finance its care"
+    ],
+    "correct": 1,
+    "why": "Transfer, keeping and transport may be prohibited; release is prohibited.",
+    "critical": true
+  },
+  {
+    "q": "Mites are found on a new reptile. How do you reduce the risk to the others?",
+    "a": [
+      "Use a shared bathing container",
+      "Separate equipment, isolate the animal, maintain hygiene and obtain veterinary diagnosis",
+      "Use a dog product at any dose",
+      "Move the animal into a shared enclosure"
+    ],
+    "correct": 1,
+    "why": "Do not administer medication without diagnosis; treatments must be appropriate for reptiles.",
+    "critical": false
+  },
+  {
+    "q": "The home receives strong sunlight in summer. What should your purchase plan include?",
+    "a": [
+      "Only a thermostat, without measuring the cool zone",
+      "Only a larger water bowl",
+      "A more powerful heater",
+      "A location away from direct sun, hot-weather measurements, an alarm and an emergency refuge"
+    ],
+    "correct": 3,
+    "why": "Overheating risks include ambient conditions and regulation failures.",
+    "critical": false
+  },
+  {
+    "q": "Weight loss is accompanied by an unexplained swelling along the snake's side. Is this definitely fat?",
+    "a": [
+      "No; document the signs and consult a specialist",
+      "Yes, all lumps are normal in pythons",
+      "Yes, as long as no wound is visible",
+      "Massage it to check"
+    ],
+    "correct": 0,
+    "why": "Changes in body shape may have causes other than body condition.",
+    "critical": false
+  },
+  {
+    "q": "In Poland, a registered python has died. What should the keeper do?",
+    "a": [
+      "Wait for an official inspection",
+      "Inform the seller; nothing else is required",
+      "Delete the records",
+      "Notify the competent authority within 14 days and retain the documentation"
+    ],
+    "correct": 3,
+    "why": "Article 64 of Poland's Nature Conservation Act also covers deaths and updates to registration records.",
+    "critical": false
+  },
+  {
+    "q": "After a brief supervised outing, you want to weigh the snake. Which method is appropriate?",
+    "a": [
+      "Hold its tail over a table",
+      "Weigh immediately after feeding to check digestion",
+      "Use a secure, closed, ventilated container on a tared scale; keep the procedure brief and calm",
+      "Hold it by the neck over the scale"
+    ],
+    "correct": 2,
+    "why": "Minimise escape, fall and stress risks.",
+    "critical": false
+  },
+  {
+    "q": "A new enclosure has two temperature readings, but both sensors hang near the ceiling. The snake uses hides near the substrate. What will you do?",
+    "a": [
+      "Remove the hides",
+      "Move both sensors to the warm side",
+      "Measure at the animal's level in the appropriate zones, and measure surfaces separately",
+      "Two sensors are enough regardless of location"
+    ],
+    "correct": 2,
+    "why": "Measurement location and method determine how readings should be interpreted.",
+    "critical": false
+  },
+  {
+    "q": "A friend feeds an adult snake after every active evening. What should guide feeding decisions?",
+    "a": [
+      "Response to a hand",
+      "Prey size available at the shop",
+      "Number of photographs showing activity",
+      "Body condition, weight trend, species, age and meal tolerance"
+    ],
+    "correct": 3,
+    "why": "Feeding frequency is not determined by arousal or activity alone.",
+    "critical": false
+  },
+  {
+    "q": "Which purchase plan is genuinely ready to carry out?",
+    "a": [
+      "A legally keepable species and documented provenance, stable measurements, safe electrical setup, budget, vet and emergency plan",
+      "Suitable species but untested equipment",
+      "A carefully chosen seller but no documentation",
+      "Attractive furnishings and the first meal already purchased"
+    ],
+    "correct": 0,
+    "why": "Readiness includes welfare, law, environmental measurements and an emergency plan.",
+    "critical": false
+  }
+]

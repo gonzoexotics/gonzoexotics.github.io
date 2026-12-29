@@ -1,0 +1,174 @@
+{
+  "modules": [
+    {
+      "title": "Is a snake right for me?",
+      "image": "hero",
+      "minutes": 60,
+      "id": "1"
+    },
+    {
+      "title": "Choose a suitable species",
+      "image": "corn",
+      "minutes": 60,
+      "id": "2"
+    },
+    {
+      "title": "Responsible purchasing",
+      "image": "corallus",
+      "minutes": 60,
+      "id": "3"
+    },
+    {
+      "title": "The enclosure: your snake's home",
+      "image": "terr",
+      "minutes": 60,
+      "id": "4"
+    },
+    {
+      "title": "Understanding the microclimate",
+      "image": "control",
+      "minutes": 60,
+      "id": "5"
+    },
+    {
+      "title": "Feeding and daily care",
+      "image": "snake",
+      "minutes": 60,
+      "id": "6"
+    },
+    {
+      "title": "Health, shedding and safety",
+      "image": "shed",
+      "minutes": 60,
+      "id": "7"
+    },
+    {
+      "title": "The first 30 days",
+      "image": "morelia",
+      "minutes": 75,
+      "id": "8"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1-1",
+      "title": "A snake is not a decoration",
+      "lead": "Before choosing a colour, decide how you will care for the animal. A snake will not behave like a dog or seek closeness like a cat."
+    },
+    {
+      "id": "1-2",
+      "title": "What does a first snake really cost?",
+      "lead": "The price of the animal is often only the beginning. What matters far more is whether you can maintain a functioning environment throughout its life."
+    },
+    {
+      "id": "1-3",
+      "title": "Are your home and household ready?",
+      "lead": "A well-prepared home means safety for both the snake and the people living there, even when something does not go to plan."
+    },
+    {
+      "id": "2-1",
+      "title": "Explore the different species you could choose",
+      "lead": "There is no single 'easiest snake'. Some species have requirements that may be well suited to the circumstances of a particular keeper."
+    },
+    {
+      "id": "2-2",
+      "title": "Arboreal snakes: beautiful but demanding",
+      "lead": "Gonzo Exotics specialises in arboreal snakes. That does not mean every beginner should start with one."
+    },
+    {
+      "id": "2-3",
+      "title": "Plan for the adult animal",
+      "lead": "A common source of disappointment is planning an enclosure only for the size of a juvenile snake."
+    },
+    {
+      "id": "3-1",
+      "title": "How to talk to a breeder",
+      "lead": "A good purchase starts with a conversation in which you are free to ask questions and walk away."
+    },
+    {
+      "id": "3-2",
+      "title": "Documentation and legal provenance",
+      "lead": "Proof of legal provenance is not an optional extra when buying an animal. Establish the applicable obligations before meeting the seller."
+    },
+    {
+      "id": "3-3",
+      "title": "Collection and the first few hours",
+      "lead": "Collection day should be a calm part of your plan, not the day on which you begin setting up the enclosure."
+    },
+    {
+      "id": "4-1",
+      "title": "Space, security and zones",
+      "lead": "An enclosure must allow the snake to make choices, not merely contain it."
+    },
+    {
+      "id": "4-2",
+      "title": "Heating and the thermostat",
+      "lead": "A heater produces heat. A thermostat regulates the power supply. A thermometer independently verifies what is happening inside the enclosure."
+    },
+    {
+      "id": "4-3",
+      "title": "Hides, substrate, water and lighting",
+      "lead": "You do not need expensive decorations to design a functional environment. Every component has a specific purpose."
+    },
+    {
+      "id": "5-1",
+      "title": "The temperature gradient: why it matters and how to measure it",
+      "lead": "Enclosure temperature is not a single number. Learn to ask where, when and with what instrument it was measured."
+    },
+    {
+      "id": "5-2",
+      "title": "Humidity: why the percentage is not the whole story",
+      "lead": "Relative humidity also changes with temperature. A single reading does not fully describe the microclimate."
+    },
+    {
+      "id": "5-3",
+      "title": "Trial run before you buy",
+      "lead": "The best time to discover a fault is while the enclosure is still empty."
+    },
+    {
+      "id": "6-1",
+      "title": "Species-appropriate food",
+      "lead": "Feeding is not a race to maximise growth. The goal is healthy body condition, not the fastest possible weight gain."
+    },
+    {
+      "id": "6-2",
+      "title": "Refusal to feed: calm observation",
+      "lead": "A single refused meal does not automatically indicate illness, but accompanying symptoms must not be ignored."
+    },
+    {
+      "id": "6-3",
+      "title": "Daily routine and monthly checks",
+      "lead": "A simple, consistent routine helps you notice changes sooner. The keeper does not need to disturb the animal constantly."
+    },
+    {
+      "id": "7-1",
+      "title": "Shedding: what is normal and what is not",
+      "lead": "A snake periodically sheds its outer skin. This is a natural process, but the way it occurs may provide clues about the animal's condition."
+    },
+    {
+      "id": "7-2",
+      "title": "When to contact a veterinarian",
+      "lead": "The keeper observes and documents. The veterinarian identifies causes and determines treatment."
+    },
+    {
+      "id": "7-3",
+      "title": "Quarantine, hygiene and contact",
+      "lead": "Hygiene protects your collection, people and other animals. It also teaches patience."
+    },
+    {
+      "id": "8-1",
+      "title": "Your pre-arrival plan and the first week",
+      "lead": "Do not start your calendar on the day of purchase; begin before making the decision."
+    },
+    {
+      "id": "8-2",
+      "title": "Weeks two to four",
+      "lead": "Establish a routine while continuing to treat the animal as an individual living organism, not as a checklist of tasks."
+    },
+    {
+      "id": "8-3",
+      "title": "Readiness: what can you do after the course?",
+      "lead": "Now bring everything together into one decision. Completing the course does not mean you have to buy an animal."
+    }
+  ]
+}

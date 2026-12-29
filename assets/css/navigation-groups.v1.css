@@ -10,3 +10,6 @@
 .main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-family:inherit;font-weight:inherit;font-size:14px;letter-spacing:.035em;text-transform:uppercase;line-height:normal}
 @media (min-width:1321px) and (max-width:1800px){.main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-size:11px}}
 html[lang="en"] .main-nav > .nav-group > .nav-disclosure[aria-controls="nav-publications-submenu"]{font-size:12px}
+
+/* Academy adds one link; allow the existing row to wrap rather than overflow. */
+@media (min-width:1321px){.main-nav:has(>a[data-academy-nav]){flex-wrap:wrap;row-gap:0;min-width:0}}
