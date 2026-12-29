@@ -53,6 +53,19 @@ with sync_playwright() as pw:
      assert a.is_visible(),(p,w,'menu')
      page.locator('.menu-toggle').click()
    print(browser_type.name,'PASS responsive width',w,'all 48 lessons + materials and home/landing',flush=True)
+  for p in ['/baza-wiedzy.html','/english/knowledge/','/narzedzia/','/english/tools/','/narzedzia/kalkulator-karmienia/','/english/feeding-calculator/','/narzedzia/genetyka/','/english/tools/genetics/','/darmowa-biblioteka/','/english/resources/','/platne-ebooki/','/english/books/','/galeria.html']:
+   visit(page,p)
+   assert page.locator('a[data-academy-nav]').count()==1,(p,'academy nav')
+   if 'karmienia/' in p or 'feeding-calculator/' in p:
+    if page.locator('#ge-species').locator('option').count()>1:
+     opts=page.locator('#ge-species option').evaluate_all("(a)=>a.map(o=>o.value).filter(Boolean)")
+     page.locator('#ge-species').select_option(opts[0]);page.locator('#ge-weight').fill('220')
+     assert page.locator('#ge-meal-weight').inner_text().strip() not in ('','—','-'),p
+   if 'genetyka/' in p or 'genetics/' in p:
+    page.locator('#app').wait_for()
+   if 'biblioteka/' in p or 'resources/' in p:
+    assert page.locator('form[action*="kit.com"]').count()>=1,p
+  print(browser_type.name,'PASS existing knowledge, tools, calculators, genetics entry, library form, books and gallery routes',flush=True)
   # Browser, interactive PL→EN and actual storage file operations.
   page.set_viewport_size({'width':390,'height':844})
   visit(page,pl+'#lekcja/1-1')
@@ -60,16 +73,21 @@ with sync_playwright() as pw:
   for l in answers:
    page.evaluate('(h)=>location.hash=h','#lekcja/'+l['id']);page.wait_for_function("(id)=>view.id===id",arg=l['id'])
    for i,a in enumerate(l['answers']):
-    page.locator(f'[data-action="quiz"][data-question="{i}"][data-option="{a}"]').first.click(force=True)
-   page.locator('[data-action="complete"]').first.click(force=True)
+    loc=page.locator(f'[data-action="quiz"][data-question="{i}"][data-option="{a}"]').first
+    loc.scroll_into_view_if_needed()
+    loc.click(timeout=10000)
+    assert page.evaluate('([id,i,a])=>state.answers[id]?.[i]===a',[l['id'],i,a]),(browser_type.name,l['id'],i,a,page.evaluate('state.answers'),errors)
+   assert page.evaluate("(id)=>quizPassed(getLesson(id))",l['id']),(l, page.evaluate('state.answers'))
+   page.locator('[data-action="complete"]').first.click(timeout=10000)
+   assert page.evaluate("(id)=>state.complete[id]===true",l['id']),l['id']
   assert page.evaluate('count()')==24
   page.locator('#notes').fill('Test: local, no transmission')
   page.evaluate("location.hash='#plan'");page.locator('#plan-species').select_option('children');page.locator('#plan-size').fill('140 × 60 × 60')
   page.evaluate("location.hash='#egzamin'");page.wait_for_function("view.page==='exam'")
   for i in range(15):
    answer=page.evaluate(f'EXAM[{i}].correct')
-   page.locator(f'[data-action="exam-answer"][data-option="{answer}"]').click(force=True);page.locator('[data-action="exam-next"]').click(force=True)
-  page.locator('a[data-academy-language]').click(force=True)
+   page.locator(f'[data-action="exam-answer"][data-option="{answer}"]').click(timeout=10000);page.locator('[data-action="exam-next"]').click(timeout=10000)
+  page.locator('a[data-academy-language]').click(timeout=10000)
   page.wait_for_url('**/english/academy/first-snake/#egzamin')
   page.wait_for_function("state.exam.index===15")
   assert page.evaluate('count()')==24
@@ -77,19 +95,19 @@ with sync_playwright() as pw:
   assert page.evaluate('Object.values(state.notes).includes("Test: local, no transmission")')
   for i in range(15,40):
    answer=page.evaluate(f'EXAM[{i}].correct')
-   page.locator(f'[data-action="exam-answer"][data-option="{answer}"]').click(force=True)
-   page.locator('[data-action="exam-next"]' if i<39 else '[data-action="submit-exam"]').click(force=True)
+   page.locator(f'[data-action="exam-answer"][data-option="{answer}"]').click(timeout=10000)
+   page.locator('[data-action="exam-next"]' if i<39 else '[data-action="submit-exam"]').click(timeout=10000)
   assert page.evaluate('passed()')
   page.locator('#cert-name').fill('Automated test')
   page.evaluate("window.print=()=>{window.__printed=true}")
-  page.locator('#print-cert').click(force=True)
+  page.locator('#print-cert').click(timeout=10000)
   assert page.evaluate('window.__printed') and '40/40' in page.locator('#print-area').inner_text()
   if browser_type.name=='chromium':
    pdf=page.pdf(format='A4',print_background=True);assert pdf.startswith(b'%PDF')
-  page.locator('a[data-academy-language]').click(force=True);page.wait_for_url('**/akademia/pierwszy-waz/#egzamin');page.wait_for_function('passed()')
+  page.locator('a[data-academy-language]').click(timeout=10000);page.wait_for_url('**/akademia/pierwszy-waz/#egzamin');page.wait_for_function('passed()')
   page.reload();page.wait_for_function('passed()')
   page.evaluate("location.hash='#materialy'");page.locator('[data-action="export"]').wait_for()
-  with page.expect_download() as download: page.locator('[data-action="export"]').click(force=True)
+  with page.expect_download() as download: page.locator('[data-action="export"]').click(timeout=10000)
   data=json.loads(pathlib.Path(download.value.path()).read_text())
   assert len(data['complete'])==24 and data['exam']['submitted']
   page.on('dialog',lambda dialog:dialog.accept())
