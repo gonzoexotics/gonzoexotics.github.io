@@ -1,0 +1,127 @@
+1
+00:00:00,700 --> 00:00:05,380
+W terrarium nadrzewnym jeden odczyt
+temperatury nie wystarcza.
+
+2
+00:00:05,500 --> 00:00:09,680
+Boa szmaragdowy korzysta z różnych miejsc
+odpoczynku.
+
+3
+00:00:09,800 --> 00:00:16,610
+Oceniaj więc warunki tam, gdzie zwierzę
+faktycznie przebywa, a nie tylko przy
+
+4
+00:00:16,630 --> 00:00:19,980
+szybie lub na wyświetlaczu sterownika.
+
+5
+00:00:21,700 --> 00:00:27,880
+Zaplanuj kilka stabilnych żerdzi i dostęp
+do cieplejszej oraz chłodniejszej strefy.
+
+6
+00:00:28,000 --> 00:00:31,280
+Na schemacie widzisz jedynie przykładowy
+gradient.
+
+7
+00:00:31,400 --> 00:00:35,280
+Wysokość sama w sobie nie gwarantuje
+temperatury.
+
+8
+00:00:35,400 --> 00:00:40,289
+Zależy ona od ogrzewania, odległości,
+przepływu powietrza i konstrukcji
+
+9
+00:00:40,309 --> 00:00:40,980
+terrarium.
+
+10
+00:00:42,700 --> 00:00:46,780
+Sonda sterująca ogrzewaniem nie zastępuje
+niezależnego pomiaru.
+
+11
+00:00:46,900 --> 00:00:52,880
+Sprawdź powietrze w pobliżu żerdzi oraz
+powierzchnie dostępne dla węża.
+
+12
+00:00:53,000 --> 00:00:57,780
+Termometr na podczerwień mierzy temperaturę
+powierzchni, nie powietrza.
+
+13
+00:00:57,900 --> 00:01:01,980
+Zapisuj minimum i maksimum, także po
+zmroku.
+
+14
+00:01:03,700 --> 00:01:08,580
+Po zraszaniu wilgotność względna zwykle
+rośnie, a następnie maleje.
+
+15
+00:01:08,700 --> 00:01:12,980
+Ten wykres to symulacja, nie zapis z
+hodowli.
+
+16
+00:01:13,100 --> 00:01:17,480
+Nie dąż do jednej liczby przez całą dobę.
+
+17
+00:01:17,600 --> 00:01:22,980
+Obserwuj czas wysychania powierzchni,
+dostęp do wody i wymianę powietrza.
+
+18
+00:01:24,700 --> 00:01:30,280
+Wilgoć nie może oznaczać stale mokrych
+żerdzi i zastoju powietrza.
+
+19
+00:01:30,400 --> 00:01:34,880
+Z drugiej strony nadmierna wentylacja może
+przyspieszać wysychanie.
+
+20
+00:01:35,000 --> 00:01:37,680
+Testuj konfigurację przed wprowadzeniem
+zwierzęcia.
+
+21
+00:01:37,800 --> 00:01:43,980
+Oceniaj pomiary w wielu miejscach i
+zmieniaj tylko jeden element naraz.
+
+22
+00:01:45,700 --> 00:01:47,280
+Oto przykładowa sytuacja.
+
+23
+00:01:47,400 --> 00:01:53,569
+Sterownik wskazuje prawidłową wartość, lecz
+żerdź blisko źródła ciepła jest znacznie
+
+24
+00:01:53,589 --> 00:01:54,380
+cieplejsza.
+
+25
+00:01:54,500 --> 00:02:00,189
+Zanim zmienisz nastawę, potwierdź pomiar
+niezależnym przyrządem i zabezpiecz zwierzę
+
+26
+00:02:00,209 --> 00:02:01,480
+przed przegrzaniem.
+
+27
+00:02:01,600 --> 00:02:05,080
+Mikroklimat to system, nie jedna liczba.

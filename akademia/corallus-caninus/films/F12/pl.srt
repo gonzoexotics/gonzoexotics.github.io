@@ -1,0 +1,78 @@
+1
+00:00:00,450 --> 00:00:08,414
+Zamiast zapisywać, że wąż jest zły, opisz
+jego pozycję, orientację głowy i reakcję
+
+2
+00:00:08,414 --> 00:00:09,191
+na ruch.
+
+3
+00:00:09,441 --> 00:00:12,938
+Dodaj godzinę, kontekst karmienia oraz
+warunki.
+
+4
+00:00:13,188 --> 00:00:17,850
+Możliwy kontekst łowiecki to
+interpretacja, nie sam fakt.
+
+5
+00:00:19,450 --> 00:00:22,468
+Przypisz każdą obserwację konkretnemu
+zwierzęciu.
+
+6
+00:00:22,718 --> 00:00:26,943
+Zapisz datę zdarzenia, kontekst i źródło
+informacji.
+
+7
+00:00:27,193 --> 00:00:33,491
+Jeśli uzupełniasz dziennik później,
+zaznacz to i zachowaj historię korekty.
+
+8
+00:00:33,491 --> 00:00:36,850
+Brak danych nie jest brakiem aktywności.
+
+9
+00:00:38,450 --> 00:00:45,607
+W symulacji dwa dni nie wykonano nocnych
+obserwacji. Trzeciego dnia zanotowano inną
+
+10
+00:00:45,607 --> 00:00:46,296
+pozycję.
+
+11
+00:00:46,546 --> 00:00:50,168
+Nie zapisuj dwóch dób bez ruchu.
+
+12
+00:00:50,418 --> 00:00:55,850
+Zaznacz brak nadzoru i sprawdź stan
+zwierzęcia oraz warunki.
+
+13
+00:00:57,450 --> 00:01:00,091
+Porównuj zachowanie z wcześniejszym
+stanem.
+
+14
+00:01:00,341 --> 00:01:05,403
+Duszność, utrata chwytu, uraz albo
+gwałtowne pogorszenie wymagają pilnego
+
+15
+00:01:05,403 --> 00:01:07,206
+kontaktu z lekarzem gadów.
+
+16
+00:01:07,456 --> 00:01:13,670
+Pomiary i historia pomagają specjaliście,
+lecz nie zastępują badania i nie mogą
+
+17
+00:01:13,670 --> 00:01:14,850
+opóźnić pomocy.

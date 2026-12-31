@@ -1,0 +1,75 @@
+1
+00:00:00,450 --> 00:00:06,153
+A value without units, time and
+measurement location is difficult to
+
+2
+00:00:06,153 --> 00:00:06,992
+interpret.
+
+3
+00:00:07,242 --> 00:00:12,694
+Record the sensor identifier, interval and
+any changes of position.
+
+4
+00:00:12,944 --> 00:00:17,850
+Compare only measurements made in an
+appropriately comparable context.
+
+5
+00:00:23,120 --> 00:00:26,130
+Retain the original export and analyse a
+working copy.
+
+6
+00:00:27,260 --> 00:00:31,600
+If you correct a unit or date, preserve
+the reason and change history.
+
+7
+00:00:33,240 --> 00:00:36,810
+Do not delete inconvenient readings or
+silently fill gaps.
+
+8
+00:00:38,465 --> 00:00:42,015
+Similar averages do not establish similar
+patterns.
+
+9
+00:00:42,945 --> 00:00:47,574
+Two profiles can differ in amplitude,
+duration and recording gaps.
+
+10
+00:00:48,605 --> 00:00:54,978
+Assess values in their location and
+context. This plot is a simulation, not
+
+11
+00:00:54,978 --> 00:00:56,701
+collection readings.
+
+12
+00:00:58,460 --> 00:01:01,861
+Compare the season plan with its actual
+implementation.
+
+13
+00:01:02,873 --> 00:01:08,077
+Record a conclusion and its limitation
+rather than searching for a single winning
+
+14
+00:01:08,077 --> 00:01:08,532
+number.
+
+15
+00:01:09,616 --> 00:01:15,235
+Plan the next safe verification while
+preserving the option to reverse your
+
+16
+00:01:15,235 --> 00:01:15,767
+change.
