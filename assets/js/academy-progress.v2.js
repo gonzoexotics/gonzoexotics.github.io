@@ -123,5 +123,7 @@ function create(c){
 // Web Locks serialize starts across same-origin tabs; unsupported browsers suppress the event
 // rather than risk a duplicate. No progress fields or personal data are transmitted.
 function courseStart(id,allowed,send){if(!allowed()||!g.navigator?.locks)return;g.navigator.locks.request('gonzo-ga4-start:'+id,()=>{try{if(!allowed())return;const k='gonzo.academy.ga4.session:'+id,now=Date.now(),old=Number(g.localStorage.getItem(k)||0);if(old&&now>=old&&now-old<1800000){g.localStorage.setItem(k,String(now));return}g.localStorage.setItem(k,String(now));if(!send())g.localStorage.removeItem(k)}catch(_){}}).catch(()=>{})}
-g.GonzoProgress=Object.freeze({create,safe,eq,diff,apply,courseStart,validateShape});
+// Milestones are once per course and browser; exam attempt events deduplicate for 30 minutes.
+function eventOnce(id,event,allowed,send){if(!allowed()||!g.navigator?.locks)return;g.navigator.locks.request('gonzo-ga4-event:'+id+':'+event,()=>{try{if(!allowed())return;const key='gonzo.academy.ga4.event:'+id+':'+event,old=g.localStorage.getItem(key),now=Date.now(),attempt=event.startsWith('exam_');if(old!==null&&(!attempt||now>=Number(old)&&now-Number(old)<1800000))return;g.localStorage.setItem(key,String(now));if(!send())g.localStorage.removeItem(key)}catch(_){}}).catch(()=>{})}
+g.GonzoProgress=Object.freeze({create,safe,eq,diff,apply,courseStart,eventOnce,validateShape});
 })(window);

@@ -16,6 +16,7 @@
   }
   function emit(name, extra, once) {
     if (!allowed()) return false;
+    if(once&&(/^(module-|complete$)/.test(once))){GonzoProgress.eventOnce(courseId,once,allowed,()=>emit(name,extra,null));return true}
     const k = 'gonzo.masterclass.ga4.' + once;
     if (once) {
       if (sent.has(k)) return false;

@@ -18,6 +18,7 @@
  function mark(key){sessionSent.add(key);try{sessionStorage.setItem('gonzo-academy-event:'+key,'1')}catch{}}
  function send(event,detail={},onceKey=null){
   if(!allowed.has(event)||!canSend()||(onceKey&&seen(onceKey)))return false;
+  if(onceKey&&/^(lesson_complete|module_complete|course_complete|exam_start|exam_result)(:|$)/.test(onceKey)){GonzoProgress.eventOnce(courseID,onceKey,canSend,()=>{const ok=send(event,detail);if(ok)mark(onceKey);return ok});return true}
   const fields={course_id:courseID,language:lang};
   if(typeof detail.lesson_id==='string'&&/^[1-8]-[1-3]$/.test(detail.lesson_id)){fields.lesson_id=detail.lesson_id;fields.module_id=detail.lesson_id.split('-')[0]}
   else if(/^[1-8]$/.test(String(detail.module_id??'')))fields.module_id=String(detail.module_id);

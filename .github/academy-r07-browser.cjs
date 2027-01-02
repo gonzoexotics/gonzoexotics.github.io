@@ -17,7 +17,11 @@ async function setBackup(page,bytes){const selector=await page.locator('#import-
   const a=await mk(),b=await mk(),d=await mk();
   await init(a,c.pl,c,'pl');await init(b,c.en,c,'en');await init(d,c.pl,c,'pl');
   // Real browser storage events and concurrent stale edit (disable automatic redraw while typing).
-  await b.locator('#notes').focus();await setNote(a,'NEW PL');await delay();await setNote(b,'CONFLICT EN');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');expect(await b.locator('#gonzo-progress-status').isVisible(),'conflict warning');
+  // Freeze notification delivery to B, modeling a genuinely stale/suspended tab.
+  await b.evaluate(()=>{window.pauseQA=e=>e.stopImmediatePropagation();for(const n of ['storage','focus'])window.addEventListener(n,window.pauseQA,true);for(const n of ['visibilitychange','focusout'])document.addEventListener(n,window.pauseQA,true)});
+  const prior=await b.locator('#notes').inputValue();await setNote(a,'NEW PL');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');assert.equal(await b.locator('#notes').inputValue(),prior,'B must actually be stale');
+  await setNote(b,'CONFLICT EN');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');expect(await b.locator('#gonzo-progress-status').isVisible(),'conflict warning');
+  await b.evaluate(()=>{for(const n of ['storage','focus'])window.removeEventListener(n,window.pauseQA,true);for(const n of ['visibilitychange','focusout'])document.removeEventListener(n,window.pauseQA,true)});
   await b.getByRole('button',{name:'Load current saved state'}).click();await delay();assert.equal(await b.locator('#notes').inputValue(),'NEW PL');
   // Two distinct lesson notes are not lost and survive reopening.
   if(c.kind==='first')await d.evaluate(()=>go('lesson','1-2'));else await d.evaluate(()=>go('lesson','1.2'));await d.locator('#notes').waitFor();await setNote(d,'SECOND');
@@ -36,6 +40,18 @@ async function setBackup(page,bytes){const selector=await page.locator('#import-
   await b.locator('#notes').waitFor();await b.evaluate(()=>{window.originalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k.startsWith('gonzo.academy.progress.v2:'))throw new DOMException('quota','QuotaExceededError');return window.originalSet.call(this,k,v)}});
   await setNote(b,'UNSAVED');assert.equal((await snapshot(b)).notes[c.lesson],'IMPORTED');expect(await b.locator('#gonzo-progress-status').isVisible(),'quota warning');
   await b.evaluate(()=>Storage.prototype.setItem=window.originalSet);await setNote(b,'RECOVERED');assert.equal((await snapshot(b)).notes[c.lesson],'RECOVERED');
+  // Actual export via browser download from a stale/other language tab.
+  if(c.kind==='master')await a.evaluate(()=>go('data'));
+  const [backup]=await Promise.all([a.waitForEvent('download'),c.kind==='master'?a.locator('#export').click():a.evaluate(()=>progress.exportLatest())]);
+  const exported=JSON.parse(fs.readFileSync(await backup.path(),'utf8'));assert.equal(exported.course,c.id);assert.equal(exported.data.notes[c.lesson],'RECOVERED');
+  // Real imported complete exam records retain score & critical safety gating after reload.
+  const examPack=await b.evaluate(()=>{const v=JSON.parse(JSON.stringify(progress.inspect().data));if(typeof EXAM!=='undefined'){v.complete=Object.fromEntries(Array.from({length:TOTAL},(_,i)=>[String(Math.floor(i/3)+1)+'-'+String(i%3+1),true]));v.exam={answers:EXAM.map(q=>q.correct),index:0,submitted:true,completedAt:'2027-01-02'};v.attempts=1}else{v.complete=Object.fromEntries(flat.map(l=>[l.id,true]));v.exam={draft:{},submitted:true,attempts:[{when:'2027-01-02T10:00:00.000Z',answers:Object.fromEntries(data.exam.map(q=>[q.id,q.correct]))}]}}return v});
+  if(c.kind==='master')await b.evaluate(()=>go('data'));
+  await setBackup(b,JSON.stringify({format:'gonzo-academy-progress',schema:2,course:c.id,data:examPack}));
+  assert.equal(await b.evaluate(()=>typeof EXAM!=='undefined'?passed():canCertificate()),true,'pass state');
+  await b.reload({waitUntil:'domcontentloaded'});await b.waitForFunction(()=>typeof progress!=='undefined');assert.equal(await b.evaluate(()=>typeof EXAM!=='undefined'?passed():canCertificate()),true,'exam survives reload');
+  // Open every existing masterclass tool and verify the resulting backup can be validated.
+  if(c.kind==='master'){await b.evaluate(()=>go('tools'));const ids=await b.evaluate(()=>TOOL_LIST.map(x=>x[0]));for(const id of ids){await b.locator('[data-tool="'+id+'"]').click();await b.evaluate(()=>save());await b.evaluate(()=>GonzoProgress.validateShape(COURSE_ID,validateBackup(JSON.parse(JSON.stringify(progress.inspect().data)))));}}
   // Morelia pedigree refresh and Corallus CSV invalid-result regression.
   if(c.id.includes('morelia')){await b.evaluate(()=>{s.tools.active='pedigree';go('tools')});await b.locator('#addRow').click();await b.locator('[data-row="0"][data-col="id"]').fill('X-01');await b.locator('[data-row="0"][data-col="sire"]').fill('SIRE-02');expect((await b.locator('#pedDiagram').textContent()).includes('SIRE-02'),'live pedigree update');assert.equal(await b.locator('#pedigree-panel').count(),1)}
   if(c.id.includes('corallus')){await b.evaluate(()=>{s.tools.active='microclimate';go('tools')});await b.locator('#climateSample').click();expect((await b.locator('#climateResults').textContent()).includes('Valid records:'),'valid CSV');await b.locator('#climateRaw').fill('bad csv');await b.locator('#climateRun').click();expect((await b.locator('#climateResults').textContent()).includes('Unable to parse'),'bad CSV');await b.locator('#climateRaw').fill('');await b.locator('#climateExport').click();expect((await b.locator('#climateResults').textContent()).includes('No data.'),'empty CSV')}

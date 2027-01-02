@@ -596,6 +596,7 @@ const GE=(()=>{
  function consent(){try{return location.protocol==='https:'&&location.hostname==='gonzoexotics.pl'&&!document.querySelector('meta[name=robots][content*="noindex"]')&&localStorage.getItem('gonzo_exotics_analytics_consent')==='granted'&&typeof window.gtag==='function'&&Boolean(document.querySelector('script[data-gonzo-analytics="true"]'))}catch(e){return false}}
  function send(event,detail={},once=''){if(!events.has(event)||!consent())return;try{
  const key=storage+once; if(once&&(seen.has(key)||sessionStorage.getItem(key)==='1'))return;
+ if(once&&/^(lesson_complete|module_complete|course_complete|exam_start|exam_result)(:|$)/.test(once)){GonzoProgress.eventOnce('morelia-masterclass',once,consent,()=>{const ok=send(event,detail);if(ok){seen.add(key);try{sessionStorage.setItem(key,'1')}catch(_){}}return ok});return true}
  const fields={course_id:'morelia-masterclass',language:s.lang};
  if(typeof detail.lesson_id==='string'&&Object.prototype.hasOwnProperty.call(data.lessons,detail.lesson_id)){fields.lesson_id=detail.lesson_id;fields.module_id=detail.lesson_id.split('.')[0]}
  else if(/^(?:[1-9]|1[0-6])$/.test(String(detail.module_id||'')))fields.module_id=String(detail.module_id);
