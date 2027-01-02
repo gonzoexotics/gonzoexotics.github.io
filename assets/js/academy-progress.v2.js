@@ -87,7 +87,7 @@ function create(c){
  function init(){try{const r=seed();if(r){validateShape(c.id,c.validate(r.data,false));base=clone(r.data);c.set(clone(base),false);started=true}else{base=clone(c.fresh());c.set(clone(base),false)}}catch(_){hard=true;problem='storage';try{memoryLegacy=legacyRead();const raw=c.legacy.map(k=>memoryLegacy[k]).find(x=>x!==undefined);if(raw!==undefined){try{base=c.migrate(JSON.parse(raw));c.set(clone(base),false)}catch(__){legacyInvalid=true}}}catch(__){}}updateBanner();return api}
  function save(){
    if(busy)return false;let next;try{next=capture();if(legacyInvalid&&!started){localDraft=next;problem='legacy';updateBanner();return false}
-      if(!started){const r=seed();if(!r){localDraft=next;updateBanner();return false}started=true}
+      if(!started){const r=seed();if(!r){localDraft=next;updateBanner();return false}validateShape(c.id,c.validate(r.data,false));started=true}
       const r=current(),ops=diff(base,next);for(const op of ops){if(c.navigation?.(op.p))op.loose=true;}if(!ops.length){if(!sameWork(r.data,base)){remote=true;updateBanner()}updateBanner();return !problem&&!remote}
       const pre=apply(r.data,ops);
       const packed=ops.map(op=>{const a=op.a[0],b=op.b[0];if(!op.loose&&typeof a==='string'&&typeof b==='string'&&a.length+b.length>256&&eq(get(r.data,op.p),op.b)){let start=0,end=b.length,ae=a.length;while(start<end&&start<ae&&a[start]===b[start])start++;while(end>start&&ae>start&&b[end-1]===a[ae-1]){end--;ae--}return {p:op.p,d:{ref:r.stamp(op.p),start,end,text:a.slice(start,ae)}}}return op});
