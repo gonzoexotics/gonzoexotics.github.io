@@ -25,7 +25,7 @@ async function setBackup(page,bytes){const selector=await page.locator('#import-
   await setNote(a,'NEW PL');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');assert.equal(await b.locator('#notes').inputValue(),prior,'B must actually be stale');
   await b.evaluate(()=>{const n=document.querySelector('#notes');n.value='CONFLICT EN';n.dispatchEvent(new Event('input',{bubbles:true}))});await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');expect(await b.locator('#gonzo-progress-status').isVisible(),'conflict warning');
   await b.evaluate(()=>window.__qaPause=false);
-  await b.getByRole('button',{name:'Load current saved state'}).click();await delay();assert.equal(await b.locator('#notes').inputValue(),'NEW PL');
+  await b.getByRole('button',{name:'Load current saved state'}).click();await delay();if(await b.locator('#notes').inputValue()!=='NEW PL')console.log('SYNC DIAGNOSTIC',await b.evaluate(()=>({saved:progress.inspect().data.notes,local:typeof state!=='undefined'?state.notes:s.notes,banner:document.querySelector('#gonzo-progress-status')?.textContent})),errors);assert.equal(await b.locator('#notes').inputValue(),'NEW PL');
   // Two distinct lesson notes are not lost and survive reopening.
   if(c.kind==='first')await d.evaluate(()=>go('lesson','1-2'));else await d.evaluate(()=>go('lesson','1.2'));await d.locator('#notes').waitFor();await setNote(d,'SECOND');
   await delay();const snap=await snapshot(a);assert.equal(snap.notes[c.lesson],'NEW PL');assert.equal(snap.notes[c.kind==='first'?'1-2':'1.2'],'SECOND');

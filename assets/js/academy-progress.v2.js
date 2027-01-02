@@ -28,7 +28,7 @@ function validateShape(id,v){
 }
 function create(c){
  const prefix='gonzo.academy.progress.v2:'+c.id+':', lang=c.lang==='en'?'en':'pl', t=(pl,en)=>lang==='en'?en:pl, storage=()=>g.localStorage;
- let base=clone(c.fresh()), cached=null, problem='', remote=false, rejected=null, localDraft=null, memoryLegacy={}, started=false, hard=false, legacyChanged=false, legacyInvalid=false, banner=null, busy=false;
+ let base=clone(c.fresh()), cached=null, problem='', remote=false, rejected=null, localDraft=null, memoryLegacy={}, started=false, hard=false, legacyChanged=false, legacyInvalid=false, banner=null, bannerSignature='', busy=false;
  const envelope=data=>({format:'gonzo-academy-progress',schema:2,course:c.id,data:clone(data)});
  function legacyRead(){const r={};for(const k of c.legacy){const v=storage().getItem(k);if(v!==null)r[k]=v}return r}
  function read(){
@@ -48,7 +48,7 @@ function create(c){
    }
    cached={keys,records,conflicts,accepted,data,seq,seed,stamps,stamp};return cached
  }
- function append(kind,seq,fields){const id=uid(),rec={schema:2,course:c.id,kind,seq,id,...fields},key=prefix+String(seq).padStart(15,'0')+'-'+id,raw=JSON.stringify(rec);storage().setItem(key,raw);if(storage().getItem(key)!==raw)throw Error('write not verified');return key}
+ function append(kind,seq,fields){const id=String(Date.now()).padStart(16,'0')+'-'+uid(),rec={schema:2,course:c.id,kind,seq,id,...fields},key=prefix+String(seq).padStart(15,'0')+'-'+id,raw=JSON.stringify(rec);storage().setItem(key,raw);if(storage().getItem(key)!==raw)throw Error('write not verified');return key}
  function seed(){
    let r=read();memoryLegacy=legacyRead();if(!r.seed){
      let data=clone(c.fresh()), invalid=false;
@@ -68,20 +68,21 @@ function create(c){
    let r;try{r=read()}catch(_){}
    const dirty=localDraft!==null||problem==='conflict'||problem==='storage'||problem==='legacy'||problem==='corrupt';
    const show=dirty||remote||legacyChanged||legacyInvalid||!!rejected||!!r?.conflicts?.length;
-   if(!show){banner?.remove();banner=null;return}
-   if(!banner||!banner.isConnected){banner=document.createElement('aside');banner.id='gonzo-progress-status';banner.setAttribute('role','status');banner.style.cssText='position:sticky;top:0;z-index:9999;max-width:100%;max-height:42vh;overflow-y:auto;padding:12px 16px;background:#302614;color:#ffe9b8;border:1px solid #bd9651;overflow-wrap:anywhere;font:inherit;line-height:1.45';document.body.prepend(banner)}
-   banner.replaceChildren();let msg=[];
+   if(!show){banner?.remove();banner=null;bannerSignature='';return}
+   if(!banner||!banner.isConnected){bannerSignature='';banner=document.createElement('aside');banner.id='gonzo-progress-status';banner.setAttribute('role','status');banner.style.cssText='position:sticky;top:0;z-index:9999;max-width:100%;max-height:42vh;overflow-y:auto;padding:12px 16px;background:#302614;color:#ffe9b8;border:1px solid #bd9651;overflow-wrap:anywhere;font:inherit;line-height:1.45';document.body.prepend(banner)}
+   let msg=[];
    if(problem==='storage'||problem==='corrupt')msg.push(t('Nie udało się potwierdzić zapisu lokalnego. Nie zamykaj karty bez pobrania kopii pracy.','Local save could not be verified. Do not close this tab without downloading your work.'));
    if(problem==='legacy'||legacyInvalid)msg.push(t('Oryginalna kopia lokalna jest nieczytelna; pozostaje nietknięta.','The original local backup is unreadable and remains untouched.'));
    if(problem==='conflict'||r?.conflicts?.length)msg.push(t('Wykryto konflikt zapisu. Rozbieżna praca nie została automatycznie nadpisana; pobierz kopię odzyskiwania.','A save conflict was detected. Divergent work was not automatically overwritten; download the recovery backup.'));
    if(remote)msg.push(t('Inna karta zmieniła dane. Odśwież stan po zakończeniu edycji.','Another tab changed the data. Refresh the state after finishing your edit.'));
    if(legacyChanged)msg.push(t('Starsza wersja kursu zapisała inne dane. Nowe postępy są odizolowane. Zamknij stare karty i pobierz ich kopię odzyskiwania.','An older course version wrote different data. New progress is isolated. Close old tabs and download their recovery backup.'));
    if(rejected)msg.push(t('Import odrzucony. Możesz pobrać oryginalny plik.','Import rejected. You can download the original file.'));
-   const p=document.createElement('div');p.textContent=msg.join(' ');banner.append(p);
+   const sig=JSON.stringify([msg,dirty,remote,problem,!!rejected]);if(sig===bannerSignature)return;bannerSignature=sig;
+   banner.replaceChildren();const p=document.createElement('div');p.textContent=msg.join(' ');banner.append(p);
    function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='margin:7px 8px 0 0;padding:7px 10px;border:1px solid #c9a663;border-radius:4px;background:#1a1b18;color:#ffe9b8;cursor:pointer;font:inherit';b.onclick=fn;banner.append(b)}
    button(t('Pobierz kopię odzyskiwania','Download recovery backup'),recovery);
    if(dirty)button(t('Pobierz pracę z tej karty','Download this tab’s work'),draft);
-   if(remote||problem==='conflict')button(t('Wczytaj aktualny zapis','Load current saved state'),()=>{if((localDraft||!sameWork(capture(),base))&&!confirm(t('Ta karta zawiera niezapisaną pracę. Najpierw pobierz jej kopię. Wczytać aktualny zapis?','This tab contains unsaved work. Download its copy first. Load the current saved state?')))return;if(localDraft||!sameWork(capture(),base))draft();sync(true)});
+   if(remote||problem==='conflict')button(t('Wczytaj aktualny zapis','Load current saved state'),()=>{const dirty=localDraft||!sameWork(capture(),base),preserved=problem==='conflict';if(dirty&&!confirm(preserved?t('Rozbieżna praca pozostaje w rejestrze odzyskiwania. Wczytać aktualny zapis?','Divergent work remains in the recovery journal. Load the current saved state?'):t('Ta karta zawiera niezapisaną pracę. Najpierw pobierz jej kopię. Wczytać aktualny zapis?','This tab contains unsaved work. Download its copy first. Load the current saved state?')))return;if(dirty&&!preserved&&!draft())return;sync(true)});
    if(rejected)button(t('Pobierz odrzucony oryginał','Download rejected original'),()=>download(rejected.name||'rejected.json',rejected,true))
  }
  function init(){try{const r=seed();if(r){validateShape(c.id,c.validate(r.data,false));base=clone(r.data);c.set(clone(base),false);started=true}else{base=clone(c.fresh());c.set(clone(base),false)}}catch(_){hard=true;problem='storage';try{memoryLegacy=legacyRead();const raw=c.legacy.map(k=>memoryLegacy[k]).find(x=>x!==undefined);if(raw!==undefined){try{base=c.migrate(JSON.parse(raw));c.set(clone(base),false)}catch(__){legacyInvalid=true}}}catch(__){}}updateBanner();return api}
@@ -100,7 +101,7 @@ function create(c){
  function sync(force=false){if(busy)return false;try{const r=current(),local=capture();if(!force&&(problem||!sameWork(local,base)||editing())){remote=!sameWork(base,r.data);updateBanner();return false}validateShape(c.id,c.validate(r.data,false));busy=true;base=clone(r.data);localDraft=null;problem='';remote=false;hard=false;c.set(clone(base),true);c.navigationBaseline?.(base,capture());updateBanner();return true}catch(_){problem='storage';updateBanner();return false}finally{busy=false}}
  function changed(e){if(e&&e.key?.startsWith(prefix)&&e.oldValue!==null)cached=null;if(e&&e.key!==null&&!e.key?.startsWith(prefix)&&!c.legacy.includes(e.key))return;try{const r=current();if(e&&c.legacy.includes(e.key)&&!r.records.some(x=>x.r.kind==='legacy'&&x.r.key===e.key&&x.r.raw===e.newValue)){try{append('legacy',r.seq+1,{key:e.key,raw:e.newValue});}catch(_){problem='storage'}}
  if(!sameWork(r.data,base)){remote=true;sync(false)}else updateBanner()}catch(_){problem='storage';updateBanner()}}
- function draft(){try{download(c.id+'-draft.json',envelope(capture()))}catch(_){if(localDraft)download(c.id+'-draft.json',envelope(localDraft))}}
+ function draft(){try{download(c.id+'-draft.json',envelope(capture()));return true}catch(_){try{if(localDraft){download(c.id+'-draft.json',envelope(localDraft));return true}}catch(__){}problem='storage';updateBanner();return false}}
  function recovery(){let r=null,legacy=memoryLegacy;try{legacy=legacyRead();r=read()}catch(_){}let work;try{work=capture()}catch(_){work=localDraft}download(c.id+'-recovery.json',{format:'gonzo-academy-recovery',schema:2,course:c.id,saved:r?.data||null,work,legacy,originalLegacy:r?.seed?.legacy||{},journal:r?.records||[],rawJournal:(()=>{try{const st=storage(),raw={};for(let i=0;i<st.length;i++){const k=st.key(i);if(k?.startsWith(prefix))raw[k]=st.getItem(k)}return r?undefined:raw}catch(_){return {}}})(),conflicts:r?.conflicts||[]})}
  function exportLatest(){try{const r=current();download(c.id+'-backup.json',envelope(r.data));if(!sameWork(capture(),r.data)){remote=true;updateBanner();if(localDraft||!sameWork(capture(),base))draft()}}catch(_){problem='storage';draft();updateBanner()}}
  function replace(next,expected){try{safe(next);let r=read();if(!r.seed){if(started)throw Error('missing');const legacy=legacyRead();const key=append('seed',0,{data:next,legacy});r=current();if(!r.accepted.has(key)||!eq(r.data,next)){problem='conflict';remote=true;updateBanner();return false}started=true;legacyInvalid=false;problem='';localDraft=null;remote=false;base=clone(r.data);busy=true;try{c.set(clone(base),true);c.navigationBaseline?.(base,capture())}finally{busy=false}updateBanner();return true}if(expected&&!eq(r.data,expected)){remote=true;updateBanner();return false}
@@ -116,7 +117,7 @@ function create(c){
  }catch(_){rejected=f;updateBanner();return false}}
  function reset(){let r;try{r=current()}catch(_){return false}return replace(clone(c.fresh()),r.data)}
  const api={init,save,exportLatest,importFile,reset,recovery,draft,sync,refresh:changed,inspect:()=>current(),get healthy(){return !problem&&!localDraft&&!remote}};
- g.addEventListener('beforeunload',e=>{try{if(localDraft||!sameWork(capture(),base)){e.preventDefault();e.returnValue=''}}catch(_){}});g.addEventListener('storage',changed);g.addEventListener('focus',()=>changed());document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')changed()});document.addEventListener('focusout',()=>setTimeout(()=>{if(remote)sync(false)},0));
+ g.addEventListener('beforeunload',e=>{try{if(localDraft||!sameWork(capture(),base)){e.preventDefault();e.returnValue=''}}catch(_){}});g.addEventListener('storage',changed);g.addEventListener('focus',()=>changed());document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')changed()});document.addEventListener('focusout',()=>setTimeout(()=>{if(remote&&!problem)sync(false)},0));
  return api
 }
 // Consent is checked by the calling analytics adapter, again inside its send callback.
