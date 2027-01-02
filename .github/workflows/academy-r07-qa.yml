@@ -1,0 +1,25 @@
+name: Academy R07 isolated browser verification
+on:
+  push:
+    branches: [academy-repair-qa-r07]
+permissions:
+  contents: read
+jobs:
+  browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.58.0
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Test only – localhost
+        run: |
+          python -m http.server 4173 --bind 127.0.0.1 > /tmp/academy-r07.log 2>&1 &
+          node .github/academy-r07-browser.cjs ${{ matrix.browser }}
