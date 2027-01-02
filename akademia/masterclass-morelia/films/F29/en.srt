@@ -1,0 +1,68 @@
+1
+00:00:00,200 --> 00:00:03,851
+An empty chamber does not reproduce an
+operational setup.
+
+2
+00:00:03,851 --> 00:00:07,182
+Before the season use intended containers
+and a safe
+
+3
+00:00:07,182 --> 00:00:10,833
+mock load, recording several positions,
+room temperature,
+
+4
+00:00:10,833 --> 00:00:14,100
+heating cycles and recovery after
+ordinary opening.
+
+5
+00:00:14,900 --> 00:00:17,774
+Never use eggs for first testing. The
+model tests
+
+6
+00:00:17,774 --> 00:00:21,294
+engineering, not embryonic metabolism.
+Verify an independent
+
+7
+00:00:21,294 --> 00:00:24,200
+sensor, manufacturer-compliant restart
+and backup.
+
+8
+00:00:25,000 --> 00:00:28,018
+For each clutch record identifier,
+method, container
+
+9
+00:00:28,018 --> 00:00:31,210
+and sensor position, settings and
+independent readings,
+
+10
+00:00:31,210 --> 00:00:34,058
+opening times, condensation, events and
+outcomes.
+
+11
+00:00:34,058 --> 00:00:36,500
+Device temperature is not egg
+temperature.
+
+12
+00:00:37,200 --> 00:00:41,043
+Do not mix readings across positions or
+derive a safe
+
+13
+00:00:41,043 --> 00:00:44,886
+limit from one survived incident. The
+incubation tool
+
+14
+00:00:44,886 --> 00:00:47,400
+has no automatic success threshold.

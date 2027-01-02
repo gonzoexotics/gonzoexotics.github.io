@@ -1,0 +1,62 @@
+1
+00:00:00,200 --> 00:00:03,414
+Give each animal one stable ID, original
+document name,
+
+2
+00:00:03,414 --> 00:00:06,453
+acquisition/provenance record, parents
+with evidence
+
+3
+00:00:06,453 --> 00:00:08,914
+and locality history. A
+YEAR-CLUTCH-NUMBER
+
+4
+00:00:08,914 --> 00:00:11,200
+code is an organisational example only.
+
+5
+00:00:12,000 --> 00:00:16,373
+Do not change the identifier after colour
+change or taxonomic
+
+6
+00:00:16,373 --> 00:00:20,100
+correction. Store evidence privately and
+back it up.
+
+7
+00:00:20,800 --> 00:00:24,368
+The October 2026 edition lists Lucek
+(reported Biak),
+
+8
+00:00:24,368 --> 00:00:27,533
+Diana (reported Aru), Alisha and Zeus
+(reported
+
+9
+00:00:27,533 --> 00:00:31,368
+Manokwari). When the latter pair cannot
+be distinguished,
+
+10
+00:00:31,368 --> 00:00:34,800
+a joint caption is preferable to an
+arbitrary name.
+
+11
+00:00:35,500 --> 00:00:39,027
+The course registry retains reported
+origins, publication
+
+12
+00:00:39,027 --> 00:00:41,935
+date and limitations, not invented
+pedigrees or
+
+13
+00:00:41,935 --> 00:00:43,100
+unknown clutch IDs.

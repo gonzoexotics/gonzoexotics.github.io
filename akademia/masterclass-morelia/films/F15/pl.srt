@@ -1,0 +1,103 @@
+1
+00:00:00,200 --> 00:00:03,967
+Sprawdź jednostki, strefę czasową,
+interwał próbkowania,
+
+2
+00:00:03,967 --> 00:00:07,533
+braki, pozycję i typ sondy. Średnia może
+ukryć krótki
+
+3
+00:00:07,533 --> 00:00:11,302
+wysoki pik; płaska linia może wynikać z
+awarii czujnika.
+
+4
+00:00:11,302 --> 00:00:14,600
+Nie łącz luk automatyczną prostą bez
+zaznaczenia.
+
+5
+00:00:15,400 --> 00:00:18,467
+Rozróżnij nastawy od rzeczywistych
+odczytów; pojedynczy
+
+6
+00:00:18,467 --> 00:00:21,200
+czujnik nie mierzy wyborów dostępnych
+zwierzęciu.
+
+7
+00:00:22,000 --> 00:00:25,166
+Jeśli istnieje podejrzenie
+niekontrolowanego ogrzewania,
+
+8
+00:00:25,166 --> 00:00:27,880
+bezpiecznie wyłącz uszkodzone urządzenie,
+zmierz
+
+9
+00:00:27,880 --> 00:00:31,045
+warunki niezależnie i przenieś zwierzę do
+przygotowanego
+
+10
+00:00:31,045 --> 00:00:34,040
+bezpiecznego stanowiska, jeśli to
+konieczne i możliwe
+
+11
+00:00:34,040 --> 00:00:37,400
+bez ryzyka. Nie stosuj lodu ani
+gwałtownego chłodzenia węża.
+
+12
+00:00:38,100 --> 00:00:40,914
+Przy braku prądu monitoruj rzeczywiste
+warunki,
+
+13
+00:00:40,914 --> 00:00:44,326
+korzystaj z przygotowanego bezpiecznego
+planu; nie używaj
+
+14
+00:00:44,326 --> 00:00:46,963
+źródeł spalania w pomieszczeniu. Przy
+urazie
+
+15
+00:00:46,963 --> 00:00:49,900
+termicznym lub objawach alarmowych pilnie
+lekarz.
+
+16
+00:00:50,600 --> 00:00:53,879
+Ustal własne robocze progi alertów
+zgodnie z oceną
+
+17
+00:00:53,879 --> 00:00:57,748
+instalacji i specjalisty; alert ma
+skłaniać do sprawdzenia,
+
+18
+00:00:57,748 --> 00:01:01,420
+nie orzekać bezpieczeństwo. Przeanalizuj
+przykładowy CSV
+
+19
+00:01:01,420 --> 00:01:04,895
+w narzędziu: szukaj skoków, braków
+pomiaru i czasu po
+
+20
+00:01:04,895 --> 00:01:06,000
+zmianie ustawień.
+
+21
+00:01:06,700 --> 00:01:11,500
+Wszystkie dane demo są symulacją, nie
+historią Gonzo Exotics.

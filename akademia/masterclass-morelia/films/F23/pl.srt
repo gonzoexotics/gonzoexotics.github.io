@@ -1,0 +1,63 @@
+1
+00:00:00,200 --> 00:00:03,188
+Przed zmianami sezonowymi uruchom rezerwę
+ogrzewania,
+
+2
+00:00:03,188 --> 00:00:06,120
+gniazdo, ewentualny inkubator z testowym
+obciążeniem
+
+3
+00:00:06,120 --> 00:00:09,108
+oraz indywidualne stanowiska odchowu.
+Oblicz zdolność
+
+4
+00:00:09,108 --> 00:00:12,040
+utrzymania młodych bez założenia szybkiej
+sprzedaży;
+
+5
+00:00:12,040 --> 00:00:15,000
+przygotuj zapas pokarmu, opieki i środków
+na lekarza.
+
+6
+00:00:15,800 --> 00:00:20,600
+Nie zakładaj oczekiwanej wielkości lęgu
+jako gwarancji.
+
+7
+00:00:21,300 --> 00:00:24,235
+W książce s. 176–184 autor opisuje
+przerwanie przy
+
+8
+00:00:24,235 --> 00:00:27,581
+problemie zdrowotnym, regurgitacji,
+pogorszeniu kondycji,
+
+9
+00:00:27,581 --> 00:00:30,635
+urazie, awarii lub braku bezpiecznego
+nadzoru. Ustal
+
+10
+00:00:30,635 --> 00:00:33,455
+sposób powrotu do właściwych zwykłych
+warunków z
+
+11
+00:00:33,455 --> 00:00:35,200
+uwzględnieniem stanu zwierząt.
+
+12
+00:00:36,000 --> 00:00:39,235
+Brak owulacji nie uzasadnia pogłębiania
+chłodzenia.
+
+13
+00:00:39,235 --> 00:00:41,900
+Zapis sezonu bez rozrodu jest
+wartościowy.

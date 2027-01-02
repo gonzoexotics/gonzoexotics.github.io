@@ -1,0 +1,72 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.048 line:94%,end size:92% align:center
+Check units, time zone, sampling
+interval, gaps, sensor
+
+00:00:04.048 --> 00:00:07.756 line:94%,end size:92% align:center
+position and type. Means can hide short
+peaks; a flat
+
+00:00:07.756 --> 00:00:12.400 line:94%,end size:92% align:center
+line may indicate sensor failure. Do not
+silently interpolate gaps.
+
+00:00:13.200 --> 00:00:16.307 line:94%,end size:92% align:center
+Separate settings from measured readings;
+a single
+
+00:00:16.307 --> 00:00:19.600 line:94%,end size:92% align:center
+sensor cannot measure the animal’s
+available choices.
+
+00:00:20.300 --> 00:00:23.732 line:94%,end size:92% align:center
+If uncontrolled heating is suspected,
+safely shut down
+
+00:00:23.732 --> 00:00:27.228 line:94%,end size:92% align:center
+the malfunctioning equipment, measure
+independently and
+
+00:00:27.228 --> 00:00:31.700 line:94%,end size:92% align:center
+relocate the animal to a prepared safe
+enclosure if necessary and safe.
+
+00:00:32.500 --> 00:00:36.504 line:94%,end size:92% align:center
+Do not apply ice or abruptly chill the
+snake. During
+
+00:00:36.504 --> 00:00:40.662 line:94%,end size:92% align:center
+an outage monitor actual conditions and
+use a prepared
+
+00:00:40.662 --> 00:00:44.400 line:94%,end size:92% align:center
+safe plan; do not use combustion heaters
+indoors.
+
+00:00:45.100 --> 00:00:49.900 line:94%,end size:92% align:center
+Thermal injury or alarm signs require
+urgent veterinary attention.
+
+00:00:50.600 --> 00:00:53.838 line:94%,end size:92% align:center
+Set your own operational alert thresholds
+following
+
+00:00:53.838 --> 00:00:57.077 line:94%,end size:92% align:center
+installation assessment and expert
+advice; an alert
+
+00:00:57.077 --> 00:01:00.313 line:94%,end size:92% align:center
+prompts checking, not a safety verdict.
+Analyse the
+
+00:01:00.313 --> 00:01:03.994 line:94%,end size:92% align:center
+example CSV: identify jumps, missing data
+and timing after
+
+00:01:03.994 --> 00:01:05.000 line:94%,end size:92% align:center
+setting changes.
+
+00:01:05.700 --> 00:01:10.500 line:94%,end size:92% align:center
+All demo data are simulated, not Gonzo
+Exotics records.

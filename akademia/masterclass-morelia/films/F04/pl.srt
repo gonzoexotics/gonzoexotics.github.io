@@ -1,0 +1,118 @@
+1
+00:00:00,200 --> 00:00:03,023
+Rewizja rozdziela populacje północne i
+południowe.
+
+2
+00:00:03,023 --> 00:00:05,734
+Południowy M. viridis obejmuje zbadane
+populacje
+
+3
+00:00:05,734 --> 00:00:09,200
+południowej Nowej Gwinei, Aru i
+północno-wschodniej Australii.
+
+4
+00:00:10,000 --> 00:00:13,880
+Północne M. azurea obejmuje m.in. wyspy
+Biak, Numfor i
+
+5
+00:00:13,880 --> 00:00:17,761
+Supiori (nominatywny takson), Vogelkop
+(M. a. pulcher)
+
+6
+00:00:17,761 --> 00:00:23,600
+i północne obszary lądowe Nowej Gwinei, w
+tym okolice Jayapury (M. a. utaraensis).
+
+7
+00:00:24,300 --> 00:00:28,205
+Granice i kontakt populacji analizuj
+według map i próbek
+
+8
+00:00:28,205 --> 00:00:31,900
+źródłowej rewizji, nie uproszczonego
+koloru na mapie.
+
+9
+00:00:32,700 --> 00:00:36,308
+Sorong, Manokwari, Jayapura czy Biak mogą
+oznaczać miejsce
+
+10
+00:00:36,308 --> 00:00:39,481
+pochodzenia, obszar eksportu albo
+historyczną nazwę
+
+11
+00:00:39,481 --> 00:00:42,654
+używaną przez hodowcę. Bez ciągłości
+informacji nie
+
+12
+00:00:42,654 --> 00:00:46,200
+wiemy, czy nazwa odnosi się do populacji
+założycielskiej.
+
+13
+00:00:47,000 --> 00:00:49,582
+W hodowli informacje te rozdzielaj:
+lokalizacja
+
+14
+00:00:49,582 --> 00:00:52,494
+deklarowana, pochodzenie potwierdzone i
+takson według
+
+15
+00:00:52,494 --> 00:00:53,800
+aktualnej identyfikacji.
+
+16
+00:00:54,500 --> 00:00:58,044
+Niebieski grzbiet lub białe znaczenia
+mogą przypominać
+
+17
+00:00:58,044 --> 00:01:01,522
+opis formy z określonej lokalizacji, ale
+nie dowodzą,
+
+18
+00:01:01,522 --> 00:01:05,619
+że zwierzę lub jego przodkowie stamtąd
+pochodzą. W dokumentacji
+
+19
+00:01:05,619 --> 00:01:09,000
+poprawność zapisu jest ważniejsza niż
+prestiż nazwy.
+
+20
+00:01:09,700 --> 00:01:14,500
+Przy braku danych pozostaw rubrykę
+otwartą.
+
+21
+00:01:15,200 --> 00:01:18,298
+Wcześniejszy projekt atlasu i artykuł
+Gonzo Exotics
+
+22
+00:01:18,298 --> 00:01:21,822
+omawiają różnicę między geografią a
+etykietą rynkową. Kurs
+
+23
+00:01:21,822 --> 00:01:24,381
+nie będzie przypisywał przesłanym
+zdjęciom
+
+24
+00:01:24,381 --> 00:01:27,000
+lokalizacji wyłącznie na podstawie
+wyglądu.

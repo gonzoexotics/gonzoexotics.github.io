@@ -1,0 +1,88 @@
+1
+00:00:00,200 --> 00:00:04,048
+Check units, time zone, sampling
+interval, gaps, sensor
+
+2
+00:00:04,048 --> 00:00:07,756
+position and type. Means can hide short
+peaks; a flat
+
+3
+00:00:07,756 --> 00:00:12,400
+line may indicate sensor failure. Do not
+silently interpolate gaps.
+
+4
+00:00:13,200 --> 00:00:16,307
+Separate settings from measured readings;
+a single
+
+5
+00:00:16,307 --> 00:00:19,600
+sensor cannot measure the animal’s
+available choices.
+
+6
+00:00:20,300 --> 00:00:23,732
+If uncontrolled heating is suspected,
+safely shut down
+
+7
+00:00:23,732 --> 00:00:27,228
+the malfunctioning equipment, measure
+independently and
+
+8
+00:00:27,228 --> 00:00:31,700
+relocate the animal to a prepared safe
+enclosure if necessary and safe.
+
+9
+00:00:32,500 --> 00:00:36,504
+Do not apply ice or abruptly chill the
+snake. During
+
+10
+00:00:36,504 --> 00:00:40,662
+an outage monitor actual conditions and
+use a prepared
+
+11
+00:00:40,662 --> 00:00:44,400
+safe plan; do not use combustion heaters
+indoors.
+
+12
+00:00:45,100 --> 00:00:49,900
+Thermal injury or alarm signs require
+urgent veterinary attention.
+
+13
+00:00:50,600 --> 00:00:53,838
+Set your own operational alert thresholds
+following
+
+14
+00:00:53,838 --> 00:00:57,077
+installation assessment and expert
+advice; an alert
+
+15
+00:00:57,077 --> 00:01:00,313
+prompts checking, not a safety verdict.
+Analyse the
+
+16
+00:01:00,313 --> 00:01:03,994
+example CSV: identify jumps, missing data
+and timing after
+
+17
+00:01:03,994 --> 00:01:05,000
+setting changes.
+
+18
+00:01:05,700 --> 00:01:10,500
+All demo data are simulated, not Gonzo
+Exotics records.

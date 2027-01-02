@@ -1,0 +1,73 @@
+1
+00:00:00,200 --> 00:00:03,200
+Maternal incubation depends on female
+condition, nest
+
+2
+00:00:03,200 --> 00:00:06,257
+location, monitoring and enclosure
+factors. Artificial
+
+3
+00:00:06,257 --> 00:00:08,699
+incubation shifts control to the
+container,
+
+4
+00:00:08,699 --> 00:00:10,800
+equipment, sensors, power and keeper.
+
+5
+00:00:11,500 --> 00:00:14,612
+Readings within a maternal clutch and a
+controller
+
+6
+00:00:14,612 --> 00:00:18,222
+setpoint are not equivalent without
+context. No controlled
+
+7
+00:00:18,222 --> 00:00:22,600
+comparative basis guarantees one method’s
+superiority for every clutch.
+
+8
+00:00:23,300 --> 00:00:27,105
+Pages 200–212 compare practitioner
+examples. The roughly
+
+9
+00:00:27,105 --> 00:00:30,706
+50–55 days mentioned on p. 202 refers to
+Kroneis, not
+
+10
+00:00:30,706 --> 00:00:33,633
+a Tomasz Gonsior outcome. This is neither
+a
+
+11
+00:00:33,633 --> 00:00:36,900
+hatch-date forecast nor an egg-cutting
+deadline.
+
+12
+00:00:37,600 --> 00:00:41,012
+Reported incubation parameters depend on
+the complete
+
+13
+00:00:41,012 --> 00:00:44,296
+method, reading position and equipment.
+Before real
+
+14
+00:00:44,296 --> 00:00:47,387
+incubation agree on an appropriate method
+with a
+
+15
+00:00:47,387 --> 00:00:50,800
+competent practitioner and emergency plan
+with a vet.

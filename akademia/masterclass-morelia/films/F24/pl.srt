@@ -1,0 +1,112 @@
+1
+00:00:00,200 --> 00:00:03,382
+Sezonowanie łączy rytm światła,
+temperaturę dnia i
+
+2
+00:00:03,382 --> 00:00:06,563
+nocy, sposób nawadniania i karmienie oraz
+historię
+
+3
+00:00:06,563 --> 00:00:09,618
+zwierzęcia. Różnice w relacjach hodowców
+dotyczą
+
+4
+00:00:09,618 --> 00:00:12,800
+miejsca pomiaru, nastaw, czasu i
+zakończenia prób.
+
+5
+00:00:13,600 --> 00:00:16,970
+Nie buduj programu przez wybieranie
+najniższego odczytu
+
+6
+00:00:16,970 --> 00:00:19,973
+z jednego źródła i najdłuższego czasu z
+drugiego.
+
+7
+00:00:19,973 --> 00:00:22,426
+Brakuje kontrolowanego porównania, które
+
+8
+00:00:22,426 --> 00:00:25,800
+potwierdzałoby jedną optymalną metodę dla
+obu taksonów.
+
+9
+00:00:26,500 --> 00:00:29,240
+Książka, s. 173–180, odróżnia zwykłe
+warunki od
+
+10
+00:00:29,240 --> 00:00:32,388
+wcześniejszej próby sezonowania: opisuje
+nocne nastawy
+
+11
+00:00:32,388 --> 00:00:36,025
+sterownika, niezależne odczyty, lokalną
+temperaturę powierzchni
+
+12
+00:00:36,025 --> 00:00:39,200
+żerdzi i warunkowy plan zmian światła
+oraz nawadniania.
+
+13
+00:00:39,900 --> 00:00:42,877
+Wartość edukacyjna polega na porównywaniu
+miejsca
+
+14
+00:00:42,877 --> 00:00:45,976
+pomiaru, celu i historii osobnika.
+Dokumentacja nie
+
+15
+00:00:45,976 --> 00:00:48,831
+potwierdza bezpieczeństwa długiej
+ekspozycji na
+
+16
+00:00:48,831 --> 00:00:52,232
+konkretną temperaturę ani wyniku
+planowanego sezonu. Nie
+
+17
+00:00:52,232 --> 00:00:55,300
+przenosimy nastaw i dat do instruktażu
+ani planera.
+
+18
+00:00:56,000 --> 00:00:59,076
+Dla każdej relacji określ: gatunek według
+źródła,
+
+19
+00:00:59,076 --> 00:01:02,780
+wiek/stadium, stan wyjściowy, miejsce i
+czas odczytu, etap,
+
+20
+00:01:02,780 --> 00:01:05,795
+przyczynę przerwania, wyniki i mianownik.
+Jeżeli
+
+21
+00:01:05,795 --> 00:01:09,312
+szczegółowy parametr nie ma
+potwierdzenia, pozostaw jako
+
+22
+00:01:09,312 --> 00:01:11,800
+brak, nie jako wartość domyślną planera.
+
+23
+00:01:12,500 --> 00:01:17,200
+Nie wprowadzaj automatycznego
+harmonogramu zmian okresu chłodnego.

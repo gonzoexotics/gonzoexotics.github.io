@@ -1,0 +1,118 @@
+1
+00:00:00,200 --> 00:00:03,562
+Selection means choosing breeders for
+traits. It can
+
+2
+00:00:03,562 --> 00:00:07,248
+shift trait distributions in a line even
+when inheritance
+
+3
+00:00:07,248 --> 00:00:11,284
+is unresolved. Mendelian inheritance
+requires a defined allelic
+
+4
+00:00:11,284 --> 00:00:15,000
+model and separation of its effects from
+other influences.
+
+5
+00:00:15,800 --> 00:00:18,715
+Multigenerational selection alone
+establishes neither
+
+6
+00:00:18,715 --> 00:00:21,300
+dominance nor recessiveness nor a single
+locus.
+
+7
+00:00:22,100 --> 00:00:25,220
+In a textbook single-autosomal-locus
+model, two
+
+8
+00:00:25,220 --> 00:00:29,003
+heterozygotes Aa × Aa yield an expected
+AA:Aa:aa genotype
+
+9
+00:00:29,003 --> 00:00:34,000
+ratio of 1:2:1. With complete dominance
+the expected phenotype ratio is 3:1.
+
+10
+00:00:34,700 --> 00:00:38,372
+This is a mathematical illustration
+conditional on
+
+11
+00:00:38,372 --> 00:00:42,264
+the model, not evidence that Blue Line or
+High Yellow
+
+12
+00:00:42,264 --> 00:00:45,572
+behaves this way. Small offspring samples
+can
+
+13
+00:00:45,572 --> 00:00:49,100
+depart from expectation even if a model
+is true.
+
+14
+00:00:49,800 --> 00:00:52,597
+Records should include parents, all
+offspring (not
+
+15
+00:00:52,597 --> 00:00:55,562
+only exceptional ones), repeatable trait
+definitions,
+
+16
+00:00:55,562 --> 00:00:58,720
+dates, images and age at scoring.
+Independent replication
+
+17
+00:00:58,720 --> 00:01:02,100
+and appropriate statistics help
+distinguish competing models.
+
+18
+00:01:02,800 --> 00:01:06,013
+Colour development and population origins
+are potential
+
+19
+00:01:06,013 --> 00:01:09,168
+confounders. Without adequate data, label
+the proposed
+
+20
+00:01:09,168 --> 00:01:10,500
+mechanism a hypothesis.
+
+21
+00:01:11,200 --> 00:01:14,300
+Do not plan experimental matings solely
+to test a
+
+22
+00:01:14,300 --> 00:01:17,843
+colour model. Pairing decisions must
+account for health,
+
+23
+00:01:17,843 --> 00:01:21,102
+offspring capacity, provenance and
+welfare. Textbook
+
+24
+00:01:21,102 --> 00:01:24,800
+inheritance tables can be studied without
+breeding animals.

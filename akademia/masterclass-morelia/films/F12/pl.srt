@@ -1,0 +1,117 @@
+1
+00:00:00,200 --> 00:00:03,357
+Nastawa termostatu opisuje cel sterowania
+przy danej
+
+2
+00:00:03,357 --> 00:00:06,757
+sondzie, pomiar powietrza zależy od
+lokalizacji i czasu,
+
+3
+00:00:06,757 --> 00:00:09,551
+a pirometr IR mierzy wybraną
+powierzchnię, nie
+
+4
+00:00:09,551 --> 00:00:13,013
+temperaturę ciała ani powietrza.
+Powierzchnie błyszczące,
+
+5
+00:00:13,013 --> 00:00:15,900
+odległość i emisyjność mogą zniekształcać
+wynik.
+
+6
+00:00:16,700 --> 00:00:20,165
+Nie uśredniaj tych trzech typów w jeden
+„prawidłowy”
+
+7
+00:00:20,165 --> 00:00:23,696
+odczyt. Wąż powinien móc wybierać
+termicznie odmienne
+
+8
+00:00:23,696 --> 00:00:26,600
+miejsca, bez kontaktu z gorącym
+urządzeniem.
+
+9
+00:00:27,400 --> 00:00:31,286
+W książce na s. 102, 105–106 autor
+opisuje sterownik
+
+10
+00:00:31,286 --> 00:00:35,470
+Microclimate EVO 3 Connected z dzienną
+nastawą 29 stopni
+
+11
+00:00:35,470 --> 00:00:39,060
+Celsjusza, sondę przy zwykłej żerdzi i
+odczyt IR
+
+12
+00:00:39,060 --> 00:00:42,800
+górnej dostępnej żerdzi około 31 stopni
+Celsjusza.
+
+13
+00:00:43,500 --> 00:00:46,569
+Zwykła noc 24–25 stopni Celsjusza; osobno
+opisano
+
+14
+00:00:46,569 --> 00:00:50,328
+sezonowane ustawienia. Brakuje pełnych
+serii z innych żerdzi
+
+15
+00:00:50,328 --> 00:00:52,500
+i równoczesnych pomiarów powietrza.
+
+16
+00:00:53,300 --> 00:00:56,882
+Nie wolno traktować tych liczb jako
+granic bezpieczeństwa,
+
+17
+00:00:56,882 --> 00:00:59,970
+temperatury ciała, zalecenia dla każdego
+wieku czy
+
+18
+00:00:59,970 --> 00:01:01,500
+potwierdzonego gradientu.
+
+19
+00:01:02,200 --> 00:01:05,536
+Zapisz przy każdej pozycji wysokość,
+stronę, datę, rodzaj
+
+20
+00:01:05,536 --> 00:01:08,579
+pomiaru, urządzenie, warunki pokoju i
+fazę programu.
+
+21
+00:01:08,579 --> 00:01:11,681
+Zmierz równolegle najcieplejszą dostępną
+powierzchnię
+
+22
+00:01:11,681 --> 00:01:14,900
+oraz powietrze przy cieplejszej i
+chłodniejszej żerdzi.
+
+23
+00:01:15,600 --> 00:01:19,099
+Pomiary powtórz przy zmianach sezonu,
+nasłonecznienia
+
+24
+00:01:19,099 --> 00:01:22,400
+i montażu. Dane nie wystarczą do diagnozy
+choroby.

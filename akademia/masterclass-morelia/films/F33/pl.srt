@@ -1,0 +1,67 @@
+1
+00:00:00,200 --> 00:00:03,340
+Każdy osobnik ma jedno stabilne ID,
+oryginalną nazwę z
+
+2
+00:00:03,340 --> 00:00:06,480
+dokumentów, dane nabycia/pochodzenia,
+zapis rodziców z
+
+3
+00:00:06,480 --> 00:00:09,157
+podstawą i historię lokalizacji. Przykład
+kodu
+
+4
+00:00:09,157 --> 00:00:12,300
+ROK-LĘG-NR jest wyłącznie rozwiązaniem
+organizacyjnym.
+
+5
+00:00:13,100 --> 00:00:16,673
+Nie zmieniaj identyfikatora po zmianie
+koloru lub korekcie
+
+6
+00:00:16,673 --> 00:00:20,800
+taksonomicznej. Przechowuj dowody
+prywatnie i twórz kopie zapasowe.
+
+7
+00:00:21,500 --> 00:00:24,739
+W wydaniu z października 2026 autor
+wymienia Lucka
+
+8
+00:00:24,739 --> 00:00:28,560
+(deklarowany Biak), Dianę (deklarowane
+Aru), Alishę i Zeusa
+
+9
+00:00:28,560 --> 00:00:30,100
+(deklarowane Manokwari).
+
+10
+00:00:30,800 --> 00:00:34,831
+Przy zdjęciach tej ostatniej pary, kiedy
+identyfikacja nie
+
+11
+00:00:34,831 --> 00:00:39,000
+jest pewna, podpis wspólny jest
+właściwszy niż dowolne imię.
+
+12
+00:00:39,700 --> 00:00:43,439
+W rejestrze dla kursu zachowujemy
+oznaczenie deklarowane,
+
+13
+00:00:43,439 --> 00:00:46,850
+datę wydania i ograniczenia — nie pełne
+rodowody ani
+
+14
+00:00:46,850 --> 00:00:48,800
+nieznane identyfikatory lęgów.

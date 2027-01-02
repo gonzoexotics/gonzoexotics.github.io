@@ -1,0 +1,117 @@
+1
+00:00:00,200 --> 00:00:03,602
+RH depends on temperature and water
+vapour; the same
+
+2
+00:00:03,602 --> 00:00:07,332
+vapour content can produce different RH
+after temperature
+
+3
+00:00:07,332 --> 00:00:12,000
+changes. A directly wetted sensor may
+report an unrepresentative result.
+
+4
+00:00:12,800 --> 00:00:16,391
+Record temperature alongside RH, water on
+perches,
+
+5
+00:00:16,391 --> 00:00:20,413
+surface drying and access to clean water.
+Do not control
+
+6
+00:00:20,413 --> 00:00:24,078
+misting from one number alone.
+Ventilation does not
+
+7
+00:00:24,078 --> 00:00:27,600
+mean subjecting the snake to a strong
+cold draft.
+
+8
+00:00:28,400 --> 00:00:32,117
+On pages 116–125 the author reports RH
+readings around
+
+9
+00:00:32,117 --> 00:00:35,627
+75–95% after misting, occasionally 100%,
+and 50–70%
+
+10
+00:00:35,627 --> 00:00:37,400
+during the daytime period.
+
+11
+00:00:38,100 --> 00:00:41,782
+Ordinary care includes evening misting;
+in the cooler
+
+12
+00:00:41,782 --> 00:00:45,603
+season he describes mostly morning
+misting, two to four
+
+13
+00:00:45,603 --> 00:00:48,700
+times weekly in November depending on
+drying.
+
+14
+00:00:49,400 --> 00:00:53,805
+This is not a full plot or a schedule to
+copy; duration
+
+15
+00:00:53,805 --> 00:00:57,809
+and all locations are unknown. Clean
+water remains
+
+16
+00:00:57,809 --> 00:01:01,300
+available and soiled wet lining is
+replaced.
+
+17
+00:01:02,000 --> 00:01:05,349
+Record conditions before and after
+misting, when
+
+18
+00:01:05,349 --> 00:01:08,977
+droplets clear from perches and glass,
+whether a dry
+
+19
+00:01:08,977 --> 00:01:12,500
+alternative exists and the state of
+drinking water.
+
+20
+00:01:13,300 --> 00:01:16,644
+When no hazard exists, change one
+component
+
+21
+00:01:16,644 --> 00:01:19,600
+at a time and compare subsequent days.
+
+22
+00:01:20,400 --> 00:01:23,356
+Persistent wet surfaces or a 100% reading
+after
+
+23
+00:01:23,356 --> 00:01:26,438
+sensor wetting call for measurement
+elsewhere and
+
+24
+00:01:26,438 --> 00:01:29,800
+environmental review, not automatic
+disease diagnosis.

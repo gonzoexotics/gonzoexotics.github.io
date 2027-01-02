@@ -1,0 +1,137 @@
+1
+00:00:00,200 --> 00:00:03,594
+Selekcja oznacza dobieranie rozmnażanych
+zwierząt ze
+
+2
+00:00:03,594 --> 00:00:07,249
+względu na określoną cechę. Może zmieniać
+rozkład cech w
+
+3
+00:00:07,249 --> 00:00:11,000
+linii, nawet jeśli mechanizm
+dziedziczenia nie jest znany.
+
+4
+00:00:11,800 --> 00:00:14,828
+Dziedziczenie mendelowskie wymaga
+zdefiniowanego modelu
+
+5
+00:00:14,828 --> 00:00:17,691
+alleli i rozdzielenia ich efektów od
+innych wpływów.
+
+6
+00:00:17,691 --> 00:00:20,008
+Sama wielopokoleniowa selekcja nie
+dowodzi
+
+7
+00:00:20,008 --> 00:00:22,600
+dominacji, recesywności ani pojedynczego
+locus.
+
+8
+00:00:23,400 --> 00:00:27,215
+W klasycznym szkolnym modelu dwóch
+heterozygot dla jednego
+
+9
+00:00:27,215 --> 00:00:30,569
+autosomalnego locus, Aa × Aa prowadzi w
+oczekiwaniu
+
+10
+00:00:30,569 --> 00:00:33,403
+do proporcji genotypów AA:Aa:aa 1:2:1.
+Przy
+
+11
+00:00:33,403 --> 00:00:36,500
+pełnej dominacji model przewiduje
+fenotypy 3:1.
+
+12
+00:00:37,200 --> 00:00:41,222
+Jest to wyłącznie ilustracja matematyczna
+przy założeniu
+
+13
+00:00:41,222 --> 00:00:45,029
+poprawnego modelu, a nie dowód, że Blue
+Line lub High
+
+14
+00:00:45,029 --> 00:00:49,015
+Yellow dziedziczą się w ten sposób. Małe
+grupy potomstwa
+
+15
+00:00:49,015 --> 00:00:53,000
+mogą odbiegać od oczekiwań nawet przy
+prawdziwym modelu.
+
+16
+00:00:53,700 --> 00:00:56,782
+Własne dane powinny obejmować rodziców,
+wszystkie młode
+
+17
+00:00:56,782 --> 00:00:59,584
+(nie tylko wyjątkowe), powtarzalne
+definicje cech,
+
+18
+00:00:59,584 --> 00:01:02,665
+daty, zdjęcia oraz wiek oceny. Niezależne
+potwierdzenie
+
+19
+00:01:02,665 --> 00:01:05,634
+i odpowiednia analiza statystyczna
+pomagają odróżniać
+
+20
+00:01:05,634 --> 00:01:06,800
+konkurencyjne modele.
+
+21
+00:01:07,500 --> 00:01:10,626
+Rozwój koloru i różne pochodzenia
+populacyjne stanowią
+
+22
+00:01:10,626 --> 00:01:13,636
+potencjalne czynniki zakłócające. Bez
+pełnych danych
+
+23
+00:01:13,636 --> 00:01:15,700
+prezentujemy hipotezę jako hipotezę.
+
+24
+00:01:16,400 --> 00:01:19,456
+Nie planuj eksperymentalnych kojarzeń
+wyłącznie po to,
+
+25
+00:01:19,456 --> 00:01:22,511
+aby rozstrzygać model barwy. Dobór
+zwierząt do rozrodu
+
+26
+00:01:22,511 --> 00:01:25,116
+musi uwzględniać zdrowie, możliwość
+utrzymania
+
+27
+00:01:25,116 --> 00:01:28,005
+potomstwa, pochodzenie i dobrostan.
+Szkolne tablice
+
+28
+00:01:28,005 --> 00:01:31,200
+dziedziczenia można analizować bez
+dopuszczania zwierząt.

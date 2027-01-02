@@ -1,0 +1,112 @@
+1
+00:00:00,200 --> 00:00:04,410
+The thermostat setpoint is the control
+target at a probe,
+
+2
+00:00:04,410 --> 00:00:08,250
+air temperature depends on location and
+time, and an
+
+3
+00:00:08,250 --> 00:00:13,300
+IR thermometer reads a selected surface,
+not body or air temperature.
+
+4
+00:00:14,100 --> 00:00:17,356
+Gloss, distance and emissivity can
+distort results.
+
+5
+00:00:17,356 --> 00:00:20,484
+Do not average these three measure types
+into one
+
+6
+00:00:20,484 --> 00:00:23,232
+“correct” number. The snake needs
+thermally
+
+7
+00:00:23,232 --> 00:00:26,300
+distinct choices without touching hot
+equipment.
+
+8
+00:00:27,100 --> 00:00:30,524
+On pages 102 and 105–106 the author
+describes a
+
+9
+00:00:30,524 --> 00:00:34,459
+Microclimate EVO 3 Connected controller
+with a daytime
+
+10
+00:00:34,459 --> 00:00:37,200
+setpoint of 29 degrees Celsius (84°F),
+
+11
+00:00:38,000 --> 00:00:41,633
+a probe near the customary perch and an
+IR reading of
+
+12
+00:00:41,633 --> 00:00:45,404
+about 31 degrees Celsius (88°F) on the
+upper accessible
+
+13
+00:00:45,404 --> 00:00:48,696
+perch. Ordinary nights are 24–25 degrees
+Celsius
+
+14
+00:00:48,696 --> 00:00:52,400
+(75–77°F); seasonal settings are
+described separately.
+
+15
+00:00:53,100 --> 00:00:55,685
+Full concurrent multi-perch air series
+are
+
+16
+00:00:55,685 --> 00:00:59,009
+unavailable. These numbers are not safety
+limits, body
+
+17
+00:00:59,009 --> 00:01:03,700
+temperatures, universal age-specific
+targets or proof of a complete gradient.
+
+18
+00:01:04,400 --> 00:01:07,891
+Record height, side, date, measure type,
+instrument,
+
+19
+00:01:07,891 --> 00:01:11,315
+room conditions and program phase at each
+location.
+
+20
+00:01:11,315 --> 00:01:13,873
+Measure the warmest accessible surface
+
+21
+00:01:13,873 --> 00:01:16,700
+and air at both warmer and cooler
+perches.
+
+22
+00:01:17,400 --> 00:01:20,140
+Repeat after season, sunlight and
+installation
+
+23
+00:01:20,140 --> 00:01:23,000
+changes. These readings cannot diagnose
+disease.

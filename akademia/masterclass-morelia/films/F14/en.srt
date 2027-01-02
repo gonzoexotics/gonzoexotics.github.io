@@ -1,0 +1,89 @@
+1
+00:00:00,200 --> 00:00:03,780
+A thermostat regulates power or duty
+cycle depending
+
+2
+00:00:03,780 --> 00:00:07,084
+on type. Match it to the heater and
+manufacturer
+
+3
+00:00:07,084 --> 00:00:12,400
+instructions. Secure the probe against
+displacement by the animal or cleaning.
+
+4
+00:00:13,200 --> 00:00:16,666
+An independent thermometer or alarm
+should not repeat
+
+5
+00:00:16,666 --> 00:00:19,936
+the same installation error. Verify day,
+night and
+
+6
+00:00:19,936 --> 00:00:24,600
+transitions. An app reading alone cannot
+verify all accessible surfaces.
+
+7
+00:00:25,400 --> 00:00:28,662
+Photoperiod organises day-night rhythms.
+Baines and
+
+8
+00:00:28,662 --> 00:00:32,052
+colleagues describe UV gradients based on
+ecology and
+
+9
+00:00:32,052 --> 00:00:35,600
+animal choice; a lamp alone does not
+establish exposure.
+
+10
+00:00:36,300 --> 00:00:40,100
+Measure UVI at accessible locations;
+consider distance,
+
+11
+00:00:40,100 --> 00:00:43,761
+screens, lamp ageing and shade. Available
+sources and
+
+12
+00:00:43,761 --> 00:00:49,100
+the book do not establish one verified
+UVI target for every green tree python.
+
+13
+00:00:49,800 --> 00:00:54,600
+Do not copy another species’ target as a
+prescription.
+
+14
+00:00:55,300 --> 00:00:58,716
+After replacing a heater, lamp or probe,
+test without
+
+15
+00:00:58,716 --> 00:01:02,133
+the animal, check compatibility,
+measurement and safe
+
+16
+00:01:02,133 --> 00:01:05,900
+shutdown. Heat, lighting and shelter are
+separate criteria.
+
+17
+00:01:06,600 --> 00:01:09,634
+Do not mount heating near flammable
+surfaces
+
+18
+00:01:09,634 --> 00:01:12,600
+or modify mains electrical wiring
+yourself.

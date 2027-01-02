@@ -1,0 +1,59 @@
+1
+00:00:00,300 --> 00:00:04,305
+For many years, green tree pythons were
+described under one name,
+
+2
+00:00:04,305 --> 00:00:08,372
+Morelia viridis. An older paper or
+pedigree may therefore refer to
+
+3
+00:00:08,372 --> 00:00:12,500
+a different population from the one
+implied by modern nomenclature.
+
+4
+00:00:13,300 --> 00:00:18,160
+A revision published in twenty twenty
+recognised two species. Morelia viridis
+
+5
+00:00:18,160 --> 00:00:22,704
+comprises southern populations, and
+Morelia azurea northern populations.
+
+6
+00:00:22,704 --> 00:00:27,500
+The evidence included genetic data and
+morphology, rather than colour alone.
+
+7
+00:00:28,300 --> 00:00:32,797
+A photograph shows colour, pattern and
+body shape. It does not
+
+8
+00:00:32,797 --> 00:00:37,293
+show a complete history of provenance.
+Never assign a locality
+
+9
+00:00:37,293 --> 00:00:41,500
+or species solely on the basis of an
+attractive phenotype.
+
+10
+00:00:42,300 --> 00:00:47,270
+Keep the original name, the current
+interpretation, the individual identifier
+
+11
+00:00:47,270 --> 00:00:52,046
+and the document source. If provenance
+remains unknown, say so explicitly.
+
+12
+00:00:52,046 --> 00:00:56,500
+This separates evidence from claims and
+lets you revisit the records.
