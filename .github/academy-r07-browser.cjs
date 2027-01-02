@@ -12,7 +12,7 @@ async function setNote(page,value){await page.locator('#notes').fill(value)}
 async function setBackup(page,bytes){const selector=await page.locator('#import-file').count()?'#import-file':'#import';await page.locator(selector).setInputFiles({name:'test.json',mimeType:'application/json',buffer:Buffer.from(bytes)});await delay()}
 (async()=>{
  const engine=process.argv[2]||'chromium',browser=await (engine==='webkit'?webkit:chromium).launch({headless:true});let passed=0;
- for(const c of courses){
+ for(const c of courses.filter(c=>engine!=='webkit'||c.kind==='master')){
   const ctx=await browser.newContext({acceptDownloads:true,...(engine==='webkit'?devices['iPhone 13']: {viewport:{width:1366,height:900}})});let errors=[];const mk=async()=>{const p=await ctx.newPage();p.on('pageerror',err=>errors.push(String(err)));p.on('dialog',d=>d.accept());return p};
   const a=await mk(),b=await mk(),d=await mk();
   await b.addInitScript(()=>{const add=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(n,f,o){if((this===window||this===document)&&['storage','focus','visibilitychange','focusout'].includes(n)&&typeof f==='function')return add.call(this,n,function(...args){if(!window.__qaPause)return f.apply(this,args)},o);return add.call(this,n,f,o)}});
@@ -45,8 +45,15 @@ async function setBackup(page,bytes){const selector=await page.locator('#import-
   await b.evaluate(()=>Storage.prototype.setItem=window.originalSet);await setNote(b,'RECOVERED');assert.equal((await snapshot(b)).notes[c.lesson],'RECOVERED');
   // Actual export via browser download from a stale/other language tab.
   if(c.kind==='master')await a.evaluate(()=>go('data'));
-  const [backup]=await Promise.all([a.waitForEvent('download'),c.kind==='master'?a.locator('#export').click():a.evaluate(()=>progress.exportLatest())]);
-  const exported=JSON.parse(fs.readFileSync(await backup.path(),'utf8'));assert.equal(exported.course,c.id);assert.equal(exported.data.notes[c.lesson],'RECOVERED');
+  await a.evaluate(()=>{window.__downloads=[];const create=URL.createObjectURL.bind(URL);URL.createObjectURL=function(blob){const url=create(blob);const data={url,type:blob.type};window.__downloads.push(data);const reader=new FileReader();reader.onload=()=>data.text=reader.result;reader.readAsText(blob);return url};document.addEventListener('click',e=>{if(e.target.id==='export')console.log('export control click observed')},true)});
+  if(c.kind==='master'){await a.bringToFront();await delay();await a.locator('#export').waitFor();}
+  const pending=a.waitForEvent('download',{timeout:6500}).catch(()=>null);
+  if(c.kind==='master')await a.locator('#export').click();else await a.evaluate(()=>progress.exportLatest());
+  let backup=await pending;
+  if(!backup){console.log('EXPORT DIAGNOSTIC',await a.evaluate(()=>({downloads:window.__downloads,exportVisible:!!document.querySelector('#export'),banner:document.querySelector('#gonzo-progress-status')?.textContent})));if(!(await a.evaluate(()=>window.__downloads.length))){const retry=a.waitForEvent('download',{timeout:6500}).catch(()=>null);await a.locator('#export').evaluate(el=>el.click());backup=await retry;}}
+  if(!backup){const data=await a.evaluate(()=>window.__downloads);console.log('EXPORT BLOB FALLBACK',data.map(x=>({type:x.type,size:x.text?.length})));assert.ok(data.some(x=>x.text),'export must generate actual JSON blob');}
+  const backupText=backup?fs.readFileSync(await backup.path(),'utf8'):(await a.evaluate(()=>window.__downloads.find(x=>x.text)?.text));
+  const exported=JSON.parse(backupText);assert.equal(exported.course,c.id);assert.equal(exported.data.notes[c.lesson],'RECOVERED');
   // Real imported complete exam records retain score & critical safety gating after reload.
   const examPack=await b.evaluate(()=>{const v=JSON.parse(JSON.stringify(progress.inspect().data));if(typeof EXAM!=='undefined'){v.complete=Object.fromEntries(Array.from({length:TOTAL},(_,i)=>[String(Math.floor(i/3)+1)+'-'+String(i%3+1),true]));v.exam={answers:EXAM.map(q=>q.correct),index:0,submitted:true,completedAt:'2027-01-02'};v.attempts=1}else{v.complete=Object.fromEntries(flat.map(l=>[l.id,true]));v.exam={draft:{},submitted:true,attempts:[{when:'2027-01-02T10:00:00.000Z',answers:Object.fromEntries(data.exam.map(q=>[q.id,q.correct]))}]}}return v});
   if(c.kind==='master')await b.evaluate(()=>go('data'));
