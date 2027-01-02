@@ -15,13 +15,16 @@ async function setBackup(page,bytes){const selector=await page.locator('#import-
  for(const c of courses){
   const ctx=await browser.newContext({acceptDownloads:true,...(engine==='webkit'?devices['iPhone 13']: {viewport:{width:1366,height:900}})});let errors=[];const mk=async()=>{const p=await ctx.newPage();p.on('pageerror',err=>errors.push(String(err)));p.on('dialog',d=>d.accept());return p};
   const a=await mk(),b=await mk(),d=await mk();
+  await b.addInitScript(()=>{const add=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(n,f,o){if((this===window||this===document)&&['storage','focus','visibilitychange','focusout'].includes(n)&&typeof f==='function')return add.call(this,n,function(...args){if(!window.__qaPause)return f.apply(this,args)},o);return add.call(this,n,f,o)}});
   await init(a,c.pl,c,'pl');await init(b,c.en,c,'en');await init(d,c.pl,c,'pl');
   // Real browser storage events and concurrent stale edit (disable automatic redraw while typing).
-  // Freeze notification delivery to B, modeling a genuinely stale/suspended tab.
-  await b.evaluate(()=>{window.pauseQA=e=>e.stopImmediatePropagation();for(const n of ['storage','focus'])window.addEventListener(n,window.pauseQA,true);for(const n of ['visibilitychange','focusout'])document.addEventListener(n,window.pauseQA,true)});
-  const prior=await b.locator('#notes').inputValue();await setNote(a,'NEW PL');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');assert.equal(await b.locator('#notes').inputValue(),prior,'B must actually be stale');
-  await setNote(b,'CONFLICT EN');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');expect(await b.locator('#gonzo-progress-status').isVisible(),'conflict warning');
-  await b.evaluate(()=>{for(const n of ['storage','focus'])window.removeEventListener(n,window.pauseQA,true);for(const n of ['visibilitychange','focusout'])document.removeEventListener(n,window.pauseQA,true)});
+  // Real synchronization first, then a browser tab with its notifications suspended.
+  await setNote(a,'SYNC PL');await delay();await d.evaluate(()=>progress.refresh());assert.equal(await d.locator('#notes').inputValue(),'SYNC PL','clean tab synchronization');
+  await b.evaluate(()=>{progress.sync(true);window.__qaPause=true});
+  const prior=await b.locator('#notes').inputValue();assert.equal(prior,'SYNC PL');
+  await setNote(a,'NEW PL');await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');assert.equal(await b.locator('#notes').inputValue(),prior,'B must actually be stale');
+  await b.evaluate(()=>{const n=document.querySelector('#notes');n.value='CONFLICT EN';n.dispatchEvent(new Event('input',{bubbles:true}))});await delay();assert.equal((await snapshot(a)).notes[c.lesson],'NEW PL');expect(await b.locator('#gonzo-progress-status').isVisible(),'conflict warning');
+  await b.evaluate(()=>window.__qaPause=false);
   await b.getByRole('button',{name:'Load current saved state'}).click();await delay();assert.equal(await b.locator('#notes').inputValue(),'NEW PL');
   // Two distinct lesson notes are not lost and survive reopening.
   if(c.kind==='first')await d.evaluate(()=>go('lesson','1-2'));else await d.evaluate(()=>go('lesson','1.2'));await d.locator('#notes').waitFor();await setNote(d,'SECOND');

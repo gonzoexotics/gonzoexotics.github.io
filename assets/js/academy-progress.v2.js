@@ -69,7 +69,7 @@ function create(c){
    const dirty=localDraft!==null||problem==='conflict'||problem==='storage'||problem==='legacy'||problem==='corrupt';
    const show=dirty||remote||legacyChanged||legacyInvalid||!!rejected||!!r?.conflicts?.length;
    if(!show){banner?.remove();banner=null;return}
-   if(!banner||!banner.isConnected){banner=document.createElement('aside');banner.id='gonzo-progress-status';banner.setAttribute('role','status');banner.style.cssText='position:relative;z-index:5;max-width:100%;padding:12px 16px;background:#302614;color:#ffe9b8;border:1px solid #bd9651;overflow-wrap:anywhere;font:inherit;line-height:1.45';document.body.prepend(banner)}
+   if(!banner||!banner.isConnected){banner=document.createElement('aside');banner.id='gonzo-progress-status';banner.setAttribute('role','status');banner.style.cssText='position:sticky;top:0;z-index:9999;max-width:100%;max-height:42vh;overflow-y:auto;padding:12px 16px;background:#302614;color:#ffe9b8;border:1px solid #bd9651;overflow-wrap:anywhere;font:inherit;line-height:1.45';document.body.prepend(banner)}
    banner.replaceChildren();let msg=[];
    if(problem==='storage'||problem==='corrupt')msg.push(t('Nie udało się potwierdzić zapisu lokalnego. Nie zamykaj karty bez pobrania kopii pracy.','Local save could not be verified. Do not close this tab without downloading your work.'));
    if(problem==='legacy'||legacyInvalid)msg.push(t('Oryginalna kopia lokalna jest nieczytelna; pozostaje nietknięta.','The original local backup is unreadable and remains untouched.'));
