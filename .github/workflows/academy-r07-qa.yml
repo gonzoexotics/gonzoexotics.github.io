@@ -14,6 +14,14 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/academy-r07-export-touch.cjs
+            /akademia/corallus-caninus/index.html
+            /akademia/corallus-caninus/masterclass-analytics-r07.js
+            /akademia/masterclass-morelia/index.html
+            /assets/js/
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -22,4 +30,4 @@ jobs:
       - name: Test only – localhost
         run: |
           python -m http.server 4173 --bind 127.0.0.1 > /tmp/academy-r07.log 2>&1 &
-          node .github/academy-r07-browser.cjs ${{ matrix.browser }}
+          node .github/academy-r07-export-touch.cjs
